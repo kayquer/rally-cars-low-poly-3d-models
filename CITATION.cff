@@ -4,7 +4,9 @@ title: "Scitizia: frota 64 bits - 89 carros de rali low poly em glTF/GLB"
 type: dataset
 license: CC0-1.0
 authors:
-  - alias: kayquer
+  - given-names: Kayque
+    family-names: Rotondo
+    alias: kayquer
 repository-code: "https://github.com/kayquer/scitizia-frota-64"
 url: "https://github.com/kayquer/scitizia-frota-64"
 abstract: "Coleção de 89 carros de rali fictícios em baixo polígono, com visual retrô de console de 64 bits, em glTF 2.0 binário (.glb), com texturas PNG, prévias e fichas JSON."
