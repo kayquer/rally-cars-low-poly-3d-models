@@ -4,9 +4,9 @@
 
 ![Mosaico com os 89 carros de rali low poly do pacote, em vista três-quartos frontal: hatches, cupês, sedãs, peruas, monovolumes, protótipos, picapes e furgões com pinturas de rali inventadas](docs/all-rally-cars.jpg)
 
-https://github.com/user-attachments/assets/331c06f0-8b64-4a61-bd34-ac46b8475eb9
+https://github.com/user-attachments/assets/434b5c67-8c8b-42fb-9a10-ce3cd74a6418
 
-▶️ **[Assista ao vídeo no YouTube](https://www.youtube.com/watch?v=G-UUvOGup1g)** · ⬇️ **[Baixe o zip na página do pacote](https://kkyqr.itch.io/rally-cars-low-poly-3d-models)** (grátis, doação opcional)
+▶️ **[Assista ao vídeo no YouTube](https://www.youtube.com/watch?v=XoNJRzQnKNc)** · ⬇️ **[Baixe o zip na página do pacote](https://kkyqr.itch.io/rally-cars-low-poly-3d-models)** (grátis, doação opcional)
 
 **Rally Cars Low Poly 3D Models** é uma coleção gratuita de 89 carros de rali fictícios em baixo polígono (low poly), com o visual retrô dos consoles de 64 bits, prontos para jogos em tempo real. São 7 classes (C1 Novato a C7 Off-road), de hatches populares a picapes de rali cross-country, com modelos de 1974 a 2010 e nove tipos de carroceria com silhueta própria. 12 deles são carros de rua de série de 4 marcas fictícias, com proporções e física de carros comuns de cada época. Cada carro é um arquivo glTF 2.0 binário (`.glb`) de 152 a 230 KB, com 2.844 a 4.506 triângulos, uma textura de 256×256 px para a carroceria e uma de 128×64 px para as rodas (os carros de rua têm mais uma, de 128×40 px, para as placas), portas, capô e tampa que abrem, rodas separadas para girar e esterçar e uma sombra plana. Os carros foram feitos para um jogo de rali retrô; nomes, marcas, formas e pinturas são inventados, sem nenhum fabricante, modelo ou patrocinador real.
 

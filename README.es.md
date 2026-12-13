@@ -4,7 +4,7 @@
 
 ![Mosaico con los 89 coches de rally low poly del paquete](docs/all-rally-cars.jpg)
 
-**[Descarga gratuita](https://kkyqr.itch.io/rally-cars-low-poly-3d-models)** (donación opcional) · [Vídeo](https://www.youtube.com/watch?v=G-UUvOGup1g)
+**[Descarga gratuita](https://kkyqr.itch.io/rally-cars-low-poly-3d-models)** (donación opcional) · [Vídeo](https://www.youtube.com/watch?v=XoNJRzQnKNc)
 
 **Rally Cars Low Poly 3D Models** es una colección gratuita de **89 coches de rally ficticios en low poly**, con el aspecto retro de las consolas de 64 bits, listos para juegos en tiempo real. Hay 7 clases (C1 Novato a C7 Off-road), de utilitarios a pick-ups de rally raid, con modelos de 1974 a 2010 y nueve tipos de carrocería. 12 son coches de calle de serie de 4 marcas inventadas. Nombres, marcas y decoraciones son inventados.
 

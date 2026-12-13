@@ -4,9 +4,9 @@
 
 ![Mosaic with the 89 low poly rally cars in the pack, in front three-quarter view: hatchbacks, coupes, sedans, wagons, minivans, prototypes, pickups and vans with made-up rally liveries](docs/all-rally-cars.jpg)
 
-https://github.com/user-attachments/assets/331c06f0-8b64-4a61-bd34-ac46b8475eb9
+https://github.com/user-attachments/assets/434b5c67-8c8b-42fb-9a10-ce3cd74a6418
 
-▶️ **[Watch the video on YouTube](https://www.youtube.com/watch?v=G-UUvOGup1g)** · ⬇️ **[Download the zip from the pack page](https://kkyqr.itch.io/rally-cars-low-poly-3d-models)** (free, optional donation)
+▶️ **[Watch the video on YouTube](https://www.youtube.com/watch?v=XoNJRzQnKNc)** · ⬇️ **[Download the zip from the pack page](https://kkyqr.itch.io/rally-cars-low-poly-3d-models)** (free, optional donation)
 
 **Rally Cars Low Poly 3D Models** is a free collection of 89 fictional low poly rally cars with the retro look of 64-bit consoles, ready for real-time games. There are 7 classes (C1 Rookie to C7 Off-road), from budget hatchbacks to cross-country rally pickups, with models from 1974 to 2010 and nine body types with their own silhouettes. 12 of them are stock street cars from 4 made-up brands, with the proportions and physics of ordinary cars of each era. Each car is a binary glTF 2.0 file (`.glb`) of 152 to 230 KB, with 2,844 to 4,506 triangles, one 256×256 px texture for the body and one 128×64 px texture for the wheels (the street cars have one more, 128×40 px, for the license plates), opening doors, hood and tailgate, separate wheels that can spin and steer, and a flat shadow. The cars were made for a retro rally game; names, brands, shapes and liveries are made up, with no real manufacturer, model or sponsor.
 
