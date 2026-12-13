@@ -1,0 +1,164 @@
+{
+  "id": "rally_sedan_minuano",
+  "nome": "Minuano 23",
+  "classe": "C6",
+  "ano": 1996,
+  "carroceria": "sedan",
+  "arquetipo": "Monstro sem restrição sobre base de sedã",
+  "motor": "2.3 turbo",
+  "tracao": "AWD",
+  "numero": 62,
+  "modelo": "models/rally_sedan_minuano.glb",
+  "fisica": {
+    "massa": 1180,
+    "dimensoes": [
+      4.38,
+      1.86,
+      1.3
+    ],
+    "centroMassa": [
+      0,
+      0.39,
+      0
+    ],
+    "eixoDianteiro": 1.25,
+    "eixoTraseiro": -1.25,
+    "bitolaDianteira": 1.62,
+    "bitolaTraseira": 1.6,
+    "raioRoda": 0.31,
+    "potencia": 232000,
+    "tracaoDianteira": 0.4,
+    "arrasto": 0.98,
+    "diferencial": 4.4,
+    "rpmCorte": 8200,
+    "cascas": [
+      [
+        0.91,
+        0.27,
+        2.18,
+        0,
+        0.49,
+        -0.11
+      ],
+      [
+        0.64,
+        0.22,
+        0.81,
+        0,
+        1.09,
+        -0.35
+      ]
+    ]
+  },
+  "forma": {
+    "tipo": "sedan",
+    "carroceria": "sedan",
+    "yFrente": -2.077,
+    "yTras": 2.303,
+    "larg": 0.8,
+    "alarg": 0.13,
+    "zBaixo": 0.18,
+    "perfil": [
+      [
+        -2.077,
+        0.6
+      ],
+      [
+        -1.807,
+        0.68
+      ],
+      [
+        -0.77,
+        0.83
+      ],
+      [
+        0.35,
+        0.878
+      ],
+      [
+        1.469,
+        0.91
+      ],
+      [
+        2.303,
+        0.91
+      ]
+    ],
+    "cabine": {
+      "pe": -0.77,
+      "topoD": 0.01,
+      "topoT": 1.001,
+      "peT": 1.469,
+      "teto": 1.3,
+      "largBase": 0.75,
+      "largTopo": 0.6,
+      "vidros": [
+        [
+          -0.94,
+          -0.439
+        ],
+        [
+          -0.349,
+          0.88
+        ]
+      ]
+    },
+    "frestas": [
+      -0.71,
+      0.09,
+      0.8
+    ],
+    "portas": 4,
+    "farol": {
+      "tipo": "oval",
+      "z": 0.55,
+      "x": 0.56,
+      "w": 0.3,
+      "h": 0.14
+    },
+    "lanterna": {
+      "z": 0.765,
+      "x": 0.62,
+      "w": 0.22,
+      "h": 0.15
+    },
+    "cores": {
+      "pintura": [
+        0.1,
+        0.55,
+        0.55
+      ],
+      "secundaria": [
+        0.95,
+        0.5,
+        0.08
+      ],
+      "terciaria": [
+        0.94,
+        0.94,
+        0.92
+      ],
+      "aro": [
+        0.94,
+        0.94,
+        0.92
+      ],
+      "pinca": [
+        0.95,
+        0.5,
+        0.08
+      ]
+    },
+    "pintura": "onda",
+    "parachoque": "escuro",
+    "rodaLargura": 0.23,
+    "raios": 5,
+    "extras": [
+      "aerofolio_alto",
+      "entrada_teto",
+      "para_barro",
+      "farol_aux4",
+      "escape"
+    ]
+  }
+}

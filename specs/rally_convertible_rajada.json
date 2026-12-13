@@ -1,0 +1,157 @@
+{
+  "id": "rally_convertible_rajada",
+  "nome": "Rajada 20",
+  "classe": "C4",
+  "ano": 1999,
+  "carroceria": "conversivel",
+  "arquetipo": "Conversível 4x4 turbo",
+  "motor": "2.0 turbo",
+  "tracao": "AWD",
+  "numero": 43,
+  "modelo": "models/rally_convertible_rajada.glb",
+  "fisica": {
+    "massa": 1250,
+    "dimensoes": [
+      4.23,
+      1.76,
+      1.23
+    ],
+    "centroMassa": [
+      0,
+      0.34,
+      0.08
+    ],
+    "eixoDianteiro": 1.22,
+    "eixoTraseiro": -1.22,
+    "bitolaDianteira": 1.54,
+    "bitolaTraseira": 1.52,
+    "raioRoda": 0.31,
+    "potencia": 147000,
+    "tracaoDianteira": 0.45,
+    "arrasto": 1.03,
+    "diferencial": 4.35,
+    "rpmCorte": 7200,
+    "cascas": [
+      [
+        0.86,
+        0.26,
+        2.11,
+        0,
+        0.51,
+        0
+      ],
+      [
+        0.67,
+        0.16,
+        0.58,
+        0,
+        1.04,
+        -0.02
+      ]
+    ]
+  },
+  "forma": {
+    "tipo": "sedan",
+    "carroceria": "conversivel",
+    "yFrente": -2.115,
+    "yTras": 2.115,
+    "larg": 0.83,
+    "alarg": 0.05,
+    "zBaixo": 0.21,
+    "perfil": [
+      [
+        -2.115,
+        0.613
+      ],
+      [
+        -1.845,
+        0.693
+      ],
+      [
+        -0.72,
+        0.843
+      ],
+      [
+        0.015,
+        0.891
+      ],
+      [
+        0.75,
+        0.923
+      ],
+      [
+        2.115,
+        0.923
+      ]
+    ],
+    "cabine": {
+      "pe": -0.72,
+      "topoD": -0.09,
+      "topoT": 0.75,
+      "peT": 0.75,
+      "teto": 1.203,
+      "largBase": 0.78,
+      "largTopo": 0.63
+    },
+    "frestas": [
+      -0.66,
+      0.44
+    ],
+    "portas": 2,
+    "cockpit": {
+      "y0": -0.67,
+      "y1": 0.75,
+      "fundo": 0.503
+    },
+    "farol": {
+      "tipo": "oval",
+      "z": 0.563,
+      "x": 0.59,
+      "w": 0.3,
+      "h": 0.14
+    },
+    "lanterna": {
+      "z": 0.778,
+      "x": 0.65,
+      "w": 0.22,
+      "h": 0.15
+    },
+    "cores": {
+      "pintura": [
+        0.15,
+        0.5,
+        0.35
+      ],
+      "secundaria": [
+        0.94,
+        0.94,
+        0.92
+      ],
+      "terciaria": [
+        0.1,
+        0.1,
+        0.12
+      ],
+      "aro": [
+        0.94,
+        0.94,
+        0.92
+      ],
+      "pinca": [
+        0.94,
+        0.94,
+        0.92
+      ]
+    },
+    "pintura": "diagonal",
+    "parachoque": "escuro",
+    "rodaLargura": 0.21,
+    "raios": 6,
+    "extras": [
+      "tomada_capo",
+      "para_barro",
+      "farol_aux4",
+      "escape"
+    ]
+  }
+}

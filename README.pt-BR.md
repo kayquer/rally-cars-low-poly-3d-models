@@ -1,35 +1,37 @@
-# Scitizia: 89 carros de rali low poly em glTF/GLB com visual retrô de 64 bits
+# Rally Cars Low Poly 3D Models: 89 carros de rali low poly em glTF/GLB com visual retrô de 64 bits (CC0)
 
-🇬🇧 [English](README.md) · 🇧🇷 Português · 🇪🇸 [Español](README.es.md)
+🇬🇧 [English](README.md) · 🇧🇷 **Português** · 🇪🇸 [Español](README.es.md)
 
-![Mosaico com os 89 carros de rali low poly da frota Scitizia, em vista três-quartos frontal: hatches, cupês, sedãs, peruas, monovolumes, protótipos, picapes e utilitários com pinturas de rali inventadas](docs/frota-89-carros-rali-low-poly.jpg)
+![Mosaico com os 89 carros de rali low poly do pacote, em vista três-quartos frontal: hatches, cupês, sedãs, peruas, monovolumes, protótipos, picapes e furgões com pinturas de rali inventadas](docs/all-rally-cars.jpg)
 
 https://github.com/user-attachments/assets/331c06f0-8b64-4a61-bd34-ac46b8475eb9
 
-▶️ **[Assista ao vídeo no YouTube](https://www.youtube.com/watch?v=G-UUvOGup1g)** · ⬇️ **[Baixe o zip na página do pacote](https://kkyqr.itch.io/scitizia-rally-fleet-64)** (grátis, doação opcional)
+▶️ **[Assista ao vídeo no YouTube](https://www.youtube.com/watch?v=G-UUvOGup1g)** · ⬇️ **[Baixe o zip na página do pacote](https://kkyqr.itch.io/rally-cars-low-poly-3d-models)** (grátis, doação opcional)
 
-**Scitizia: frota 64 bits** é uma coleção gratuita de 89 carros de rali fictícios em baixo polígono (low poly), com o visual retrô dos consoles de 64 bits, prontos para jogos em tempo real. São 7 classes (C1 Novato a C7 Off-road), de hatches populares a picapes de rali cross-country, com modelos de 1974 a 2010 e nove tipos de carroceria com silhueta própria (hatch, sedã, perua, cupê, conversível, utilitário esportivo, picape, minivan, furgão). 12 deles são carros de rua de série de 4 marcas fictícias, com proporções e física de carros comuns de cada época. Cada carro é um arquivo glTF 2.0 binário (`.glb`) de 152 a 230 KB, com 2.844 a 4.506 triângulos, uma textura de 256×256 px para a carroceria e uma de 128×64 px para as rodas (os carros de rua têm mais uma, de 128×40 px, para as placas), rodas separadas para girar e esterçar e uma sombra plana. Os carros foram feitos para o jogo **Kaltror Rally**; nomes, marcas, formas e pinturas são inventados, sem nenhum fabricante, modelo ou patrocinador real.
-
-**English summary:** Scitizia 64-bit fleet is a free collection of 89 fictional low-poly rally cars with a retro 64-bit console look, in 7 classes (from small front-wheel-drive hatchbacks to cross-country rally pickups), including 12 stock street cars from 4 made-up brands. Every car is a binary glTF 2.0 (`.glb`) file with about 2,844 to 4,506 triangles, a 256×256 body texture and a 128×64 wheel texture, separate wheel objects for spinning and steering, and a blob shadow. Units are meters, Y is up and the car faces +Z. A machine-readable list of all cars is in [`catalogo.json`](catalogo.json).
+**Rally Cars Low Poly 3D Models** é uma coleção gratuita de 89 carros de rali fictícios em baixo polígono (low poly), com o visual retrô dos consoles de 64 bits, prontos para jogos em tempo real. São 7 classes (C1 Novato a C7 Off-road), de hatches populares a picapes de rali cross-country, com modelos de 1974 a 2010 e nove tipos de carroceria com silhueta própria. 12 deles são carros de rua de série de 4 marcas fictícias, com proporções e física de carros comuns de cada época. Cada carro é um arquivo glTF 2.0 binário (`.glb`) de 152 a 230 KB, com 2.844 a 4.506 triângulos, uma textura de 256×256 px para a carroceria e uma de 128×64 px para as rodas (os carros de rua têm mais uma, de 128×40 px, para as placas), portas, capô e tampa que abrem, rodas separadas para girar e esterçar e uma sombra plana. Os carros foram feitos para um jogo de rali retrô; nomes, marcas, formas e pinturas são inventados, sem nenhum fabricante, modelo ou patrocinador real.
 
 ## Resumo
 
 | | |
 |---|---|
 | Carros | 89 em 7 classes (C1 19, C2 15, C3 11, C4 11, C5 11, C6 11, C7 11) |
-| Formato | glTF 2.0 binário (`.glb`), texturas também em PNG |
+| Formato | glTF 2.0 binário (`.glb`), um carro por arquivo, texturas embutidas e também em PNG |
 | Triângulos por carro | 2.844 a 4.506 |
-| Texturas | carroceria 256×256 px, rodas 128×64 px, placas 128×40 px (carros de rua) |
+| Tamanho | 152 a 230 KB por carro |
+| Texturas | carroceria 256×256 px, rodas 128×64 px, placas 128×40 px (carros de rua); 190 em alta (WebP, 8× maiores) |
 | Escala e eixos | metros, Y para cima, frente em +Z, esquerda em +X |
-| Objetos | `Carroceria`, portas (`Porta_E`, `Porta_D`, `Porta_TE`, `Porta_TD`), `Capo` e `Tampa` com pivô na dobradiça, `Farol`, `Lanterna`, `Interior`, quatro rodas (`Roda_DE`, `Roda_DD`, `Roda_TE`, `Roda_TD`), `Sombra` |
+| Objetos | `Body`, portas (`Door_L`, `Door_R`, `Door_RL`, `Door_RR`), `Hood` e `Tailgate` com pivô na dobradiça, `Headlights`, `Taillights`, `Interior`, quatro rodas (`Wheel_FL`, `Wheel_FR`, `Wheel_RL`, `Wheel_RR`), `Shadow` |
 | Anos dos modelos | 1974 a 2010 |
 | Carrocerias | Hatch (31), Sedã (7), Perua (8), Cupê (10), Conversível (6), Utilitário esportivo (7), Picape (8), Minivan (7), Furgão (5) |
+| Tração | FWD 34, RWD 11, AWD 44 |
 | Carros de rua de série | 12, das marcas fictícias Ardena, Castrel, Nimbo, Vortan |
-| Catálogo legível por máquina | [`catalogo.json`](catalogo.json) |
+| Catálogo legível por máquina | [`catalog.json`](catalog.json), em inglês e português |
+| Autor | Kayque Rotondo |
+| Licença | domínio público, [CC0 1.0](LICENSE) |
 
 ## Carros por classe
 
-As tabelas trazem o ano do modelo, a carroceria, o arquétipo, a tração (FWD dianteira, RWD traseira, AWD integral), a potência, a massa e o ID, o Índice de Desempenho do jogo (100 a 999), calculado a partir da ficha de física de cada carro. Dentro de cada classe os carros seguem a ordem dos anos. Os carros de rua de série trazem a marca fictícia ao lado do arquétipo.
+As tabelas trazem o ano do modelo, a carroceria, o arquétipo, a tração (FWD dianteira, RWD traseira, AWD integral), a potência (cv), a massa e o ID, o Índice de Desempenho (100 a 999), calculado a partir da ficha de física de cada carro. Dentro de cada classe os carros seguem a ordem dos anos. Os carros de rua de série trazem a marca fictícia ao lado do arquétipo.
 
 ### C1 Novato
 
@@ -37,25 +39,25 @@ Populares de rali e carros de rua de série, todos de tração dianteira e motor
 
 | Prévia | Carro | Ano | Carroceria | Arquétipo | Tração | Potência | Massa | ID |
 |---|---|---|---|---|---|---|---|---|
-| ![Bombom 1.3, carro de rua low poly da classe C1 Novato](previas/bombom.jpg) | **Bombom 1.3** | 1974 | Hatch | Hatch pequeno de 3 portas (rua, Nimbo) | FWD | 61 cv | 820 kg | 319 |
-| ![Dengo 1.6, carro de rua low poly da classe C1 Novato](previas/dengo.jpg) | **Dengo 1.6** | 1977 | Cupê | Cupê médio de 2 portas (rua, Castrel) | FWD | 80 cv | 920 kg | 343 |
-| ![Rapadura 1.6, carro de rua low poly da classe C1 Novato](previas/rapadura.jpg) | **Rapadura 1.6** | 1982 | Perua | Perua média (rua, Castrel) | FWD | 75 cv | 960 kg | 318 |
-| ![Xodó 1.0, carro de rali low poly da classe C1 Novato](previas/xodo.jpg) | **Xodó 1.0** | 1991 | Hatch | Hatch compacto popular | FWD | 87 cv | 930 kg | 361 |
-| ![Cocada 1.0, carro de rua low poly da classe C1 Novato](previas/cocada.jpg) | **Cocada 1.0** | 1992 | Hatch | Hatch popular de linhas retas (rua, Nimbo) | FWD | 58 cv | 800 kg | 318 |
-| ![Miúdo 1.4, carro de rali low poly da classe C1 Novato](previas/miudo.jpg) | **Miúdo 1.4** | 1993 | Hatch | Hatch compacto popular | FWD | 95 cv | 1.000 kg | 373 |
-| ![Pipoca 1.3, carro de rali low poly da classe C1 Novato](previas/pipoca.jpg) | **Pipoca 1.3** | 1994 | Perua | Perua compacta popular | FWD | 98 cv | 1.070 kg | 357 |
-| ![Cuscuz 1.4, carro de rali low poly da classe C1 Novato](previas/cuscuz.jpg) | **Cuscuz 1.4** | 1996 | Picape | Picape compacta | FWD | 97 cv | 990 kg | 354 |
-| ![Pudim 1.6, carro de rua low poly da classe C1 Novato](previas/pudim.jpg) | **Pudim 1.6** | 1996 | Minivan | Monovolume compacto de piso duplo (rua, Ardena) | FWD | 100 cv | 1.120 kg | 362 |
-| ![Pirulito 1.0, carro de rua low poly da classe C1 Novato](previas/pirulito.jpg) | **Pirulito 1.0** | 1997 | Hatch | Hatch compacto popular (rua, Castrel) | FWD | 60 cv | 880 kg | 312 |
-| ![Cafuné 1.0, carro de rali low poly da classe C1 Novato](previas/cafune.jpg) | **Cafuné 1.0** | 1998 | Furgão | Furgão compacto de entregas | FWD | 98 cv | 990 kg | 338 |
-| ![Brigadeiro 1.8, carro de rua low poly da classe C1 Novato](previas/brigadeiro.jpg) | **Brigadeiro 1.8** | 1999 | Hatch | Hatch médio de linhas angulosas (rua, Castrel) | FWD | 106 cv | 1.180 kg | 371 |
-| ![Quindim 1.6, carro de rali low poly da classe C1 Novato](previas/quindim.jpg) | **Quindim 1.6** | 1999 | Sedã | Sedã compacto popular | FWD | 101 cv | 1.090 kg | 372 |
-| ![Canjica 1.6, carro de rali low poly da classe C1 Novato](previas/canjica.jpg) | **Canjica 1.6** | 2001 | Conversível | Conversível compacto | FWD | 96 cv | 1.000 kg | 386 |
-| ![Jujuba 1.0, carro de rua low poly da classe C1 Novato](previas/jujuba.jpg) | **Jujuba 1.0** | 2002 | Hatch | Subcompacto de linhas arredondadas (rua, Castrel) | FWD | 65 cv | 900 kg | 327 |
-| ![Paçoca 1.4, carro de rali low poly da classe C1 Novato](previas/pacoca.jpg) | **Paçoca 1.4** | 2002 | Minivan | Monovolume compacto popular | FWD | 97 cv | 1.070 kg | 364 |
-| ![Guri 1.4, carro de rali low poly da classe C1 Novato](previas/guri.jpg) | **Guri 1.4** | 2003 | Hatch | Hatch compacto popular | FWD | 96 cv | 1.020 kg | 368 |
-| ![Pamonha 1.6, carro de rali low poly da classe C1 Novato](previas/pamonha.jpg) | **Pamonha 1.6** | 2007 | Utilitário esportivo | Utilitário esportivo compacto | FWD | 107 cv | 1.130 kg | 347 |
-| ![Chuchu 1.6, carro de rali low poly da classe C1 Novato](previas/chuchu.jpg) | **Chuchu 1.6** | 2008 | Hatch | Hatch compacto aventureiro | FWD | 102 cv | 1.080 kg | 368 |
+| <img src="previews/street_hatchback_bombom.jpg" width="160" alt="Bombom 1.3, carro de rua low poly da classe C1 Novato"> | **Bombom 1.3**<br>[`street_hatchback_bombom.glb`](models/street_hatchback_bombom.glb) | 1974 | Hatch | Hatch pequeno de 3 portas (rua, Nimbo) | FWD | 61 cv | 820 kg | 319 |
+| <img src="previews/street_coupe_dengo.jpg" width="160" alt="Dengo 1.6, carro de rua low poly da classe C1 Novato"> | **Dengo 1.6**<br>[`street_coupe_dengo.glb`](models/street_coupe_dengo.glb) | 1977 | Cupê | Cupê médio de 2 portas (rua, Castrel) | FWD | 80 cv | 920 kg | 343 |
+| <img src="previews/street_wagon_rapadura.jpg" width="160" alt="Rapadura 1.6, carro de rua low poly da classe C1 Novato"> | **Rapadura 1.6**<br>[`street_wagon_rapadura.glb`](models/street_wagon_rapadura.glb) | 1982 | Perua | Perua média (rua, Castrel) | FWD | 75 cv | 960 kg | 318 |
+| <img src="previews/rally_hatchback_xodo.jpg" width="160" alt="Xodó 1.0, carro de rali low poly da classe C1 Novato"> | **Xodó 1.0**<br>[`rally_hatchback_xodo.glb`](models/rally_hatchback_xodo.glb) | 1991 | Hatch | Hatch compacto popular | FWD | 87 cv | 930 kg | 361 |
+| <img src="previews/street_hatchback_cocada.jpg" width="160" alt="Cocada 1.0, carro de rua low poly da classe C1 Novato"> | **Cocada 1.0**<br>[`street_hatchback_cocada.glb`](models/street_hatchback_cocada.glb) | 1992 | Hatch | Hatch popular de linhas retas (rua, Nimbo) | FWD | 58 cv | 800 kg | 318 |
+| <img src="previews/rally_hatchback_miudo.jpg" width="160" alt="Miúdo 1.4, carro de rali low poly da classe C1 Novato"> | **Miúdo 1.4**<br>[`rally_hatchback_miudo.glb`](models/rally_hatchback_miudo.glb) | 1993 | Hatch | Hatch compacto popular | FWD | 95 cv | 1.000 kg | 373 |
+| <img src="previews/rally_wagon_pipoca.jpg" width="160" alt="Pipoca 1.3, carro de rali low poly da classe C1 Novato"> | **Pipoca 1.3**<br>[`rally_wagon_pipoca.glb`](models/rally_wagon_pipoca.glb) | 1994 | Perua | Perua compacta popular | FWD | 98 cv | 1.070 kg | 357 |
+| <img src="previews/rally_pickup_cuscuz.jpg" width="160" alt="Cuscuz 1.4, carro de rali low poly da classe C1 Novato"> | **Cuscuz 1.4**<br>[`rally_pickup_cuscuz.glb`](models/rally_pickup_cuscuz.glb) | 1996 | Picape | Picape compacta | FWD | 97 cv | 990 kg | 354 |
+| <img src="previews/street_minivan_pudim.jpg" width="160" alt="Pudim 1.6, carro de rua low poly da classe C1 Novato"> | **Pudim 1.6**<br>[`street_minivan_pudim.glb`](models/street_minivan_pudim.glb) | 1996 | Minivan | Monovolume compacto de piso duplo (rua, Ardena) | FWD | 100 cv | 1.120 kg | 362 |
+| <img src="previews/street_hatchback_pirulito.jpg" width="160" alt="Pirulito 1.0, carro de rua low poly da classe C1 Novato"> | **Pirulito 1.0**<br>[`street_hatchback_pirulito.glb`](models/street_hatchback_pirulito.glb) | 1997 | Hatch | Hatch compacto popular (rua, Castrel) | FWD | 60 cv | 880 kg | 312 |
+| <img src="previews/rally_van_cafune.jpg" width="160" alt="Cafuné 1.0, carro de rali low poly da classe C1 Novato"> | **Cafuné 1.0**<br>[`rally_van_cafune.glb`](models/rally_van_cafune.glb) | 1998 | Furgão | Furgão compacto de entregas | FWD | 98 cv | 990 kg | 338 |
+| <img src="previews/street_hatchback_brigadeiro.jpg" width="160" alt="Brigadeiro 1.8, carro de rua low poly da classe C1 Novato"> | **Brigadeiro 1.8**<br>[`street_hatchback_brigadeiro.glb`](models/street_hatchback_brigadeiro.glb) | 1999 | Hatch | Hatch médio de linhas angulosas (rua, Castrel) | FWD | 106 cv | 1.180 kg | 371 |
+| <img src="previews/rally_sedan_quindim.jpg" width="160" alt="Quindim 1.6, carro de rali low poly da classe C1 Novato"> | **Quindim 1.6**<br>[`rally_sedan_quindim.glb`](models/rally_sedan_quindim.glb) | 1999 | Sedã | Sedã compacto popular | FWD | 101 cv | 1.090 kg | 372 |
+| <img src="previews/rally_convertible_canjica.jpg" width="160" alt="Canjica 1.6, carro de rali low poly da classe C1 Novato"> | **Canjica 1.6**<br>[`rally_convertible_canjica.glb`](models/rally_convertible_canjica.glb) | 2001 | Conversível | Conversível compacto | FWD | 96 cv | 1.000 kg | 386 |
+| <img src="previews/street_hatchback_jujuba.jpg" width="160" alt="Jujuba 1.0, carro de rua low poly da classe C1 Novato"> | **Jujuba 1.0**<br>[`street_hatchback_jujuba.glb`](models/street_hatchback_jujuba.glb) | 2002 | Hatch | Subcompacto de linhas arredondadas (rua, Castrel) | FWD | 65 cv | 900 kg | 327 |
+| <img src="previews/rally_minivan_pacoca.jpg" width="160" alt="Paçoca 1.4, carro de rali low poly da classe C1 Novato"> | **Paçoca 1.4**<br>[`rally_minivan_pacoca.glb`](models/rally_minivan_pacoca.glb) | 2002 | Minivan | Monovolume compacto popular | FWD | 97 cv | 1.070 kg | 364 |
+| <img src="previews/rally_hatchback_guri.jpg" width="160" alt="Guri 1.4, carro de rali low poly da classe C1 Novato"> | **Guri 1.4**<br>[`rally_hatchback_guri.glb`](models/rally_hatchback_guri.glb) | 2003 | Hatch | Hatch compacto popular | FWD | 96 cv | 1.020 kg | 368 |
+| <img src="previews/rally_suv_pamonha.jpg" width="160" alt="Pamonha 1.6, carro de rali low poly da classe C1 Novato"> | **Pamonha 1.6**<br>[`rally_suv_pamonha.glb`](models/rally_suv_pamonha.glb) | 2007 | Utilitário esportivo | Utilitário esportivo compacto | FWD | 107 cv | 1.130 kg | 347 |
+| <img src="previews/rally_hatchback_chuchu.jpg" width="160" alt="Chuchu 1.6, carro de rali low poly da classe C1 Novato"> | **Chuchu 1.6**<br>[`rally_hatchback_chuchu.glb`](models/rally_hatchback_chuchu.glb) | 2008 | Hatch | Hatch compacto aventureiro | FWD | 102 cv | 1.080 kg | 368 |
 
 ### C2 Kit Car
 
@@ -63,21 +65,21 @@ Esportivos preparados (kit car) e hatches médios esportivos de série, tração
 
 | Prévia | Carro | Ano | Carroceria | Arquétipo | Tração | Potência | Massa | ID |
 |---|---|---|---|---|---|---|---|---|
-| ![Fósforo 16, carro de rua low poly da classe C2 Kit Car](previas/fosforo.jpg) | **Fósforo 16** | 1983 | Hatch | Hatch esportivo de 3 portas (rua, Castrel) | FWD | 100 cv | 950 kg | 398 |
-| ![Rastilho 18, carro de rua low poly da classe C2 Kit Car](previas/rastilho.jpg) | **Rastilho 18** | 1984 | Hatch | Hatch médio esportivo de 3 portas (rua, Vortan) | FWD | 100 cv | 940 kg | 402 |
-| ![Lampejo 20, carro de rua low poly da classe C2 Kit Car](previas/lampejo.jpg) | **Lampejo 20** | 1991 | Hatch | Hatch médio esportivo (rua, Vortan) | FWD | 124 cv | 1.150 kg | 419 |
-| ![Fagulha 20, carro de rali low poly da classe C2 Kit Car](previas/fagulha.jpg) | **Fagulha 20** | 1992 | Hatch | Hatch esportivo preparado (kit car) | FWD | 116 cv | 950 kg | 447 |
-| ![Pirilampo 18, carro de rali low poly da classe C2 Kit Car](previas/pirilampo.jpg) | **Pirilampo 18** | 1993 | Conversível | Conversível esportivo preparado (kit car) | FWD | 118 cv | 1.000 kg | 438 |
-| ![Faísca KC, carro de rali low poly da classe C2 Kit Car](previas/faisca.jpg) | **Faísca KC** | 1994 | Hatch | Hatch esportivo preparado (kit car) | FWD | 120 cv | 1.000 kg | 444 |
-| ![Chispa 18, carro de rali low poly da classe C2 Kit Car](previas/chispa.jpg) | **Chispa 18** | 1995 | Cupê | Cupê esportivo preparado (kit car) | FWD | 113 cv | 980 kg | 429 |
-| ![Centelha 2.0, carro de rali low poly da classe C2 Kit Car](previas/centelha.jpg) | **Centelha 2.0** | 1997 | Hatch | Hatch esportivo preparado (kit car) | FWD | 122 cv | 1.030 kg | 444 |
-| ![Pólvora 18, carro de rua low poly da classe C2 Kit Car](previas/polvora.jpg) | **Pólvora 18** | 1998 | Hatch | Hatch médio esportivo turbo (rua, Vortan) | FWD | 126 cv | 1.230 kg | 411 |
-| ![Isqueiro 18, carro de rali low poly da classe C2 Kit Car](previas/isqueiro.jpg) | **Isqueiro 18** | 1999 | Picape | Picape compacta esportiva preparada | FWD | 126 cv | 1.050 kg | 418 |
-| ![Pavio 2.0, carro de rali low poly da classe C2 Kit Car](previas/pavio.jpg) | **Pavio 2.0** | 2000 | Sedã | Sedã esportivo preparado (kit car) | FWD | 118 cv | 1.000 kg | 436 |
-| ![Estopim 1.8, carro de rali low poly da classe C2 Kit Car](previas/estopim.jpg) | **Estopim 1.8** | 2002 | Perua | Perua esportiva preparada (kit car) | FWD | 124 cv | 1.050 kg | 432 |
-| ![Tocha 20, carro de rali low poly da classe C2 Kit Car](previas/tocha.jpg) | **Tocha 20** | 2003 | Minivan | Minivan esportiva preparada | FWD | 128 cv | 1.080 kg | 410 |
-| ![Labareda 2.0, carro de rali low poly da classe C2 Kit Car](previas/labareda.jpg) | **Labareda 2.0** | 2004 | Hatch | Hatch esportivo preparado (kit car) | FWD | 126 cv | 1.050 kg | 449 |
-| ![Rojão 2.0, carro de rali low poly da classe C2 Kit Car](previas/rojao.jpg) | **Rojão 2.0** | 2009 | Hatch | Hatch esportivo preparado (kit car) | FWD | 129 cv | 1.060 kg | 452 |
+| <img src="previews/street_hatchback_fosforo.jpg" width="160" alt="Fósforo 16, carro de rua low poly da classe C2 Kit Car"> | **Fósforo 16**<br>[`street_hatchback_fosforo.glb`](models/street_hatchback_fosforo.glb) | 1983 | Hatch | Hatch esportivo de 3 portas (rua, Castrel) | FWD | 100 cv | 950 kg | 398 |
+| <img src="previews/street_hatchback_rastilho.jpg" width="160" alt="Rastilho 18, carro de rua low poly da classe C2 Kit Car"> | **Rastilho 18**<br>[`street_hatchback_rastilho.glb`](models/street_hatchback_rastilho.glb) | 1984 | Hatch | Hatch médio esportivo de 3 portas (rua, Vortan) | FWD | 100 cv | 940 kg | 402 |
+| <img src="previews/street_hatchback_lampejo.jpg" width="160" alt="Lampejo 20, carro de rua low poly da classe C2 Kit Car"> | **Lampejo 20**<br>[`street_hatchback_lampejo.glb`](models/street_hatchback_lampejo.glb) | 1991 | Hatch | Hatch médio esportivo (rua, Vortan) | FWD | 124 cv | 1.150 kg | 419 |
+| <img src="previews/rally_hatchback_fagulha.jpg" width="160" alt="Fagulha 20, carro de rali low poly da classe C2 Kit Car"> | **Fagulha 20**<br>[`rally_hatchback_fagulha.glb`](models/rally_hatchback_fagulha.glb) | 1992 | Hatch | Hatch esportivo preparado (kit car) | FWD | 116 cv | 950 kg | 447 |
+| <img src="previews/rally_convertible_pirilampo.jpg" width="160" alt="Pirilampo 18, carro de rali low poly da classe C2 Kit Car"> | **Pirilampo 18**<br>[`rally_convertible_pirilampo.glb`](models/rally_convertible_pirilampo.glb) | 1993 | Conversível | Conversível esportivo preparado (kit car) | FWD | 118 cv | 1.000 kg | 438 |
+| <img src="previews/rally_hatchback_faisca.jpg" width="160" alt="Faísca KC, carro de rali low poly da classe C2 Kit Car"> | **Faísca KC**<br>[`rally_hatchback_faisca.glb`](models/rally_hatchback_faisca.glb) | 1994 | Hatch | Hatch esportivo preparado (kit car) | FWD | 120 cv | 1.000 kg | 444 |
+| <img src="previews/rally_coupe_chispa.jpg" width="160" alt="Chispa 18, carro de rali low poly da classe C2 Kit Car"> | **Chispa 18**<br>[`rally_coupe_chispa.glb`](models/rally_coupe_chispa.glb) | 1995 | Cupê | Cupê esportivo preparado (kit car) | FWD | 113 cv | 980 kg | 429 |
+| <img src="previews/rally_hatchback_centelha.jpg" width="160" alt="Centelha 2.0, carro de rali low poly da classe C2 Kit Car"> | **Centelha 2.0**<br>[`rally_hatchback_centelha.glb`](models/rally_hatchback_centelha.glb) | 1997 | Hatch | Hatch esportivo preparado (kit car) | FWD | 122 cv | 1.030 kg | 444 |
+| <img src="previews/street_hatchback_polvora.jpg" width="160" alt="Pólvora 18, carro de rua low poly da classe C2 Kit Car"> | **Pólvora 18**<br>[`street_hatchback_polvora.glb`](models/street_hatchback_polvora.glb) | 1998 | Hatch | Hatch médio esportivo turbo (rua, Vortan) | FWD | 126 cv | 1.230 kg | 411 |
+| <img src="previews/rally_pickup_isqueiro.jpg" width="160" alt="Isqueiro 18, carro de rali low poly da classe C2 Kit Car"> | **Isqueiro 18**<br>[`rally_pickup_isqueiro.glb`](models/rally_pickup_isqueiro.glb) | 1999 | Picape | Picape compacta esportiva preparada | FWD | 126 cv | 1.050 kg | 418 |
+| <img src="previews/rally_sedan_pavio.jpg" width="160" alt="Pavio 2.0, carro de rali low poly da classe C2 Kit Car"> | **Pavio 2.0**<br>[`rally_sedan_pavio.glb`](models/rally_sedan_pavio.glb) | 2000 | Sedã | Sedã esportivo preparado (kit car) | FWD | 118 cv | 1.000 kg | 436 |
+| <img src="previews/rally_wagon_estopim.jpg" width="160" alt="Estopim 1.8, carro de rali low poly da classe C2 Kit Car"> | **Estopim 1.8**<br>[`rally_wagon_estopim.glb`](models/rally_wagon_estopim.glb) | 2002 | Perua | Perua esportiva preparada (kit car) | FWD | 124 cv | 1.050 kg | 432 |
+| <img src="previews/rally_minivan_tocha.jpg" width="160" alt="Tocha 20, carro de rali low poly da classe C2 Kit Car"> | **Tocha 20**<br>[`rally_minivan_tocha.glb`](models/rally_minivan_tocha.glb) | 2003 | Minivan | Minivan esportiva preparada | FWD | 128 cv | 1.080 kg | 410 |
+| <img src="previews/rally_hatchback_labareda.jpg" width="160" alt="Labareda 2.0, carro de rali low poly da classe C2 Kit Car"> | **Labareda 2.0**<br>[`rally_hatchback_labareda.glb`](models/rally_hatchback_labareda.glb) | 2004 | Hatch | Hatch esportivo preparado (kit car) | FWD | 126 cv | 1.050 kg | 449 |
+| <img src="previews/rally_hatchback_rojao.jpg" width="160" alt="Rojão 2.0, carro de rali low poly da classe C2 Kit Car"> | **Rojão 2.0**<br>[`rally_hatchback_rojao.glb`](models/rally_hatchback_rojao.glb) | 2009 | Hatch | Hatch esportivo preparado (kit car) | FWD | 129 cv | 1.060 kg | 452 |
 
 ### C3 Clássico
 
@@ -85,17 +87,17 @@ Tração traseira, motores aspirados de 2.4 a 3.5. Carrocerias: cupê, picape, h
 
 | Prévia | Carro | Ano | Carroceria | Arquétipo | Tração | Potência | Massa | ID |
 |---|---|---|---|---|---|---|---|---|
-| ![Brasa 24, carro de rali low poly da classe C3 Clássico](previas/brasa.jpg) | **Brasa 24** | 1986 | Cupê | Cupê de tração traseira | RWD | 170 cv | 1.050 kg | 529 |
-| ![Braseiro 25, carro de rali low poly da classe C3 Clássico](previas/braseiro.jpg) | **Braseiro 25** | 1990 | Cupê | Cupê de tração traseira | RWD | 162 cv | 1.020 kg | 521 |
-| ![Tição 30, carro de rali low poly da classe C3 Clássico](previas/ticao.jpg) | **Tição 30** | 1993 | Picape | Picape esportiva de tração traseira | RWD | 187 cv | 1.180 kg | 499 |
-| ![Caldeira 28, carro de rali low poly da classe C3 Clássico](previas/caldeira.jpg) | **Caldeira 28** | 1995 | Hatch | Hatch de tração traseira | RWD | 167 cv | 1.000 kg | 542 |
-| ![Forja 26, carro de rali low poly da classe C3 Clássico](previas/forja.jpg) | **Forja 26** | 1996 | Perua | Perua de tração traseira | RWD | 176 cv | 1.160 kg | 502 |
-| ![Fornalha 28, carro de rali low poly da classe C3 Clássico](previas/fornalha.jpg) | **Fornalha 28** | 1998 | Conversível | Conversível de tração traseira | RWD | 172 cv | 1.030 kg | 547 |
-| ![Borralho 30, carro de rali low poly da classe C3 Clássico](previas/borralho.jpg) | **Borralho 30** | 2000 | Furgão | Furgão de tração traseira preparado | RWD | 183 cv | 1.120 kg | 486 |
-| ![Candeia 30, carro de rali low poly da classe C3 Clássico](previas/candeia.jpg) | **Candeia 30** | 2003 | Sedã | Sedã de tração traseira | RWD | 184 cv | 1.130 kg | 535 |
-| ![Lampião 32, carro de rali low poly da classe C3 Clássico](previas/lampiao.jpg) | **Lampião 32** | 2005 | Cupê | Cupê de tração traseira | RWD | 188 cv | 1.150 kg | 541 |
-| ![Rescaldo 32, carro de rali low poly da classe C3 Clássico](previas/rescaldo.jpg) | **Rescaldo 32** | 2006 | Utilitário esportivo | Utilitário esportivo de tração traseira | RWD | 184 cv | 1.120 kg | 504 |
-| ![Fogareiro 35, carro de rali low poly da classe C3 Clássico](previas/fogareiro.jpg) | **Fogareiro 35** | 2007 | Cupê | Cupê de tração traseira | RWD | 185 cv | 1.130 kg | 541 |
+| <img src="previews/rally_coupe_brasa.jpg" width="160" alt="Brasa 24, carro de rali low poly da classe C3 Clássico"> | **Brasa 24**<br>[`rally_coupe_brasa.glb`](models/rally_coupe_brasa.glb) | 1986 | Cupê | Cupê de tração traseira | RWD | 170 cv | 1.050 kg | 529 |
+| <img src="previews/rally_coupe_braseiro.jpg" width="160" alt="Braseiro 25, carro de rali low poly da classe C3 Clássico"> | **Braseiro 25**<br>[`rally_coupe_braseiro.glb`](models/rally_coupe_braseiro.glb) | 1990 | Cupê | Cupê de tração traseira | RWD | 162 cv | 1.020 kg | 521 |
+| <img src="previews/rally_pickup_ticao.jpg" width="160" alt="Tição 30, carro de rali low poly da classe C3 Clássico"> | **Tição 30**<br>[`rally_pickup_ticao.glb`](models/rally_pickup_ticao.glb) | 1993 | Picape | Picape esportiva de tração traseira | RWD | 187 cv | 1.180 kg | 499 |
+| <img src="previews/rally_hatchback_caldeira.jpg" width="160" alt="Caldeira 28, carro de rali low poly da classe C3 Clássico"> | **Caldeira 28**<br>[`rally_hatchback_caldeira.glb`](models/rally_hatchback_caldeira.glb) | 1995 | Hatch | Hatch de tração traseira | RWD | 167 cv | 1.000 kg | 542 |
+| <img src="previews/rally_wagon_forja.jpg" width="160" alt="Forja 26, carro de rali low poly da classe C3 Clássico"> | **Forja 26**<br>[`rally_wagon_forja.glb`](models/rally_wagon_forja.glb) | 1996 | Perua | Perua de tração traseira | RWD | 176 cv | 1.160 kg | 502 |
+| <img src="previews/rally_convertible_fornalha.jpg" width="160" alt="Fornalha 28, carro de rali low poly da classe C3 Clássico"> | **Fornalha 28**<br>[`rally_convertible_fornalha.glb`](models/rally_convertible_fornalha.glb) | 1998 | Conversível | Conversível de tração traseira | RWD | 172 cv | 1.030 kg | 547 |
+| <img src="previews/rally_van_borralho.jpg" width="160" alt="Borralho 30, carro de rali low poly da classe C3 Clássico"> | **Borralho 30**<br>[`rally_van_borralho.glb`](models/rally_van_borralho.glb) | 2000 | Furgão | Furgão de tração traseira preparado | RWD | 183 cv | 1.120 kg | 486 |
+| <img src="previews/rally_sedan_candeia.jpg" width="160" alt="Candeia 30, carro de rali low poly da classe C3 Clássico"> | **Candeia 30**<br>[`rally_sedan_candeia.glb`](models/rally_sedan_candeia.glb) | 2003 | Sedã | Sedã de tração traseira | RWD | 184 cv | 1.130 kg | 535 |
+| <img src="previews/rally_coupe_lampiao.jpg" width="160" alt="Lampião 32, carro de rali low poly da classe C3 Clássico"> | **Lampião 32**<br>[`rally_coupe_lampiao.glb`](models/rally_coupe_lampiao.glb) | 2005 | Cupê | Cupê de tração traseira | RWD | 188 cv | 1.150 kg | 541 |
+| <img src="previews/rally_suv_rescaldo.jpg" width="160" alt="Rescaldo 32, carro de rali low poly da classe C3 Clássico"> | **Rescaldo 32**<br>[`rally_suv_rescaldo.glb`](models/rally_suv_rescaldo.glb) | 2006 | Utilitário esportivo | Utilitário esportivo de tração traseira | RWD | 184 cv | 1.120 kg | 504 |
+| <img src="previews/rally_coupe_fogareiro.jpg" width="160" alt="Fogareiro 35, carro de rali low poly da classe C3 Clássico"> | **Fogareiro 35**<br>[`rally_coupe_fogareiro.glb`](models/rally_coupe_fogareiro.glb) | 2007 | Cupê | Cupê de tração traseira | RWD | 185 cv | 1.130 kg | 541 |
 
 ### C4 Produção
 
@@ -103,35 +105,35 @@ Carros de série com tração integral e motor turbo. Carrocerias: sedã, perua,
 
 | Prévia | Carro | Ano | Carroceria | Arquétipo | Tração | Potência | Massa | ID |
 |---|---|---|---|---|---|---|---|---|
-| ![Relâmpago 20, carro de rali low poly da classe C4 Produção](previas/relampago.jpg) | **Relâmpago 20** | 1991 | Sedã | Sedã 4x4 turbo | AWD | 190 cv | 1.240 kg | 599 |
-| ![Trovão 4T, carro de rali low poly da classe C4 Produção](previas/trovao.jpg) | **Trovão 4T** | 1992 | Sedã | Sedã de série 4x4 turbo | AWD | 204 cv | 1.300 kg | 605 |
-| ![Trovoada 22, carro de rali low poly da classe C4 Produção](previas/trovoada.jpg) | **Trovoada 22** | 1993 | Perua | Perua 4x4 turbo | AWD | 199 cv | 1.290 kg | 604 |
-| ![Temporal 20, carro de rali low poly da classe C4 Produção](previas/temporal.jpg) | **Temporal 20** | 1997 | Cupê | Cupê 4x4 turbo | AWD | 203 cv | 1.270 kg | 613 |
-| ![Granizo 22, carro de rali low poly da classe C4 Produção](previas/granizo.jpg) | **Granizo 22** | 1998 | Picape | Picape cabine dupla 4x4 turbo | AWD | 220 cv | 1.440 kg | 581 |
-| ![Rajada 20, carro de rali low poly da classe C4 Produção](previas/rajada.jpg) | **Rajada 20** | 1999 | Conversível | Conversível 4x4 turbo | AWD | 200 cv | 1.250 kg | 610 |
-| ![Tormenta 25, carro de rali low poly da classe C4 Produção](previas/tormenta.jpg) | **Tormenta 25** | 2002 | Perua | Perua 4x4 turbo | AWD | 215 cv | 1.390 kg | 602 |
-| ![Aguaceiro 20, carro de rali low poly da classe C4 Produção](previas/aguaceiro.jpg) | **Aguaceiro 20** | 2003 | Minivan | Minivan 4x4 turbo | AWD | 216 cv | 1.440 kg | 558 |
-| ![Borrasca 20, carro de rali low poly da classe C4 Produção](previas/borrasca.jpg) | **Borrasca 20** | 2004 | Utilitário esportivo | Utilitário esportivo 4x4 turbo | AWD | 229 cv | 1.520 kg | 559 |
-| ![Corisco 20, carro de rali low poly da classe C4 Produção](previas/corisco.jpg) | **Corisco 20** | 2007 | Hatch | Hatch 4x4 turbo | AWD | 203 cv | 1.270 kg | 605 |
-| ![Chuvarada 25, carro de rali low poly da classe C4 Produção](previas/chuvarada.jpg) | **Chuvarada 25** | 2008 | Furgão | Furgão 4x4 turbo | AWD | 220 cv | 1.470 kg | 541 |
+| <img src="previews/rally_sedan_relampago.jpg" width="160" alt="Relâmpago 20, carro de rali low poly da classe C4 Produção"> | **Relâmpago 20**<br>[`rally_sedan_relampago.glb`](models/rally_sedan_relampago.glb) | 1991 | Sedã | Sedã 4x4 turbo | AWD | 190 cv | 1.240 kg | 599 |
+| <img src="previews/rally_sedan_trovao.jpg" width="160" alt="Trovão 4T, carro de rali low poly da classe C4 Produção"> | **Trovão 4T**<br>[`rally_sedan_trovao.glb`](models/rally_sedan_trovao.glb) | 1992 | Sedã | Sedã de série 4x4 turbo | AWD | 204 cv | 1.300 kg | 605 |
+| <img src="previews/rally_wagon_trovoada.jpg" width="160" alt="Trovoada 22, carro de rali low poly da classe C4 Produção"> | **Trovoada 22**<br>[`rally_wagon_trovoada.glb`](models/rally_wagon_trovoada.glb) | 1993 | Perua | Perua 4x4 turbo | AWD | 199 cv | 1.290 kg | 604 |
+| <img src="previews/rally_coupe_temporal.jpg" width="160" alt="Temporal 20, carro de rali low poly da classe C4 Produção"> | **Temporal 20**<br>[`rally_coupe_temporal.glb`](models/rally_coupe_temporal.glb) | 1997 | Cupê | Cupê 4x4 turbo | AWD | 203 cv | 1.270 kg | 613 |
+| <img src="previews/rally_pickup_granizo.jpg" width="160" alt="Granizo 22, carro de rali low poly da classe C4 Produção"> | **Granizo 22**<br>[`rally_pickup_granizo.glb`](models/rally_pickup_granizo.glb) | 1998 | Picape | Picape cabine dupla 4x4 turbo | AWD | 220 cv | 1.440 kg | 581 |
+| <img src="previews/rally_convertible_rajada.jpg" width="160" alt="Rajada 20, carro de rali low poly da classe C4 Produção"> | **Rajada 20**<br>[`rally_convertible_rajada.glb`](models/rally_convertible_rajada.glb) | 1999 | Conversível | Conversível 4x4 turbo | AWD | 200 cv | 1.250 kg | 610 |
+| <img src="previews/rally_wagon_tormenta.jpg" width="160" alt="Tormenta 25, carro de rali low poly da classe C4 Produção"> | **Tormenta 25**<br>[`rally_wagon_tormenta.glb`](models/rally_wagon_tormenta.glb) | 2002 | Perua | Perua 4x4 turbo | AWD | 215 cv | 1.390 kg | 602 |
+| <img src="previews/rally_minivan_aguaceiro.jpg" width="160" alt="Aguaceiro 20, carro de rali low poly da classe C4 Produção"> | **Aguaceiro 20**<br>[`rally_minivan_aguaceiro.glb`](models/rally_minivan_aguaceiro.glb) | 2003 | Minivan | Minivan 4x4 turbo | AWD | 216 cv | 1.440 kg | 558 |
+| <img src="previews/rally_suv_borrasca.jpg" width="160" alt="Borrasca 20, carro de rali low poly da classe C4 Produção"> | **Borrasca 20**<br>[`rally_suv_borrasca.glb`](models/rally_suv_borrasca.glb) | 2004 | Utilitário esportivo | Utilitário esportivo 4x4 turbo | AWD | 229 cv | 1.520 kg | 559 |
+| <img src="previews/rally_hatchback_corisco.jpg" width="160" alt="Corisco 20, carro de rali low poly da classe C4 Produção"> | **Corisco 20**<br>[`rally_hatchback_corisco.glb`](models/rally_hatchback_corisco.glb) | 2007 | Hatch | Hatch 4x4 turbo | AWD | 203 cv | 1.270 kg | 605 |
+| <img src="previews/rally_van_chuvarada.jpg" width="160" alt="Chuvarada 25, carro de rali low poly da classe C4 Produção"> | **Chuvarada 25**<br>[`rally_van_chuvarada.glb`](models/rally_van_chuvarada.glb) | 2008 | Furgão | Furgão 4x4 turbo | AWD | 220 cv | 1.470 kg | 541 |
 
 ### C5 Elite
 
-Protótipos de rali, tração integral e motor 1.6 turbo. Carrocerias: hatch, cupê, sedã, minivan, perua, picape, utilitário esportivo. 11 carros, ID de 647 a 727, potência de 218 a 242 cv, massa de NaN a NaN kg.
+Protótipos de rali, tração integral e motor 1.6 turbo. Carrocerias: hatch, cupê, sedã, minivan, perua, picape, utilitário esportivo. 11 carros, ID de 647 a 727, potência de 218 a 242 cv, massa de 1.090 a 1.290 kg.
 
 | Prévia | Carro | Ano | Carroceria | Arquétipo | Tração | Potência | Massa | ID |
 |---|---|---|---|---|---|---|---|---|
-| ![Quartzo 16, carro de rali low poly da classe C5 Elite](previas/quartzo.jpg) | **Quartzo 16** | 1992 | Hatch | Protótipo de rali sobre base de hatch | AWD | 218 cv | 1.090 kg | 702 |
-| ![Basalto 16, carro de rali low poly da classe C5 Elite](previas/basalto.jpg) | **Basalto 16** | 1995 | Cupê | Protótipo de rali sobre base de cupê | AWD | 233 cv | 1.130 kg | 725 |
-| ![Granito 16, carro de rali low poly da classe C5 Elite](previas/granito.jpg) | **Granito 16** | 1997 | Sedã | Protótipo de rali sobre base de sedã | AWD | 224 cv | 1.230 kg | 668 |
-| ![Malaquita 16, carro de rali low poly da classe C5 Elite](previas/malaquita.jpg) | **Malaquita 16** | 1999 | Minivan | Protótipo de rali sobre base de minivan | AWD | 238 cv | 1.270 kg | 650 |
-| ![Turmalina 16, carro de rali low poly da classe C5 Elite](previas/turmalina.jpg) | **Turmalina 16** | 2000 | Hatch | Protótipo de rali sobre base de hatch | AWD | 233 cv | 1.120 kg | 726 |
-| ![Jaspe 16, carro de rali low poly da classe C5 Elite](previas/jaspe.jpg) | **Jaspe 16** | 2001 | Perua | Protótipo de rali sobre base de perua | AWD | 228 cv | 1.290 kg | 647 |
-| ![Obsidiana 16, carro de rali low poly da classe C5 Elite](previas/obsidiana.jpg) | **Obsidiana 16** | 2003 | Picape | Protótipo de rali sobre base de picape | AWD | 239 cv | 1.200 kg | 679 |
-| ![Ágata 16, carro de rali low poly da classe C5 Elite](previas/agata.jpg) | **Ágata 16** | 2004 | Hatch | Protótipo de rali sobre base de hatch | AWD | 239 cv | 1.150 kg | 727 |
-| ![Citrino 16, carro de rali low poly da classe C5 Elite](previas/citrino.jpg) | **Citrino 16** | 2006 | Utilitário esportivo | Protótipo de rali sobre base de utilitário esportivo | AWD | 242 cv | 1.270 kg | 653 |
-| ![Scitizia R5, carro de rali low poly da classe C5 Elite](previas/scitizia.jpg) | **Scitizia R5** | 2008 | Hatch | Protótipo de rali sobre base de hatch | AWD | 228 cv | NaN kg | 708 |
-| ![Ametista 16, carro de rali low poly da classe C5 Elite](previas/ametista.jpg) | **Ametista 16** | 2009 | Hatch | Protótipo de rali sobre base de hatch | AWD | 238 cv | 1.170 kg | 718 |
+| <img src="previews/rally_hatchback_quartzo.jpg" width="160" alt="Quartzo 16, carro de rali low poly da classe C5 Elite"> | **Quartzo 16**<br>[`rally_hatchback_quartzo.glb`](models/rally_hatchback_quartzo.glb) | 1992 | Hatch | Protótipo de rali sobre base de hatch | AWD | 218 cv | 1.090 kg | 702 |
+| <img src="previews/rally_coupe_basalto.jpg" width="160" alt="Basalto 16, carro de rali low poly da classe C5 Elite"> | **Basalto 16**<br>[`rally_coupe_basalto.glb`](models/rally_coupe_basalto.glb) | 1995 | Cupê | Protótipo de rali sobre base de cupê | AWD | 233 cv | 1.130 kg | 725 |
+| <img src="previews/rally_sedan_granito.jpg" width="160" alt="Granito 16, carro de rali low poly da classe C5 Elite"> | **Granito 16**<br>[`rally_sedan_granito.glb`](models/rally_sedan_granito.glb) | 1997 | Sedã | Protótipo de rali sobre base de sedã | AWD | 224 cv | 1.230 kg | 668 |
+| <img src="previews/rally_minivan_malaquita.jpg" width="160" alt="Malaquita 16, carro de rali low poly da classe C5 Elite"> | **Malaquita 16**<br>[`rally_minivan_malaquita.glb`](models/rally_minivan_malaquita.glb) | 1999 | Minivan | Protótipo de rali sobre base de minivan | AWD | 238 cv | 1.270 kg | 650 |
+| <img src="previews/rally_hatchback_turmalina.jpg" width="160" alt="Turmalina 16, carro de rali low poly da classe C5 Elite"> | **Turmalina 16**<br>[`rally_hatchback_turmalina.glb`](models/rally_hatchback_turmalina.glb) | 2000 | Hatch | Protótipo de rali sobre base de hatch | AWD | 233 cv | 1.120 kg | 726 |
+| <img src="previews/rally_wagon_jaspe.jpg" width="160" alt="Jaspe 16, carro de rali low poly da classe C5 Elite"> | **Jaspe 16**<br>[`rally_wagon_jaspe.glb`](models/rally_wagon_jaspe.glb) | 2001 | Perua | Protótipo de rali sobre base de perua | AWD | 228 cv | 1.290 kg | 647 |
+| <img src="previews/rally_pickup_obsidiana.jpg" width="160" alt="Obsidiana 16, carro de rali low poly da classe C5 Elite"> | **Obsidiana 16**<br>[`rally_pickup_obsidiana.glb`](models/rally_pickup_obsidiana.glb) | 2003 | Picape | Protótipo de rali sobre base de picape | AWD | 239 cv | 1.200 kg | 679 |
+| <img src="previews/rally_hatchback_agata.jpg" width="160" alt="Ágata 16, carro de rali low poly da classe C5 Elite"> | **Ágata 16**<br>[`rally_hatchback_agata.glb`](models/rally_hatchback_agata.glb) | 2004 | Hatch | Protótipo de rali sobre base de hatch | AWD | 239 cv | 1.150 kg | 727 |
+| <img src="previews/rally_suv_citrino.jpg" width="160" alt="Citrino 16, carro de rali low poly da classe C5 Elite"> | **Citrino 16**<br>[`rally_suv_citrino.glb`](models/rally_suv_citrino.glb) | 2006 | Utilitário esportivo | Protótipo de rali sobre base de utilitário esportivo | AWD | 242 cv | 1.270 kg | 653 |
+| <img src="previews/rally_hatchback_turquesa.jpg" width="160" alt="Turquesa R5, carro de rali low poly da classe C5 Elite"> | **Turquesa R5**<br>[`rally_hatchback_turquesa.glb`](models/rally_hatchback_turquesa.glb) | 2008 | Hatch | Protótipo de rali sobre base de hatch | AWD | 228 cv | 1.150 kg | 708 |
+| <img src="previews/rally_hatchback_ametista.jpg" width="160" alt="Ametista 16, carro de rali low poly da classe C5 Elite"> | **Ametista 16**<br>[`rally_hatchback_ametista.glb`](models/rally_hatchback_ametista.glb) | 2009 | Hatch | Protótipo de rali sobre base de hatch | AWD | 238 cv | 1.170 kg | 718 |
 
 ### C6 Grupo Livre
 
@@ -139,17 +141,17 @@ Monstros sem restrição, tração integral e motores turbo de 2.1 a 2.7. Carroc
 
 | Prévia | Carro | Ano | Carroceria | Arquétipo | Tração | Potência | Massa | ID |
 |---|---|---|---|---|---|---|---|---|
-| ![Vendaval B, carro de rali low poly da classe C6 Grupo Livre](previas/vendaval.jpg) | **Vendaval B** | 1985 | Hatch | Monstro sem restrição sobre base de hatch | AWD | 306 cv | 1.100 kg | 896 |
-| ![Ventania 21, carro de rali low poly da classe C6 Grupo Livre](previas/ventania.jpg) | **Ventania 21** | 1991 | Hatch | Monstro sem restrição sobre base de hatch | AWD | 301 cv | 1.030 kg | 909 |
-| ![Lestada 22, carro de rali low poly da classe C6 Grupo Livre](previas/lestada.jpg) | **Lestada 22** | 1993 | Furgão | Monstro sem restrição sobre base de furgão | AWD | 344 cv | 1.250 kg | 841 |
-| ![Redemoinho 22, carro de rali low poly da classe C6 Grupo Livre](previas/redemoinho.jpg) | **Redemoinho 22** | 1994 | Cupê | Monstro sem restrição sobre base de cupê | AWD | 330 cv | 1.080 kg | 917 |
-| ![Minuano 23, carro de rali low poly da classe C6 Grupo Livre](previas/minuano.jpg) | **Minuano 23** | 1996 | Sedã | Monstro sem restrição sobre base de sedã | AWD | 316 cv | 1.180 kg | 875 |
-| ![Lufada 24, carro de rali low poly da classe C6 Grupo Livre](previas/lufada.jpg) | **Lufada 24** | 1999 | Hatch | Monstro sem restrição sobre base de hatch | AWD | 318 cv | 1.060 kg | 914 |
-| ![Rabanada 24, carro de rali low poly da classe C6 Grupo Livre](previas/rabanada.jpg) | **Rabanada 24** | 2001 | Minivan | Monstro sem restrição sobre base de minivan | AWD | 341 cv | 1.220 kg | 871 |
-| ![Procela 25, carro de rali low poly da classe C6 Grupo Livre](previas/procela.jpg) | **Procela 25** | 2003 | Conversível | Monstro sem restrição sobre base de conversível | AWD | 337 cv | 1.200 kg | 907 |
-| ![Rebojo 26, carro de rali low poly da classe C6 Grupo Livre](previas/rebojo.jpg) | **Rebojo 26** | 2005 | Hatch | Monstro sem restrição sobre base de hatch | AWD | 309 cv | 1.100 kg | 902 |
-| ![Aracati 25, carro de rali low poly da classe C6 Grupo Livre](previas/aracati.jpg) | **Aracati 25** | 2008 | Utilitário esportivo | Monstro sem restrição sobre base de utilitário esportivo | AWD | 337 cv | 1.210 kg | 862 |
-| ![Terral 27, carro de rali low poly da classe C6 Grupo Livre](previas/terral.jpg) | **Terral 27** | 2010 | Hatch | Monstro sem restrição sobre base de hatch | AWD | 325 cv | 1.190 kg | 893 |
+| <img src="previews/rally_hatchback_vendaval.jpg" width="160" alt="Vendaval B, carro de rali low poly da classe C6 Grupo Livre"> | **Vendaval B**<br>[`rally_hatchback_vendaval.glb`](models/rally_hatchback_vendaval.glb) | 1985 | Hatch | Monstro sem restrição sobre base de hatch | AWD | 306 cv | 1.100 kg | 896 |
+| <img src="previews/rally_hatchback_ventania.jpg" width="160" alt="Ventania 21, carro de rali low poly da classe C6 Grupo Livre"> | **Ventania 21**<br>[`rally_hatchback_ventania.glb`](models/rally_hatchback_ventania.glb) | 1991 | Hatch | Monstro sem restrição sobre base de hatch | AWD | 301 cv | 1.030 kg | 909 |
+| <img src="previews/rally_van_lestada.jpg" width="160" alt="Lestada 22, carro de rali low poly da classe C6 Grupo Livre"> | **Lestada 22**<br>[`rally_van_lestada.glb`](models/rally_van_lestada.glb) | 1993 | Furgão | Monstro sem restrição sobre base de furgão | AWD | 344 cv | 1.250 kg | 841 |
+| <img src="previews/rally_coupe_redemoinho.jpg" width="160" alt="Redemoinho 22, carro de rali low poly da classe C6 Grupo Livre"> | **Redemoinho 22**<br>[`rally_coupe_redemoinho.glb`](models/rally_coupe_redemoinho.glb) | 1994 | Cupê | Monstro sem restrição sobre base de cupê | AWD | 330 cv | 1.080 kg | 917 |
+| <img src="previews/rally_sedan_minuano.jpg" width="160" alt="Minuano 23, carro de rali low poly da classe C6 Grupo Livre"> | **Minuano 23**<br>[`rally_sedan_minuano.glb`](models/rally_sedan_minuano.glb) | 1996 | Sedã | Monstro sem restrição sobre base de sedã | AWD | 316 cv | 1.180 kg | 875 |
+| <img src="previews/rally_hatchback_lufada.jpg" width="160" alt="Lufada 24, carro de rali low poly da classe C6 Grupo Livre"> | **Lufada 24**<br>[`rally_hatchback_lufada.glb`](models/rally_hatchback_lufada.glb) | 1999 | Hatch | Monstro sem restrição sobre base de hatch | AWD | 318 cv | 1.060 kg | 914 |
+| <img src="previews/rally_minivan_rabanada.jpg" width="160" alt="Rabanada 24, carro de rali low poly da classe C6 Grupo Livre"> | **Rabanada 24**<br>[`rally_minivan_rabanada.glb`](models/rally_minivan_rabanada.glb) | 2001 | Minivan | Monstro sem restrição sobre base de minivan | AWD | 341 cv | 1.220 kg | 871 |
+| <img src="previews/rally_convertible_procela.jpg" width="160" alt="Procela 25, carro de rali low poly da classe C6 Grupo Livre"> | **Procela 25**<br>[`rally_convertible_procela.glb`](models/rally_convertible_procela.glb) | 2003 | Conversível | Monstro sem restrição sobre base de conversível | AWD | 337 cv | 1.200 kg | 907 |
+| <img src="previews/rally_hatchback_rebojo.jpg" width="160" alt="Rebojo 26, carro de rali low poly da classe C6 Grupo Livre"> | **Rebojo 26**<br>[`rally_hatchback_rebojo.glb`](models/rally_hatchback_rebojo.glb) | 2005 | Hatch | Monstro sem restrição sobre base de hatch | AWD | 309 cv | 1.100 kg | 902 |
+| <img src="previews/rally_suv_aracati.jpg" width="160" alt="Aracati 25, carro de rali low poly da classe C6 Grupo Livre"> | **Aracati 25**<br>[`rally_suv_aracati.glb`](models/rally_suv_aracati.glb) | 2008 | Utilitário esportivo | Monstro sem restrição sobre base de utilitário esportivo | AWD | 337 cv | 1.210 kg | 862 |
+| <img src="previews/rally_hatchback_terral.jpg" width="160" alt="Terral 27, carro de rali low poly da classe C6 Grupo Livre"> | **Terral 27**<br>[`rally_hatchback_terral.glb`](models/rally_hatchback_terral.glb) | 2010 | Hatch | Monstro sem restrição sobre base de hatch | AWD | 325 cv | 1.190 kg | 893 |
 
 ### C7 Off-road
 
@@ -157,21 +159,21 @@ Rali cross-country, tração integral, os carros mais pesados da frota. Carrocer
 
 | Prévia | Carro | Ano | Carroceria | Arquétipo | Tração | Potência | Massa | ID |
 |---|---|---|---|---|---|---|---|---|
-| ![Lajedo 32, carro de rali low poly da classe C7 Off-road](previas/lajedo.jpg) | **Lajedo 32** | 1990 | Furgão | Furgão de rali cross-country | AWD | 275 cv | 2.000 kg | 522 |
-| ![Atoleiro 31, carro de rali low poly da classe C7 Off-road](previas/atoleiro.jpg) | **Atoleiro 31** | 1992 | Conversível | Utilitário aberto de rali cross-country | AWD | 238 cv | 1.630 kg | 553 |
-| ![Jararaca 30, carro de rali low poly da classe C7 Off-road](previas/jararaca.jpg) | **Jararaca 30** | 1995 | Picape | Picape de rali cross-country | AWD | 283 cv | 1.900 kg | 565 |
-| ![Baixio 28, carro de rali low poly da classe C7 Off-road](previas/baixio.jpg) | **Baixio 28** | 1996 | Hatch | Hatch elevado 4x4 de rali cross-country | AWD | 246 cv | 1.680 kg | 556 |
-| ![Boqueirão 34, carro de rali low poly da classe C7 Off-road](previas/boqueirao.jpg) | **Boqueirão 34** | 1997 | Utilitário esportivo | Utilitário esportivo de rali cross-country | AWD | 279 cv | 1.860 kg | 564 |
-| ![Chapada 33, carro de rali low poly da classe C7 Off-road](previas/chapada.jpg) | **Chapada 33** | 1998 | Perua | Perua 4x4 de rali cross-country | AWD | 296 cv | 2.030 kg | 565 |
-| ![Grota 35, carro de rali low poly da classe C7 Off-road](previas/grota.jpg) | **Grota 35** | 2001 | Picape | Picape cabine dupla de rali cross-country | AWD | 280 cv | 2.030 kg | 540 |
-| ![Vereda 30, carro de rali low poly da classe C7 Off-road](previas/vereda.jpg) | **Vereda 30** | 2004 | Minivan | Minivan 4x4 de rali cross-country | AWD | 259 cv | 1.810 kg | 552 |
-| ![Caatinga 36, carro de rali low poly da classe C7 Off-road](previas/caatinga.jpg) | **Caatinga 36** | 2005 | Utilitário esportivo | Utilitário esportivo de rali cross-country | AWD | 265 cv | 1.900 kg | 539 |
-| ![Tabuleiro 37, carro de rali low poly da classe C7 Off-road](previas/tabuleiro.jpg) | **Tabuleiro 37** | 2008 | Picape | Picape cabine dupla de rali cross-country | AWD | 286 cv | 2.050 kg | 545 |
-| ![Serrote 32, carro de rali low poly da classe C7 Off-road](previas/serrote.jpg) | **Serrote 32** | 2009 | Cupê | Cupê elevado 4x4 de rali cross-country | AWD | 267 cv | 1.750 kg | 590 |
+| <img src="previews/rally_van_lajedo.jpg" width="160" alt="Lajedo 32, carro de rali low poly da classe C7 Off-road"> | **Lajedo 32**<br>[`rally_van_lajedo.glb`](models/rally_van_lajedo.glb) | 1990 | Furgão | Furgão de rali cross-country | AWD | 275 cv | 2.000 kg | 522 |
+| <img src="previews/rally_convertible_atoleiro.jpg" width="160" alt="Atoleiro 31, carro de rali low poly da classe C7 Off-road"> | **Atoleiro 31**<br>[`rally_convertible_atoleiro.glb`](models/rally_convertible_atoleiro.glb) | 1992 | Conversível | Utilitário aberto de rali cross-country | AWD | 238 cv | 1.630 kg | 553 |
+| <img src="previews/rally_pickup_jararaca.jpg" width="160" alt="Jararaca 30, carro de rali low poly da classe C7 Off-road"> | **Jararaca 30**<br>[`rally_pickup_jararaca.glb`](models/rally_pickup_jararaca.glb) | 1995 | Picape | Picape de rali cross-country | AWD | 283 cv | 1.900 kg | 565 |
+| <img src="previews/rally_hatchback_baixio.jpg" width="160" alt="Baixio 28, carro de rali low poly da classe C7 Off-road"> | **Baixio 28**<br>[`rally_hatchback_baixio.glb`](models/rally_hatchback_baixio.glb) | 1996 | Hatch | Hatch elevado 4x4 de rali cross-country | AWD | 246 cv | 1.680 kg | 556 |
+| <img src="previews/rally_suv_boqueirao.jpg" width="160" alt="Boqueirão 34, carro de rali low poly da classe C7 Off-road"> | **Boqueirão 34**<br>[`rally_suv_boqueirao.glb`](models/rally_suv_boqueirao.glb) | 1997 | Utilitário esportivo | Utilitário esportivo de rali cross-country | AWD | 279 cv | 1.860 kg | 564 |
+| <img src="previews/rally_wagon_chapada.jpg" width="160" alt="Chapada 33, carro de rali low poly da classe C7 Off-road"> | **Chapada 33**<br>[`rally_wagon_chapada.glb`](models/rally_wagon_chapada.glb) | 1998 | Perua | Perua 4x4 de rali cross-country | AWD | 296 cv | 2.030 kg | 565 |
+| <img src="previews/rally_pickup_grota.jpg" width="160" alt="Grota 35, carro de rali low poly da classe C7 Off-road"> | **Grota 35**<br>[`rally_pickup_grota.glb`](models/rally_pickup_grota.glb) | 2001 | Picape | Picape cabine dupla de rali cross-country | AWD | 280 cv | 2.030 kg | 540 |
+| <img src="previews/rally_minivan_vereda.jpg" width="160" alt="Vereda 30, carro de rali low poly da classe C7 Off-road"> | **Vereda 30**<br>[`rally_minivan_vereda.glb`](models/rally_minivan_vereda.glb) | 2004 | Minivan | Minivan 4x4 de rali cross-country | AWD | 259 cv | 1.810 kg | 552 |
+| <img src="previews/rally_suv_caatinga.jpg" width="160" alt="Caatinga 36, carro de rali low poly da classe C7 Off-road"> | **Caatinga 36**<br>[`rally_suv_caatinga.glb`](models/rally_suv_caatinga.glb) | 2005 | Utilitário esportivo | Utilitário esportivo de rali cross-country | AWD | 265 cv | 1.900 kg | 539 |
+| <img src="previews/rally_pickup_tabuleiro.jpg" width="160" alt="Tabuleiro 37, carro de rali low poly da classe C7 Off-road"> | **Tabuleiro 37**<br>[`rally_pickup_tabuleiro.glb`](models/rally_pickup_tabuleiro.glb) | 2008 | Picape | Picape cabine dupla de rali cross-country | AWD | 286 cv | 2.050 kg | 545 |
+| <img src="previews/rally_coupe_serrote.jpg" width="160" alt="Serrote 32, carro de rali low poly da classe C7 Off-road"> | **Serrote 32**<br>[`rally_coupe_serrote.glb`](models/rally_coupe_serrote.glb) | 2009 | Cupê | Cupê elevado 4x4 de rali cross-country | AWD | 267 cv | 1.750 kg | 590 |
 
 ## Carros de rua de série
 
-Os 12 carros de rua usam proporções de carros comuns de cada época (comprimento, entre-eixos, altura, balanço, rodas pequenas de aro 13 a 16) e física de carro de série: massa, potência, torque, escalonamento de marchas e relação final do tipo de carro. As marcas são inventadas e aparecem no campo `marca` da ficha e do catálogo. Eles saem com acabamento de série (`"decoracao": "rua"` na ficha): sem número de competição, faixas no capô, faróis de milha nem para-barros, com placa de época inventada (amarela até os anos 80, cinza depois), frisos, maçanetas, lanternas com moldura, retrovisores pretos ou cromados, calotas e pneus de rua.
+Os 12 carros de rua usam proporções de carros comuns de cada época (comprimento, entre-eixos, altura, balanço, rodas pequenas de aro 13 a 16) e física de carro de série: massa, potência, torque, escalonamento de marchas e relação final do tipo de carro. As marcas são inventadas e aparecem no campo `marca` da ficha e `brand` do catálogo. Eles saem com acabamento de série (`"decoracao": "rua"` na ficha): sem número de competição, faixas no capô, faróis de milha nem para-barros, com placa de época inventada (amarela até os anos 80, cinza depois), frisos, maçanetas, lanternas com moldura, retrovisores pretos ou cromados, calotas e pneus de rua.
 
 | Carro | Classe | Marca fictícia | Ano | Carroceria | Tipo de carro |
 |---|---|---|---|---|---|
@@ -201,61 +203,78 @@ O período do ano de cada carro aparece nas proporções e nos detalhes da carro
 
 ## Pastas
 
-- `modelos/<id>.glb`: o carro pronto para uso em tempo real.
-- `texturas/<id>_carroceria.png` e `texturas/<id>_roda.png` (e `texturas/<id>_placa.png` nos carros de rua): as texturas em PNG (as mesmas que vão dentro do `.glb`).
-- `texturas_hd/<id>_carroceria.webp`, `<id>_roda.webp` (e `<id>_placa.webp`): as mesmas texturas oito vezes maiores (2048×2048, 1024×512 e 1024×320 px), pintadas de novo pelo gerador com detalhe que só aparece de perto (juntas, borrachas dos vidros, rebites, desgaste, grão da pintura, desenho do pneu, porcas, letras lisas na placa). Usam o mesmo mapeamento UV: basta trocar a imagem do material.
-- `previas/<id>.jpg`: quatro vistas de cada carro.
-- `fichas/<id>.json`: ficha do carro no jogo, com nome, classe, ano, carroceria, arquétipo, motor e tração (e a marca fictícia, nos carros de rua). A seção `fisica` traz massa, medidas, eixos, bitolas, rodas, potência e tração; a seção `forma` traz os parâmetros que geram a carroceria (perfil, cabine, faróis, cores, pintura e acessórios).
-- `catalogo.json`: lista dos 89 carros com classe, ano, carroceria, arquétipo, tração, potência, massa, ID e os caminhos do modelo, da prévia, da ficha e das texturas.
-- `docs/`: imagem de capa.
+- `models/<id>.glb`: o carro pronto para uso em tempo real (89 arquivos). O id diz o tipo, a carroceria e o nome: `rally_hatchback_agata`, `street_sedan_...`.
+- `textures/<id>_body.png` e `textures/<id>_wheel.png` (e `textures/<id>_plate.png` nos carros de rua): as texturas em PNG, as mesmas que vão dentro do `.glb` (190 arquivos).
+- `textures_hd/<id>_body.webp`, `<id>_wheel.webp` (e `<id>_plate.webp`): as mesmas texturas oito vezes maiores (2048×2048, 1024×512 e 1024×320 px), pintadas de novo pelo gerador com detalhe que só aparece de perto (juntas, borrachas dos vidros, rebites, desgaste, grão da pintura, desenho do pneu, porcas, letras lisas na placa). Usam o mesmo mapeamento UV: basta trocar a imagem do material (190 arquivos).
+- `previews/<id>.jpg`: quatro vistas de cada carro.
+- `specs/<id>.json`: a ficha do carro, com os nomes de campo do gerador (em português, ver a pergunta sobre as fichas abaixo).
+- `exhaust_tips.json`: a ponteira do escapamento de cada carro (tipo, forma, diâmetro, acabamento, centro de cada boca, direção do gás e a caixa do cano original, para esconder ao desenhar uma ponteira própria).
+- `catalog.json`: lista dos 89 carros com classe, ano, carroceria, arquétipo, motor, tração, potência, massa, ID, triângulos e os caminhos do modelo, da prévia, da ficha e das texturas.
+- `docs/`: o mosaico com todos os carros.
+- `llms.txt`: resumo do pacote em texto simples, para buscadores e assistentes.
 
 ## Como usar os modelos
 
 - Metros, eixo Y para cima. A frente do carro aponta para +Z e a esquerda para +X. A origem fica no chão, entre os eixos.
 - Objetos de cada arquivo:
-  - `Carroceria`: carroceria, vidros e acessórios fixos, com vários materiais.
-  - `Porta_E`, `Porta_D` (e `Porta_TE`, `Porta_TD` nos de 4 portas), `Capo` e `Tampa` (ou `Tampa_E`/`Tampa_D` nos furgões): nós vazios na dobradiça com a malha filha `<nome>_malha`. Fechados, ficam no lugar exato da lataria. Os `extras` do nó dizem como abrir: `movimento` ("giro" ou "corre"), `eixo` e `angulo` (graus, no referencial do arquivo) ou `desloca` (metros, porta corrediça).
-  - `Farol` e `Lanterna`: películas sobre as lentes, com materiais próprios (`Farol`, `Lanterna`), para acender com emissão. `Interior`: caixas escuras por dentro, que aparecem quando uma peça abre.
-  - `Roda_DE`, `Roda_DD`, `Roda_TE`, `Roda_TD`: as quatro rodas (dianteira/traseira, esquerda/direita), com a origem no centro da roda. Gire em torno do eixo X para rodar e em torno de Y para esterçar.
-  - `Pinca_XX` (só no Scitizia R5): pinças de freio, que esterçam mas não giram.
-  - `Sombra`: uma mancha escura com transparência para pôr no chão sob o carro.
+  - `Body`: carroceria, vidros e acessórios fixos, com vários materiais.
+  - `Door_L`, `Door_R` (e `Door_RL`, `Door_RR` nos de 4 portas), `Hood` e `Tailgate` (ou `Tailgate_L`/`Tailgate_R` nos furgões): nós vazios na dobradiça com a malha filha `<nome>_mesh`. Fechados, ficam no lugar exato da lataria. Os `extras` do nó dizem como abrir: `part` ("door", "hood", "tailgate"), `motion` ("swing" ou "slide"), `axis` e `angle_deg` (graus, no referencial do arquivo) ou `slide_m` (metros, porta corrediça).
+  - `Headlights` e `Taillights`: películas sobre as lentes, com materiais próprios, para acender com emissão.
+  - `Interior`: bancos da frente, painel, volante e fundo do porta-malas, visíveis pelos vidros fumê; nos de rali, assoalho, escoras da gaiola e estepe no lugar do banco traseiro. O `extras.dashboard` do nó dá o ponto do painel.
+  - `Wheel_FL`, `Wheel_FR`, `Wheel_RL`, `Wheel_RR`: as quatro rodas (F dianteira, R traseira, L esquerda, R direita), com a origem no centro da roda. Gire em torno do eixo X para rodar e em torno de Y para esterçar.
+  - `Caliper_XX` (só no Turquesa R5): pinças de freio, que esterçam mas não giram.
+  - `Shadow`: uma mancha escura com transparência para pôr no chão sob o carro.
 - Materiais sem brilho combinam com o visual: difuso simples, filtro bilinear e neblina por distância.
 
 ## Perguntas frequentes
 
-**Em que formato estão os carros?**
-Em glTF 2.0 binário (`.glb`), um arquivo por carro, com malhas, materiais e texturas embutidos. As texturas também estão soltas em PNG na pasta `texturas/`.
+### Posso usar os carros num jogo comercial?
 
-**Qual a escala e a orientação dos modelos?**
-A escala é em metros, com Y para cima, a frente do carro em +Z e a esquerda em +X. A origem fica no chão, no meio do entre-eixos.
+Sim. O pacote está em domínio público (CC0 1.0): use, modifique e redistribua os modelos, inclusive em projetos comerciais, sem pedir licença nem dar crédito. O crédito a Kayque Rotondo é bem-vindo.
 
-**Posso importar em qualquer motor de jogo ou programa 3D?**
+### Em que formato estão os carros?
+
+Em glTF 2.0 binário (`.glb`), um arquivo por carro, com malhas, materiais e texturas embutidos. As texturas também estão soltas em PNG na pasta `textures/`.
+
+### Posso importar em qualquer motor de jogo ou programa 3D?
+
 Sim, em qualquer motor, biblioteca web ou editor 3D que leia glTF 2.0. Não há extensões proprietárias: só malhas, materiais simples e texturas PNG.
 
-**Quantos triângulos tem cada carro?**
+### Qual a escala e a orientação dos modelos?
+
+A escala é em metros, com Y para cima, a frente do carro em +Z e a esquerda em +X. A origem fica no chão, no meio do entre-eixos.
+
+### Quantos triângulos tem cada carro?
+
 Entre 2.844 e 4.506 triângulos, contando carroceria, rodas e sombra. Os arquivos têm de 152 a 230 KB.
 
-**Que texturas os carros usam?**
-Uma textura de 256×256 px para a carroceria (pintura, faróis, números e detalhes) e uma de 128×64 px para as rodas; os carros de rua têm mais uma, de 128×40 px, com a placa. O visual pede filtro bilinear e materiais sem brilho. Para ver de perto, a pasta `texturas_hd/` traz as mesmas texturas em alta (WebP, 8× maiores), com o mesmo UV.
+### Que texturas os carros usam?
 
-**As rodas giram e esterçam?**
-Sim. Cada roda é um objeto separado com a origem no centro: gire em torno do eixo X para rodar e em torno do eixo Y para esterçar.
+Uma textura de 256×256 px para a carroceria (pintura, faróis, números e detalhes) e uma de 128×64 px para as rodas; os carros de rua têm mais uma, de 128×40 px, com a placa. O visual pede filtro bilinear e materiais sem brilho. Para ver de perto, a pasta `textures_hd/` traz as mesmas texturas em alta (WebP, 8× maiores), com o mesmo UV.
 
-**Os carros copiam modelos reais?**
+### As portas abrem e as rodas giram?
+
+Sim. Portas, capô e tampa são objetos separados com pivô na dobradiça, e cada roda é um objeto separado com a origem no centro: gire em torno do eixo X para rodar e em torno do eixo Y para esterçar.
+
+### Os carros copiam modelos reais?
+
 Não. Todos os carros, nomes, marcas e pinturas são fictícios, inspirados só em arquétipos genéricos (hatch popular, kit car, cupê de tração traseira, sedã 4x4 turbo, protótipo, picape cross-country, carros de rua comuns de cada época), sem fabricante, modelo ou patrocinador real.
 
-**O que tem nas fichas JSON?**
-Cada `fichas/<id>.json` traz identificação (nome, classe, ano, carroceria, arquétipo, motor, tração e, nos carros de rua, a marca fictícia e o torque), a seção `fisica` usada pelo jogo (massa, medidas, eixos, bitolas, raio das rodas, potência, marchas) e a seção `forma`, com os parâmetros que geram a carroceria.
+### O que tem nas fichas?
 
-**O que é o ID das tabelas?**
-É o Índice de Desempenho do jogo, de 100 a 999, que combina relação peso/potência, velocidade máxima, tração, dirigibilidade e frenagem. Serve para comparar carros de classes diferentes.
+Cada `specs/<id>.json` é a ficha do gerador, com os campos em português: identificação (`nome`, `classe`, `ano`, `carroceria`, `arquetipo`, `motor`, `tracao` e, nos carros de rua, a `marca` fictícia), a seção `fisica` (massa, medidas, eixos, bitolas, raio das rodas, potência, marchas) e a seção `forma`, com os parâmetros que geram a carroceria. O catálogo traz os mesmos dados em inglês.
 
-**Como listar os carros num programa?**
-Leia o [`catalogo.json`](catalogo.json): ele traz os 89 carros com todos os dados das tabelas e os caminhos dos arquivos de cada um.
+### O que é o ID das tabelas?
+
+É o Índice de Desempenho, de 100 a 999, que combina relação peso/potência, velocidade máxima, tração, dirigibilidade e frenagem. Serve para comparar carros de classes diferentes.
+
+### Como listar os carros num programa?
+
+Leia o [`catalog.json`](catalog.json): ele traz os 89 carros com todos os dados das tabelas e os caminhos dos arquivos de cada um.
 
 ## Licença
 
-[CC0 1.0 Universal](LICENSE): domínio público.
+Domínio público ([CC0 1.0](LICENSE)): use, modifique e redistribua, inclusive em projetos comerciais, sem pedir licença nem dar crédito. O crédito a Kayque Rotondo é bem-vindo.
 
 ## Como citar
 

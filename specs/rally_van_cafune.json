@@ -1,0 +1,162 @@
+{
+  "id": "rally_van_cafune",
+  "nome": "Cafuné 1.0",
+  "classe": "C1",
+  "ano": 1998,
+  "carroceria": "furgao",
+  "arquetipo": "Furgão compacto de entregas",
+  "motor": "1.0 aspirado",
+  "tracao": "FWD",
+  "numero": 11,
+  "modelo": "models/rally_van_cafune.glb",
+  "fisica": {
+    "massa": 990,
+    "dimensoes": [
+      4.16,
+      1.6,
+      1.9
+    ],
+    "centroMassa": [
+      0,
+      0.61,
+      0.1
+    ],
+    "eixoDianteiro": 1.25,
+    "eixoTraseiro": -1.25,
+    "bitolaDianteira": 1.41,
+    "bitolaTraseira": 1.39,
+    "raioRoda": 0.3,
+    "potencia": 72000,
+    "tracaoDianteira": 1,
+    "arrasto": 1.19,
+    "marchas": [
+      3.45,
+      2.1,
+      1.45,
+      1.1,
+      0.89
+    ],
+    "diferencial": 3.95,
+    "rpmCorte": 7000,
+    "cascas": [
+      [
+        0.78,
+        0.29,
+        2.07,
+        0,
+        0.6,
+        0
+      ],
+      [
+        0.7,
+        0.45,
+        1.37,
+        0,
+        1.45,
+        -0.5
+      ]
+    ],
+    "forcaMax": 3370
+  },
+  "forma": {
+    "tipo": "suv",
+    "carroceria": "furgao",
+    "yFrente": -2.08,
+    "yTras": 2.08,
+    "larg": 0.78,
+    "alarg": 0.02,
+    "zBaixo": 0.27,
+    "perfil": [
+      [
+        -2.08,
+        0.79
+      ],
+      [
+        -1.81,
+        0.87
+      ],
+      [
+        -1.03,
+        0.997
+      ],
+      [
+        0.725,
+        1.011
+      ],
+      [
+        2.08,
+        1.017
+      ]
+    ],
+    "cabine": {
+      "pe": -1.03,
+      "topoD": -0.41,
+      "topoT": 2,
+      "peT": 2.04,
+      "teto": 1.9,
+      "largBase": 0.76,
+      "largTopo": 0.71,
+      "vidros": [
+        [
+          -0.94,
+          -0.373
+        ]
+      ]
+    },
+    "frestas": [
+      -0.77,
+      0.18,
+      0.81
+    ],
+    "portas": 4,
+    "corredica": true,
+    "farol": {
+      "tipo": "oval",
+      "z": 0.74,
+      "x": 0.54,
+      "w": 0.3,
+      "h": 0.14
+    },
+    "lanterna": {
+      "z": 0.767,
+      "x": 0.65,
+      "w": 0.14,
+      "h": 0.3
+    },
+    "cores": {
+      "pintura": [
+        0.1,
+        0.55,
+        0.55
+      ],
+      "secundaria": [
+        0.95,
+        0.85,
+        0.2
+      ],
+      "terciaria": [
+        0.94,
+        0.94,
+        0.92
+      ],
+      "aro": [
+        0.72,
+        0.73,
+        0.76
+      ],
+      "pinca": [
+        0.95,
+        0.85,
+        0.2
+      ]
+    },
+    "pintura": "onda",
+    "parachoque": "escuro",
+    "rodaLargura": 0.18,
+    "raios": 5,
+    "extras": [
+      "para_barro",
+      "escape"
+    ]
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "id": "rally_wagon_forja",
+  "nome": "Forja 26",
+  "classe": "C3",
+  "ano": 1996,
+  "carroceria": "perua",
+  "arquetipo": "Perua de tração traseira",
+  "motor": "2.6 aspirado",
+  "tracao": "RWD",
+  "numero": 27,
+  "modelo": "models/rally_wagon_forja.glb",
+  "fisica": {
+    "massa": 1160,
+    "dimensoes": [
+      4.79,
+      1.7,
+      1.33
+    ],
+    "centroMassa": [
+      0,
+      0.41,
+      0
+    ],
+    "eixoDianteiro": 1.31,
+    "eixoTraseiro": -1.31,
+    "bitolaDianteira": 1.42,
+    "bitolaTraseira": 1.4,
+    "raioRoda": 0.3,
+    "potencia": 129500,
+    "tracaoDianteira": 0,
+    "arrasto": 1.04,
+    "marchas": [
+      3.3,
+      2.1,
+      1.5,
+      1.15,
+      0.92
+    ],
+    "diferencial": 4.1,
+    "rpmCorte": 7400,
+    "cascas": [
+      [
+        0.83,
+        0.24,
+        2.39,
+        0,
+        0.48,
+        -0.09
+      ],
+      [
+        0.65,
+        0.24,
+        1.39,
+        0,
+        1.09,
+        -0.78
+      ]
+    ]
+  },
+  "forma": {
+    "tipo": "sedan",
+    "carroceria": "perua",
+    "yFrente": -2.308,
+    "yTras": 2.482,
+    "larg": 0.81,
+    "alarg": 0.04,
+    "zBaixo": 0.2,
+    "perfil": [
+      [
+        -2.308,
+        0.58
+      ],
+      [
+        -2.038,
+        0.66
+      ],
+      [
+        -0.85,
+        0.81
+      ],
+      [
+        1.016,
+        0.863
+      ],
+      [
+        2.482,
+        0.89
+      ]
+    ],
+    "cabine": {
+      "pe": -0.85,
+      "topoD": -0.07,
+      "topoT": 2.242,
+      "peT": 2.402,
+      "teto": 1.33,
+      "largBase": 0.76,
+      "largTopo": 0.61,
+      "vidros": [
+        [
+          -0.94,
+          -0.635
+        ],
+        [
+          -0.545,
+          -0.078
+        ],
+        [
+          0.012,
+          0.92
+        ]
+      ]
+    },
+    "frestas": [
+      -0.79,
+      0.09,
+      0.87
+    ],
+    "portas": 4,
+    "farol": {
+      "tipo": "oval",
+      "z": 0.53,
+      "x": 0.57,
+      "w": 0.3,
+      "h": 0.14
+    },
+    "lanterna": {
+      "z": 0.745,
+      "x": 0.63,
+      "w": 0.22,
+      "h": 0.15
+    },
+    "cores": {
+      "pintura": [
+        0.08,
+        0.3,
+        0.2
+      ],
+      "secundaria": [
+        0.9,
+        0.85,
+        0.7
+      ],
+      "terciaria": [
+        0.1,
+        0.1,
+        0.12
+      ],
+      "aro": [
+        0.8,
+        0.8,
+        0.82
+      ],
+      "pinca": [
+        0.9,
+        0.85,
+        0.7
+      ]
+    },
+    "pintura": "meio",
+    "parachoque": "escuro",
+    "rodaLargura": 0.2,
+    "raios": 8,
+    "extras": [
+      "aerofolio_teto",
+      "para_barro",
+      "farol_aux2",
+      "escape"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "rally_hatchback_turquesa",
+  "nome": "Turquesa R5",
+  "classe": "C5",
+  "ano": 2008,
+  "carroceria": "hatch",
+  "arquetipo": "Protótipo de rali sobre base de hatch",
+  "motor": "1.6 turbo",
+  "cilindros": 4,
+  "tracao": "AWD",
+  "numero": 5,
+  "modelo": "models/rally_hatchback_turquesa.glb",
+  "fisica": {}
+}

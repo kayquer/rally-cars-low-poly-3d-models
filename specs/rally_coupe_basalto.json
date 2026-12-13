@@ -1,0 +1,163 @@
+{
+  "id": "rally_coupe_basalto",
+  "nome": "Basalto 16",
+  "classe": "C5",
+  "ano": 1995,
+  "carroceria": "cupe",
+  "arquetipo": "Protótipo de rali sobre base de cupê",
+  "motor": "1.6 turbo",
+  "tracao": "AWD",
+  "numero": 51,
+  "modelo": "models/rally_coupe_basalto.glb",
+  "fisica": {
+    "massa": 1130,
+    "dimensoes": [
+      3.99,
+      1.72,
+      1.26
+    ],
+    "centroMassa": [
+      0,
+      0.38,
+      0.05
+    ],
+    "eixoDianteiro": 1.2,
+    "eixoTraseiro": -1.2,
+    "bitolaDianteira": 1.49,
+    "bitolaTraseira": 1.47,
+    "raioRoda": 0.31,
+    "potencia": 171000,
+    "tracaoDianteira": 0.35,
+    "arrasto": 0.96,
+    "diferencial": 4.05,
+    "rpmCorte": 7600,
+    "cascas": [
+      [
+        0.84,
+        0.24,
+        1.99,
+        0,
+        0.45,
+        -0.03
+      ],
+      [
+        0.61,
+        0.24,
+        0.71,
+        0,
+        1.02,
+        -0.42
+      ]
+    ]
+  },
+  "forma": {
+    "tipo": "sedan",
+    "carroceria": "cupe",
+    "yFrente": -1.963,
+    "yTras": 2.027,
+    "larg": 0.76,
+    "alarg": 0.1,
+    "zBaixo": 0.17,
+    "perfil": [
+      [
+        -1.963,
+        0.6
+      ],
+      [
+        -1.693,
+        0.68
+      ],
+      [
+        -0.6,
+        0.76
+      ],
+      [
+        0.419,
+        0.79
+      ],
+      [
+        1.438,
+        0.81
+      ],
+      [
+        2.027,
+        0.81
+      ]
+    ],
+    "cabine": {
+      "pe": -0.6,
+      "topoD": 0.1,
+      "topoT": 0.898,
+      "peT": 1.438,
+      "teto": 1.26,
+      "largBase": 0.71,
+      "largTopo": 0.59,
+      "vidros": [
+        [
+          -0.94,
+          0.254
+        ],
+        [
+          0.344,
+          0.84
+        ]
+      ]
+    },
+    "frestas": [
+      -0.54,
+      0.66
+    ],
+    "portas": 2,
+    "farol": {
+      "tipo": "ret",
+      "z": 0.57,
+      "x": 0.45,
+      "w": 0.3,
+      "h": 0.085
+    },
+    "lanterna": {
+      "z": 0.69,
+      "x": 0.54,
+      "w": 0.3,
+      "h": 0.1
+    },
+    "cores": {
+      "pintura": [
+        0.22,
+        0.22,
+        0.24
+      ],
+      "secundaria": [
+        0.95,
+        0.5,
+        0.08
+      ],
+      "terciaria": [
+        0.94,
+        0.94,
+        0.92
+      ],
+      "aro": [
+        0.95,
+        0.5,
+        0.08
+      ],
+      "pinca": [
+        0.95,
+        0.5,
+        0.08
+      ]
+    },
+    "pintura": "faixa",
+    "parachoque": "escuro",
+    "rodaLargura": 0.22,
+    "raios": 0,
+    "extras": [
+      "aerofolio_teto",
+      "tomada_capo",
+      "para_barro",
+      "farol_aux2",
+      "escape"
+    ]
+  }
+}

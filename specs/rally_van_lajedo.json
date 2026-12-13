@@ -1,0 +1,167 @@
+{
+  "id": "rally_van_lajedo",
+  "nome": "Lajedo 32",
+  "classe": "C7",
+  "ano": 1990,
+  "carroceria": "furgao",
+  "arquetipo": "Furgão de rali cross-country",
+  "motor": "3.0 turbodiesel",
+  "tracao": "AWD",
+  "numero": 71,
+  "modelo": "models/rally_van_lajedo.glb",
+  "fisica": {
+    "massa": 2000,
+    "dimensoes": [
+      4.94,
+      1.98,
+      2.05
+    ],
+    "centroMassa": [
+      0,
+      0.72,
+      0.1
+    ],
+    "eixoDianteiro": 1.44,
+    "eixoTraseiro": -1.44,
+    "bitolaDianteira": 1.69,
+    "bitolaTraseira": 1.67,
+    "raioRoda": 0.4,
+    "curso": 0.42,
+    "potencia": 202000,
+    "tracaoDianteira": 0.55,
+    "arrasto": 1.51,
+    "marchas": [
+      3.8,
+      2.4,
+      1.6,
+      1.2,
+      0.95
+    ],
+    "diferencial": 4.55,
+    "rpmCorte": 6400,
+    "cascas": [
+      [
+        0.97,
+        0.29,
+        2.46,
+        0,
+        0.73,
+        0
+      ],
+      [
+        0.83,
+        0.47,
+        1.62,
+        0,
+        1.58,
+        -0.65
+      ]
+    ]
+  },
+  "forma": {
+    "tipo": "suv",
+    "carroceria": "furgao",
+    "yFrente": -2.47,
+    "yTras": 2.47,
+    "larg": 0.91,
+    "alarg": 0.08,
+    "zBaixo": 0.4,
+    "perfil": [
+      [
+        -2.47,
+        0.963
+      ],
+      [
+        -2.2,
+        1.043
+      ],
+      [
+        -1.14,
+        1.107
+      ],
+      [
+        0.865,
+        1.12
+      ],
+      [
+        2.47,
+        1.127
+      ]
+    ],
+    "cabine": {
+      "pe": -1.14,
+      "topoD": -0.52,
+      "topoT": 2.39,
+      "peT": 2.43,
+      "teto": 2.05,
+      "largBase": 0.89,
+      "largTopo": 0.84,
+      "vidros": [
+        [
+          -0.94,
+          -0.462
+        ]
+      ]
+    },
+    "frestas": [
+      -0.86,
+      0.09,
+      0.9
+    ],
+    "portas": 4,
+    "corredica": true,
+    "farol": {
+      "tipo": "ret",
+      "z": 0.933,
+      "x": 0.6,
+      "w": 0.3,
+      "h": 0.085
+    },
+    "lanterna": {
+      "z": 0.877,
+      "x": 0.78,
+      "w": 0.14,
+      "h": 0.3
+    },
+    "cores": {
+      "pintura": [
+        0.15,
+        0.3,
+        0.15
+      ],
+      "secundaria": [
+        0.85,
+        0.75,
+        0.5
+      ],
+      "terciaria": [
+        0.94,
+        0.94,
+        0.92
+      ],
+      "aro": [
+        0.85,
+        0.75,
+        0.5
+      ],
+      "pinca": [
+        0.85,
+        0.75,
+        0.5
+      ]
+    },
+    "pintura": "listras",
+    "parachoque": "escuro",
+    "rodaLargura": 0.28,
+    "raios": 5,
+    "extras": [
+      "quebra_mato",
+      "snorkel",
+      "estepe_traseiro",
+      "bagageiro",
+      "farol_aux_teto",
+      "para_barro",
+      "escape"
+    ]
+  }
+}

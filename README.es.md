@@ -1,22 +1,26 @@
-# Scitizia Rally Fleet 64
+# Rally Cars Low Poly 3D Models: 89 coches de rally low poly en glTF/GLB con aspecto retro de 64 bits (CC0)
 
 🇬🇧 [English](README.md) · 🇧🇷 [Português](README.pt-BR.md) · 🇪🇸 **Español**
 
-**[Descarga gratuita](https://kkyqr.itch.io/scitizia-rally-fleet-64)** (donación opcional)
+![Mosaico con los 89 coches de rally low poly del paquete](docs/all-rally-cars.jpg)
 
-**Scitizia Rally Fleet 64** (Scitizia: frota 64 bits) es una colección gratuita de **89 coches de rally ficticios en low poly**, con el aspecto retro de las consolas de 64 bits, listos para juegos en tiempo real. Hay 7 clases (C1 Novato a C7 Off-road), de utilitarios a pick-ups de rally raid, con modelos de 1974 a 2010 y nueve tipos de carrocería. 12 son coches de calle de serie de 4 marcas inventadas. Se hicieron para el juego Kaltror Rally; nombres, marcas y decoraciones son inventados.
+**[Descarga gratuita](https://kkyqr.itch.io/rally-cars-low-poly-3d-models)** (donación opcional) · [Vídeo](https://www.youtube.com/watch?v=G-UUvOGup1g)
+
+**Rally Cars Low Poly 3D Models** es una colección gratuita de **89 coches de rally ficticios en low poly**, con el aspecto retro de las consolas de 64 bits, listos para juegos en tiempo real. Hay 7 clases (C1 Novato a C7 Off-road), de utilitarios a pick-ups de rally raid, con modelos de 1974 a 2010 y nueve tipos de carrocería. 12 son coches de calle de serie de 4 marcas inventadas. Nombres, marcas y decoraciones son inventados.
 
 ## Qué incluye
 
 - **7 clases:** C1 Novato (19), C2 Kit Car (15), C3 Clásico (11), C4 Producción (11), C5 Élite (11), C6 Grupo Libre (11), C7 Off-road (11).
-- **Carrocerías:** hatchback 31, cupé 10, familiar 8, pick-up 8, sedán 7, SUV 7, monovolumen 7, descapotable 6, furgoneta 5.
-- **Fichas JSON** con masa, medidas, potencia y marchas de cada coche, y un catálogo con el Índice de Rendimiento (100 a 999).
+- **Carrocerías:** hatchback 31, sedán 7, familiar 8, cupé 10, descapotable 6, SUV 7, pick-up 8, monovolumen 7, furgoneta 5.
+- **Coches de calle de serie:** 12, de las marcas inventadas Ardena, Castrel, Nimbo, Vortan.
+- **Fichas JSON** (`specs/`) con masa, medidas, potencia y marchas de cada coche, puntas de escape (`exhaust_tips.json`) y un catálogo (`catalog.json`) con el Índice de Rendimiento (100 a 999).
+- **Texturas** en PNG (`textures/`) y en alta resolución, WebP 8× más grandes (`textures_hd/`, 190 archivos).
 
 ## Datos técnicos
 
 - glTF 2.0 binario (.glb), de 152 a 230 KB por coche, sin extensiones propietarias.
-- De 2.844 a 4.506 triángulos por coche.
-- Puertas, capó y maletero separados con pivote en la bisagra; ruedas que giran y viran.
+- De 2844 a 4506 triángulos por coche.
+- Puertas, capó y portón separados con pivote en la bisagra; ruedas que giran y viran (`Wheel_FL`, `Wheel_FR`, `Wheel_RL`, `Wheel_RR`).
 - Metros, Y hacia arriba, frente hacia +Z. Funciona en cualquier motor de juego, biblioteca 3D web o editor 3D que lea glTF 2.0.
 
 ## Licencia
@@ -27,7 +31,15 @@ Dominio público, [CC0 1.0 Universal](https://creativecommons.org/publicdomain/z
 
 ### ¿Puedo usarlo en un juego comercial?
 
-Sí. Scitizia Rally Fleet 64 es CC0 1.0: úsalo, modifícalo y redistribúyelo sin pedir permiso ni dar crédito.
+Sí. Rally Cars Low Poly 3D Models es CC0 1.0: úsalo, modifícalo y redistribúyelo sin pedir permiso ni dar crédito.
+
+### ¿Qué programas abren los archivos?
+
+Cualquier motor de juego, biblioteca 3D web o editor 3D que lea glTF 2.0 binario (.glb).
+
+### ¿Están a escala?
+
+Sí. Una unidad es un metro, Y hacia arriba, el frente del coche hacia +Z y el lado izquierdo hacia +X.
 
 ### ¿Son coches reales?
 
