@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kayquer.github.io/rally-cars-low-poly-3d-models/sitemap.xml

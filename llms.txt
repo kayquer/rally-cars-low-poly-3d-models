@@ -1,0 +1,8 @@
+# Rally Cars Low Poly 3D Models
+
+Interactive gallery of 160 fictional cars from 1971 to 2010, with 11 body styles and 7 classes. The gallery interface is in Brazilian Portuguese. CC0 applies to the downloadable vehicle pack.
+
+- [Gallery](https://kayquer.github.io/rally-cars-low-poly-3d-models/)
+- [Vehicle models, textures and documentation](https://github.com/kayquer/rally-cars-low-poly-3d-models)
+- [Machine-readable catalog](https://raw.githubusercontent.com/kayquer/rally-cars-low-poly-3d-models/main/catalog.json)
+- [Browser preview and downloads](https://kkyqr.itch.io/rally-cars-low-poly-3d-models)
