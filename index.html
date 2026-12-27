@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kaltror Rally · Galeria 3D</title>
+<link rel="icon" href="data:,">
+  <script type="module" crossorigin src="./assets/carrocerias-BAdwR8-E.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/grafico-Bujkg_P8.js">
+  <link rel="stylesheet" crossorigin href="./assets/carrocerias-BsqKnGaL.css">
+</head>
+<body>
+<header><strong><i></i>KALTROR <em>RALLY</em></strong><span>Galeria 3D</span>
+<button id="colecao" aria-controls="lista" aria-expanded="true">Veículos</button>
+<button id="oficina" aria-controls="personalizar" aria-expanded="false">Oficina</button>
+<button id="ambiente" aria-expanded="false" aria-controls="ajustes">☼　Ambiente</button></header>
+<main>
+<aside id="lista">
+<h2>Coleção <small id="total"></small></h2>
+<div class="linha"><input id="busca" type="search" placeholder="Buscar carro, ano ou classe" aria-label="Busca">
+<select id="classe" aria-label="Classe"><option value="">Classe</option></select></div>
+<div id="linha" role="group" aria-label="Carrocerias"></div>
+<label class="novos"><input id="novos" type="checkbox"> Só os 50 novos</label>
+<nav aria-label="Lista de carros"></nav>
+</aside>
+<article>
+<div id="ferramentas">
+<button id="graficos" aria-controls="opcoes" aria-expanded="false">⚙ Gráficos <span id="estilo">Low poly</span></button>
+<div id="movimento"><button id="andar" aria-pressed="false">▶ Em movimento</button><select id="velocidade" aria-label="Velocidade"><option value="20">20 km/h</option><option value="40" selected>40 km/h</option><option value="70">70 km/h</option></select>
+<button id="burnout" aria-pressed="false" title="Girar os pneus com o carro parado e soltar fumaça">Burnout</button></div>
+<select id="cenario" aria-label="Cenário"><optgroup label="Cidades"><option value="ouro">Ouro Preto · Brasil</option><option value="rio">Rio de Janeiro · Brasil</option><option value="barcelona">Barcelona · Espanha</option><option value="paris">Paris · França</option><option value="baires">Buenos Aires · Argentina</option></optgroup><option value="distrito">Distrito urbano</option><optgroup label="Circuitos"><option value="serra">Serra dos Pinhais</option><option value="neve">Passo Nevado</option><option value="terra">Cânion Vermelho</option><option value="pista">Autódromo</option><option value="estudio">Estúdio</option></optgroup></select></div>
+<div id="palco">
+<canvas aria-label="Carro em 3D. Arraste para girar e use a roda para aproximar."></canvas>
+<section id="titulo"><b id="tipo"></b><h1>Carregando…</h1><span id="lugar"></span></section>
+<section id="personalizar" hidden aria-label="Oficina">
+<div class="linha"><h2>Oficina</h2><button id="fecharOficina" aria-label="Fechar oficina">×</button></div>
+<div class="linha"><label for="tinta">Pintura</label><input id="tinta" type="color" value="#cb3915"></div>
+<div id="amostras"></div>
+<select id="verniz" aria-label="Acabamento"><option value="original">Acabamento original</option><option value="brilho">Brilhante</option><option value="fosco">Fosco</option><option value="metal">Metálico</option><option value="perola">Perolado</option><option value="cromo">Cromado</option></select>
+<div class="linha"><b>Rodas e pneus</b><select id="aro" aria-label="Filtrar por aro"><option value="">Todos</option></select></div>
+<div id="conjuntos"></div><button id="fabrica">Restaurar este carro</button>
+</section>
+<section id="opcoes" aria-label="Opções gráficas" hidden>
+<div class="linha"><h2>Gráficos</h2><button id="fecharGraficos" aria-label="Fechar gráficos">×</button></div>
+<b>Estilo visual</b>
+<div class="grupo" aria-label="Renderização">
+<button data-modo="low" aria-pressed="true">Low poly</button><button data-modo="pixel">Pixel shader</button><button data-modo="cel">Cel shading</button><button data-modo="real">Realista</button></div>
+<label class="linha">Qualidade <select id="qualidade" aria-label="Qualidade dos efeitos"><option value="0">Baixa</option><option selected value="1">Média</option><option value="2">Alta</option></select></label>
+<b>Efeitos do modo Realista</b>
+<label id="opcaoRT" title="Reflexos do carro no piso e do ambiente na pintura"><input type="checkbox" id="rt"> Ray tracing</label>
+<label><input type="checkbox" id="cinema" checked> Lente anamórfica</label>
+<label><input type="checkbox" id="vapor"> Névoa dos pneus</label>
+<label><input type="checkbox" id="nuvens"> Nuvens volumétricas</label>
+<p id="dicaEfeitos">A névoa aparece em movimento na pista molhada. A lente espalha os pontos de luz na horizontal.</p>
+<button id="reporGraficos">Restaurar gráficos</button>
+</section>
+<section id="ajustes" hidden>
+<div class="linha"><h2>Ambiente</h2><button id="fechar" aria-label="Fechar ambiente">×</button></div>
+<button id="som" aria-pressed="false">Som desligado</button>
+<label>Volume <output for="volume">50%</output><input id="volume" type="range" max="100" value="50"></label>
+<label>Fumaça no burnout <output for="fumaca">100%</output><input id="fumaca" type="range" min="0" max="200" step="5" value="100"></label>
+<label>Hora <output for="hora"></output><input id="hora" type="range" min="0" max="1439" step="1" value="935"></label>
+<label>Chuva <output for="chuva"></output><input id="chuva" type="range" max="100" value="0"></label>
+<label>Neve <output for="neve"></output><input id="neve" type="range" max="100" value="0"></label>
+<label>Neblina <output for="neblina"></output><input id="neblina" type="range" max="100" value="8"></label>
+<label>Vento <output for="vento"></output><input id="vento" type="range" max="100" value="15"></label>
+<div class="linha"><button id="padrao">Restaurar</button><button id="luzes" aria-pressed="false">Faróis</button></div>
+</section>
+<div id="vistas"><button id="vistaRua" data-angulo=".22" hidden>Rua</button><button data-angulo="2.44">Traseira</button><button data-angulo="1.5708">Perfil</button><button data-angulo=".67">Frente</button><button id="girar" aria-pressed="false">Girar</button><button id="centro" aria-label="Centralizar" title="Centralizar">◎</button></div>
+<div id="passos"><button id="anterior" aria-label="Anterior">←</button><button id="proximo" aria-label="Próximo">→</button></div>
+<div role="status" id="carregando" data-espera="true">Carregando galeria…</div><p role="status" id="status"></p>
+</div>
+<footer><div><b>Motorização</b><span id="motor"></span></div><div><b>Potência</b><span id="cv"></span></div><div><b>Tração</b><span id="tracao"></span></div><div><b>Massa</b><span id="massa"></span></div><a id="download" download>Baixar GLB ↓</a></footer>
+</article>
+</main>
+</body></html>
