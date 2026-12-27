@@ -1,0 +1,177 @@
+{
+  "id": "rally_truck_tropeiro",
+  "nome": "Tropeiro",
+  "classe": "C7",
+  "ano": 1999,
+  "carroceria": "caminhao",
+  "arquetipo": "Caminhão de competição",
+  "motor": "3.0 turbodiesel",
+  "tracao": "AWD",
+  "numero": 154,
+  "modelo": "models/rally_truck_tropeiro.glb",
+  "fisica": {
+    "massa": 2000,
+    "dimensoes": [
+      4.94,
+      1.98,
+      2.27
+    ],
+    "centroMassa": [
+      0,
+      0.72,
+      0.1
+    ],
+    "eixoDianteiro": 1.44,
+    "eixoTraseiro": -1.44,
+    "bitolaDianteira": 1.69,
+    "bitolaTraseira": 1.67,
+    "raioRoda": 0.4,
+    "curso": 0.42,
+    "potencia": 223000,
+    "tracaoDianteira": 0.55,
+    "arrasto": 1.51,
+    "marchas": [
+      3.8,
+      2.4,
+      1.6,
+      1.2,
+      0.95
+    ],
+    "diferencial": 4.55,
+    "rpmCorte": 6400,
+    "cascas": [
+      [
+        0.97,
+        0.29,
+        2.46,
+        0,
+        0.73,
+        0
+      ],
+      [
+        0.833,
+        0.487,
+        0.77,
+        0,
+        1.784,
+        0.49
+      ],
+      [
+        0.934,
+        0.586,
+        1.021,
+        0,
+        1.684,
+        -1.449
+      ]
+    ]
+  },
+  "forma": {
+    "tipo": "picape",
+    "carroceria": "caminhao",
+    "yFrente": -2.47,
+    "yTras": 2.47,
+    "larg": 0.91,
+    "alarg": 0.078,
+    "zBaixo": 0.4,
+    "perfil": [
+      [
+        -2.47,
+        1.121
+      ],
+      [
+        -2.2,
+        1.228
+      ],
+      [
+        -1.26,
+        1.297
+      ],
+      [
+        -0.49,
+        1.297
+      ],
+      [
+        0.28,
+        1.098
+      ],
+      [
+        2.47,
+        1.092
+      ]
+    ],
+    "cabine": {
+      "pe": -1.26,
+      "topoD": -0.82,
+      "topoT": 0.18,
+      "peT": 0.28,
+      "teto": 2.27,
+      "largBase": 0.894,
+      "largTopo": 0.833,
+      "vidros": [
+        [
+          -0.907,
+          0.812
+        ]
+      ]
+    },
+    "frestas": [
+      -1.205,
+      -0.005
+    ],
+    "portas": 2,
+    "farol": {
+      "tipo": "ret",
+      "z": 0.738,
+      "x": 0.7,
+      "w": 0.325,
+      "h": 0.142
+    },
+    "lanterna": {
+      "x": 0.766,
+      "z": 0.974,
+      "w": 0.23,
+      "h": 0.116
+    },
+    "cores": {
+      "pintura": [
+        0.137,
+        0.286,
+        0.569
+      ],
+      "secundaria": [
+        0.922,
+        0.933,
+        0.914
+      ],
+      "terciaria": [
+        0.973,
+        0.961,
+        0.922
+      ],
+      "pinca": [
+        0.839,
+        0.129,
+        0.098
+      ],
+      "aro": [
+        0.882,
+        0.851,
+        0.757
+      ]
+    },
+    "pintura": "meio",
+    "parachoque": "escuro",
+    "rodaLargura": 0.28,
+    "raios": 8,
+    "extras": [
+      "farol_aux4",
+      "escape"
+    ],
+    "estampo": "turismo",
+    "relevo": 1,
+    "canto": 1,
+    "desenho": "torpedo",
+    "capo": "liso"
+  }
+}

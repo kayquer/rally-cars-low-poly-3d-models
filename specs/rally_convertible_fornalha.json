@@ -63,7 +63,7 @@
     "yFrente": -2.035,
     "yTras": 2.035,
     "larg": 0.81,
-    "alarg": 0.04,
+    "alarg": 0.043,
     "zBaixo": 0.19,
     "perfil": [
       [
@@ -118,10 +118,10 @@
       "h": 0.14
     },
     "lanterna": {
-      "z": 0.745,
-      "x": 0.63,
-      "w": 0.22,
-      "h": 0.15
+      "x": 0.546,
+      "z": 0.737,
+      "w": 0.352,
+      "h": 0.142
     },
     "cores": {
       "pintura": [
@@ -158,6 +158,9 @@
       "aerofolio_pato",
       "para_barro",
       "escape"
-    ]
+    ],
+    "estampo": "cunha",
+    "relevo": 0.8,
+    "canto": 1.07
   }
 }

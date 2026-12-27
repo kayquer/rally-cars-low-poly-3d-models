@@ -1,0 +1,166 @@
+{
+  "id": "rally_coupe_onix",
+  "nome": "Ônix",
+  "classe": "C5",
+  "ano": 1991,
+  "carroceria": "cupe",
+  "arquetipo": "Protótipo de rali sobre base de cupê",
+  "motor": "1.6 turbo",
+  "tracao": "AWD",
+  "numero": 105,
+  "modelo": "models/rally_coupe_onix.glb",
+  "fisica": {
+    "massa": 1130,
+    "dimensoes": [
+      3.99,
+      1.72,
+      1.26
+    ],
+    "centroMassa": [
+      0,
+      0.38,
+      0.05
+    ],
+    "eixoDianteiro": 1.2,
+    "eixoTraseiro": -1.2,
+    "bitolaDianteira": 1.49,
+    "bitolaTraseira": 1.47,
+    "raioRoda": 0.31,
+    "potencia": 172000,
+    "tracaoDianteira": 0.35,
+    "arrasto": 0.96,
+    "diferencial": 4.05,
+    "rpmCorte": 7600,
+    "cascas": [
+      [
+        0.84,
+        0.24,
+        1.99,
+        0,
+        0.45,
+        -0.03
+      ],
+      [
+        0.61,
+        0.24,
+        0.71,
+        0,
+        1.02,
+        -0.42
+      ]
+    ]
+  },
+  "forma": {
+    "tipo": "sedan",
+    "carroceria": "cupe",
+    "yFrente": -1.963,
+    "yTras": 2.027,
+    "larg": 0.76,
+    "alarg": 0.092,
+    "zBaixo": 0.17,
+    "perfil": [
+      [
+        -1.963,
+        0.6
+      ],
+      [
+        -1.693,
+        0.68
+      ],
+      [
+        -0.6,
+        0.76
+      ],
+      [
+        0.419,
+        0.79
+      ],
+      [
+        1.438,
+        0.81
+      ],
+      [
+        2.027,
+        0.81
+      ]
+    ],
+    "cabine": {
+      "pe": -0.6,
+      "topoD": 0.034,
+      "topoT": 0.82,
+      "peT": 1.438,
+      "teto": 1.26,
+      "largBase": 0.71,
+      "largTopo": 0.576,
+      "vidros": [
+        [
+          -0.94,
+          0.254
+        ],
+        [
+          0.344,
+          0.84
+        ]
+      ]
+    },
+    "frestas": [
+      -0.54,
+      0.66
+    ],
+    "portas": 2,
+    "farol": {
+      "tipo": "ret",
+      "z": 0.57,
+      "x": 0.45,
+      "w": 0.3,
+      "h": 0.085
+    },
+    "lanterna": {
+      "x": 0.514,
+      "z": 0.663,
+      "w": 0.316,
+      "h": 0.13
+    },
+    "cores": {
+      "pintura": [
+        0.125,
+        0.145,
+        0.192
+      ],
+      "secundaria": [
+        0.169,
+        0.757,
+        0.733
+      ],
+      "terciaria": [
+        0.965,
+        0.941,
+        0.875
+      ],
+      "aro": [
+        0.95,
+        0.5,
+        0.08
+      ],
+      "pinca": [
+        0.169,
+        0.757,
+        0.733
+      ]
+    },
+    "pintura": "faixa",
+    "parachoque": "escuro",
+    "rodaLargura": 0.22,
+    "raios": 8,
+    "extras": [
+      "aerofolio_teto",
+      "tomada_capo",
+      "para_barro",
+      "farol_aux2",
+      "escape"
+    ],
+    "estampo": "cunha",
+    "relevo": 1.04,
+    "canto": 1.07
+  }
+}

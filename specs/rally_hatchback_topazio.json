@@ -1,0 +1,145 @@
+{
+  "id": "rally_hatchback_topazio",
+  "nome": "Topázio",
+  "classe": "C5",
+  "ano": 1983,
+  "carroceria": "hatch",
+  "arquetipo": "Protótipo de rali sobre base de hatch",
+  "motor": "1.6 turbo",
+  "tracao": "AWD",
+  "numero": 104,
+  "modelo": "models/rally_hatchback_topazio.glb",
+  "fisica": {
+    "massa": 1090,
+    "dimensoes": [
+      3.8,
+      1.72,
+      1.36
+    ],
+    "centroMassa": [
+      0,
+      0.42,
+      0.05
+    ],
+    "eixoDianteiro": 1.23,
+    "eixoTraseiro": -1.23,
+    "bitolaDianteira": 1.49,
+    "bitolaTraseira": 1.47,
+    "raioRoda": 0.31,
+    "potencia": 162000,
+    "tracaoDianteira": 0.45,
+    "diferencial": 4,
+    "rpmCorte": 8000,
+    "cascas": [
+      [
+        0.84,
+        0.26,
+        1.89,
+        0,
+        0.48,
+        0.04
+      ],
+      [
+        0.62,
+        0.24,
+        1.11,
+        0,
+        1.06,
+        -0.49
+      ]
+    ]
+  },
+  "forma": {
+    "tipo": "hatch",
+    "yFrente": -1.94,
+    "yTras": 1.86,
+    "larg": 0.76,
+    "alarg": 0.112,
+    "zBaixo": 0.18,
+    "perfil": [
+      [
+        -1.94,
+        0.656
+      ],
+      [
+        -1.67,
+        0.736
+      ],
+      [
+        -0.81,
+        0.816
+      ],
+      [
+        0.725,
+        0.849
+      ],
+      [
+        1.86,
+        0.866
+      ]
+    ],
+    "cabine": {
+      "pe": -0.81,
+      "topoD": -0.35,
+      "topoT": 1.645,
+      "peT": 1.8,
+      "teto": 1.36,
+      "largBase": 0.71,
+      "largTopo": 0.652
+    },
+    "farol": {
+      "tipo": "redondo",
+      "z": 0.626,
+      "x": 0.52,
+      "w": 0.32,
+      "h": 0.185
+    },
+    "lanterna": {
+      "x": 0.468,
+      "z": 0.717,
+      "w": 0.414,
+      "h": 0.134
+    },
+    "cores": {
+      "pintura": [
+        1,
+        0.784,
+        0.239
+      ],
+      "secundaria": [
+        0.098,
+        0.114,
+        0.141
+      ],
+      "terciaria": [
+        0.965,
+        0.941,
+        0.875
+      ],
+      "aro": [
+        0.94,
+        0.94,
+        0.92
+      ],
+      "pinca": [
+        0.098,
+        0.114,
+        0.141
+      ]
+    },
+    "pintura": "xadrez",
+    "parachoque": "cromo",
+    "rodaLargura": 0.22,
+    "raios": 5,
+    "extras": [
+      "aerofolio_teto",
+      "entrada_teto",
+      "para_barro",
+      "farol_aux4",
+      "escape"
+    ],
+    "estampo": "turismo",
+    "relevo": 0.76,
+    "canto": 0.98
+  }
+}

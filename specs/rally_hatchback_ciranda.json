@@ -1,0 +1,169 @@
+{
+  "id": "rally_hatchback_ciranda",
+  "nome": "Ciranda",
+  "classe": "C5",
+  "ano": 2001,
+  "carroceria": "hatch",
+  "arquetipo": "Protótipo de rali sobre base de hatch",
+  "motor": "1.6 turbo",
+  "tracao": "AWD",
+  "numero": 121,
+  "modelo": "models/rally_hatchback_ciranda.glb",
+  "fisica": {
+    "massa": 1150,
+    "dimensoes": [
+      3.69,
+      1.72,
+      1.36
+    ],
+    "centroMassa": [
+      0,
+      0.42,
+      0.05
+    ],
+    "eixoDianteiro": 1.19,
+    "eixoTraseiro": -1.19,
+    "bitolaDianteira": 1.49,
+    "bitolaTraseira": 1.47,
+    "raioRoda": 0.31,
+    "potencia": 176000,
+    "tracaoDianteira": 0.4,
+    "diferencial": 4,
+    "rpmCorte": 7800,
+    "cascas": [
+      [
+        0.84,
+        0.25,
+        1.84,
+        0,
+        0.47,
+        0.04
+      ],
+      [
+        0.6,
+        0.24,
+        0.95,
+        0,
+        1.06,
+        -0.49
+      ]
+    ]
+  },
+  "forma": {
+    "tipo": "hatch",
+    "yFrente": -1.884,
+    "yTras": 1.806,
+    "larg": 0.76,
+    "alarg": 0.092,
+    "zBaixo": 0.18,
+    "perfil": [
+      [
+        -1.884,
+        0.692
+      ],
+      [
+        -1.614,
+        0.799
+      ],
+      [
+        -0.96,
+        0.874
+      ],
+      [
+        0.328,
+        0.952
+      ],
+      [
+        1.616,
+        1.029
+      ],
+      [
+        1.806,
+        0.982
+      ]
+    ],
+    "cabine": {
+      "pe": -0.96,
+      "topoD": -0.058,
+      "topoT": 1.014,
+      "peT": 1.616,
+      "teto": 1.482,
+      "largBase": 0.75,
+      "largTopo": 0.607,
+      "vidros": [
+        [
+          -0.927,
+          0.054
+        ],
+        [
+          0.142,
+          0.728
+        ]
+      ],
+      "arco": [
+        0.058,
+        0.046
+      ]
+    },
+    "farol": {
+      "tipo": "oval",
+      "z": 0.587,
+      "x": 0.556,
+      "w": 0.325,
+      "h": 0.142
+    },
+    "lanterna": {
+      "x": 0.603,
+      "z": 0.841,
+      "w": 0.211,
+      "h": 0.192
+    },
+    "cores": {
+      "pintura": [
+        0.973,
+        0.973,
+        0.961
+      ],
+      "secundaria": [
+        0.871,
+        0.157,
+        0.212
+      ],
+      "terciaria": [
+        0.973,
+        0.961,
+        0.922
+      ],
+      "pinca": [
+        0.839,
+        0.129,
+        0.098
+      ],
+      "aro": [
+        0.831,
+        0.835,
+        0.835
+      ]
+    },
+    "pintura": "pontas",
+    "parachoque": "cor",
+    "rodaLargura": 0.22,
+    "raios": 6,
+    "extras": [
+      "entrada_teto",
+      "viseira",
+      "escape"
+    ],
+    "estampo": "turismo",
+    "relevo": 1,
+    "canto": 1,
+    "desenho": "bolha",
+    "carroceria": "hatch",
+    "portas": 2,
+    "frestas": [
+      -0.905,
+      0.415
+    ],
+    "capo": "liso"
+  }
+}

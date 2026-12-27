@@ -1,0 +1,169 @@
+{
+  "id": "rally_coupe_mistral",
+  "nome": "Mistral",
+  "classe": "C4",
+  "ano": 1993,
+  "carroceria": "cupe",
+  "arquetipo": "Cupê 4x4 turbo",
+  "motor": "2.0 turbo",
+  "tracao": "AWD",
+  "numero": 134,
+  "modelo": "models/rally_coupe_mistral.glb",
+  "fisica": {
+    "massa": 1270,
+    "dimensoes": [
+      4.67,
+      1.76,
+      1.36
+    ],
+    "centroMassa": [
+      0,
+      0.38,
+      0.08
+    ],
+    "eixoDianteiro": 1.28,
+    "eixoTraseiro": -1.28,
+    "bitolaDianteira": 1.54,
+    "bitolaTraseira": 1.52,
+    "raioRoda": 0.31,
+    "potencia": 149000,
+    "tracaoDianteira": 0.4,
+    "arrasto": 0.96,
+    "diferencial": 4.3,
+    "rpmCorte": 7000,
+    "cascas": [
+      [
+        0.86,
+        0.25,
+        2.33,
+        0,
+        0.5,
+        -0.04
+      ],
+      [
+        0.66,
+        0.25,
+        0.8,
+        0,
+        1.12,
+        -0.5
+      ]
+    ]
+  },
+  "forma": {
+    "tipo": "sedan",
+    "carroceria": "cupe",
+    "yFrente": -2.293,
+    "yTras": 2.377,
+    "larg": 0.83,
+    "alarg": 0.051,
+    "zBaixo": 0.21,
+    "perfil": [
+      [
+        -2.293,
+        0.568
+      ],
+      [
+        -2.023,
+        0.675
+      ],
+      [
+        -0.89,
+        0.838
+      ],
+      [
+        0.599,
+        0.889
+      ],
+      [
+        2.087,
+        0.94
+      ],
+      [
+        2.377,
+        0.893
+      ]
+    ],
+    "cabine": {
+      "pe": -0.89,
+      "topoD": 0.012,
+      "topoT": 0.736,
+      "peT": 2.087,
+      "teto": 1.286,
+      "largBase": 0.802,
+      "largTopo": 0.651,
+      "vidros": [
+        [
+          -0.927,
+          0.054
+        ],
+        [
+          0.142,
+          0.796
+        ]
+      ],
+      "arco": [
+        0.058,
+        0.046
+      ]
+    },
+    "frestas": [
+      -0.835,
+      0.365
+    ],
+    "portas": 2,
+    "farol": {
+      "tipo": "oval",
+      "z": 0.463,
+      "x": 0.608,
+      "w": 0.325,
+      "h": 0.142
+    },
+    "lanterna": {
+      "x": 0.615,
+      "z": 0.77,
+      "w": 0.291,
+      "h": 0.157
+    },
+    "cores": {
+      "pintura": [
+        0.063,
+        0.471,
+        0.498
+      ],
+      "secundaria": [
+        0.957,
+        0.91,
+        0.784
+      ],
+      "terciaria": [
+        0.973,
+        0.961,
+        0.922
+      ],
+      "pinca": [
+        0.839,
+        0.129,
+        0.098
+      ],
+      "aro": [
+        0.882,
+        0.851,
+        0.757
+      ]
+    },
+    "pintura": "listras",
+    "parachoque": "cor",
+    "rodaLargura": 0.21,
+    "raios": 5,
+    "extras": [
+      "viseira",
+      "escape"
+    ],
+    "estampo": "turismo",
+    "relevo": 1,
+    "canto": 1,
+    "desenho": "fastback",
+    "capo": "liso"
+  }
+}

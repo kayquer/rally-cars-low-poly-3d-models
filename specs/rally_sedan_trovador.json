@@ -1,0 +1,175 @@
+{
+  "id": "rally_sedan_trovador",
+  "nome": "Trovador",
+  "classe": "C5",
+  "ano": 1999,
+  "carroceria": "sedan",
+  "arquetipo": "Protótipo de rali sobre base de sedã",
+  "motor": "1.6 turbo",
+  "tracao": "AWD",
+  "numero": 129,
+  "modelo": "models/rally_sedan_trovador.glb",
+  "fisica": {
+    "massa": 1230,
+    "dimensoes": [
+      4.3,
+      1.72,
+      1.33
+    ],
+    "centroMassa": [
+      0,
+      0.41,
+      0.05
+    ],
+    "eixoDianteiro": 1.3,
+    "eixoTraseiro": -1.3,
+    "bitolaDianteira": 1.49,
+    "bitolaTraseira": 1.47,
+    "raioRoda": 0.31,
+    "potencia": 165000,
+    "tracaoDianteira": 0.4,
+    "arrasto": 0.98,
+    "diferencial": 4.1,
+    "rpmCorte": 7800,
+    "cascas": [
+      [
+        0.84,
+        0.27,
+        2.14,
+        0,
+        0.49,
+        -0.1
+      ],
+      [
+        0.6,
+        0.23,
+        0.81,
+        0,
+        1.1,
+        -0.31
+      ]
+    ]
+  },
+  "forma": {
+    "tipo": "sedan",
+    "carroceria": "sedan",
+    "yFrente": -2.048,
+    "yTras": 2.252,
+    "larg": 0.76,
+    "alarg": 0.102,
+    "zBaixo": 0.18,
+    "perfil": [
+      [
+        -2.048,
+        0.641
+      ],
+      [
+        -1.778,
+        0.748
+      ],
+      [
+        -0.99,
+        0.843
+      ],
+      [
+        0.351,
+        0.909
+      ],
+      [
+        1.692,
+        0.974
+      ],
+      [
+        2.252,
+        0.927
+      ]
+    ],
+    "cabine": {
+      "pe": -0.99,
+      "topoD": -0.175,
+      "topoT": 0.87,
+      "peT": 1.692,
+      "teto": 1.396,
+      "largBase": 0.754,
+      "largTopo": 0.619,
+      "vidros": [
+        [
+          -0.932,
+          -0.134
+        ],
+        [
+          -0.042,
+          0.556
+        ],
+        [
+          0.637,
+          0.88
+        ]
+      ],
+      "arco": [
+        0.058,
+        0.046
+      ]
+    },
+    "frestas": [
+      -0.935,
+      0.071,
+      0.941
+    ],
+    "portas": 4,
+    "farol": {
+      "tipo": "oval",
+      "z": 0.536,
+      "x": 0.56,
+      "w": 0.325,
+      "h": 0.142
+    },
+    "lanterna": {
+      "x": 0.567,
+      "z": 0.804,
+      "w": 0.291,
+      "h": 0.157
+    },
+    "cores": {
+      "pintura": [
+        0.141,
+        0.267,
+        0.682
+      ],
+      "secundaria": [
+        0.957,
+        0.804,
+        0.165
+      ],
+      "terciaria": [
+        0.973,
+        0.961,
+        0.922
+      ],
+      "pinca": [
+        0.839,
+        0.129,
+        0.098
+      ],
+      "aro": [
+        0.831,
+        0.835,
+        0.835
+      ]
+    },
+    "pintura": "onda",
+    "parachoque": "cor",
+    "rodaLargura": 0.22,
+    "raios": 6,
+    "extras": [
+      "tomada_capo",
+      "asa",
+      "escape"
+    ],
+    "estampo": "turismo",
+    "relevo": 1,
+    "canto": 1,
+    "desenho": "oval",
+    "capo": "liso"
+  }
+}

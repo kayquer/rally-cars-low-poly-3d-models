@@ -1,0 +1,173 @@
+{
+  "id": "rally_suv_cateto",
+  "nome": "Cateto",
+  "classe": "C1",
+  "ano": 1978,
+  "carroceria": "suv",
+  "arquetipo": "Utilitário esportivo compacto",
+  "motor": "1.6 aspirado",
+  "tracao": "FWD",
+  "numero": 144,
+  "modelo": "models/rally_suv_cateto.glb",
+  "fisica": {
+    "massa": 1130,
+    "dimensoes": [
+      3.84,
+      1.6,
+      1.67
+    ],
+    "centroMassa": [
+      0,
+      0.57,
+      0.1
+    ],
+    "eixoDianteiro": 1.22,
+    "eixoTraseiro": -1.22,
+    "bitolaDianteira": 1.41,
+    "bitolaTraseira": 1.39,
+    "raioRoda": 0.315,
+    "potencia": 79000,
+    "tracaoDianteira": 1,
+    "arrasto": 1.12,
+    "marchas": [
+      3.45,
+      2.1,
+      1.45,
+      1.1,
+      0.89
+    ],
+    "diferencial": 3.95,
+    "rpmCorte": 6600,
+    "cascas": [
+      [
+        0.78,
+        0.36,
+        1.91,
+        0,
+        0.7,
+        0
+      ],
+      [
+        0.65,
+        0.24,
+        1.07,
+        0,
+        1.43,
+        -0.56
+      ]
+    ],
+    "forcaMax": 3740
+  },
+  "forma": {
+    "tipo": "suv",
+    "carroceria": "suv",
+    "yFrente": -1.92,
+    "yTras": 1.92,
+    "larg": 0.78,
+    "alarg": 0.019,
+    "zBaixo": 0.3,
+    "perfil": [
+      [
+        -1.92,
+        0.948
+      ],
+      [
+        -1.65,
+        1.023
+      ],
+      [
+        -0.68,
+        1.045
+      ],
+      [
+        0.56,
+        1.037
+      ],
+      [
+        1.8,
+        1.029
+      ],
+      [
+        1.92,
+        1.023
+      ]
+    ],
+    "cabine": {
+      "pe": -0.68,
+      "topoD": -0.37,
+      "topoT": 1.56,
+      "peT": 1.8,
+      "teto": 1.768,
+      "largBase": 0.738,
+      "largTopo": 0.699,
+      "vidros": [
+        [
+          -0.927,
+          0.054
+        ],
+        [
+          0.142,
+          0.796
+        ]
+      ]
+    },
+    "frestas": [
+      -0.625,
+      0.575
+    ],
+    "portas": 2,
+    "farol": {
+      "tipo": "redondo",
+      "z": 0.843,
+      "x": 0.544,
+      "w": 0.325,
+      "h": 0.193
+    },
+    "lanterna": {
+      "x": 0.654,
+      "z": 0.819,
+      "w": 0.143,
+      "h": 0.288
+    },
+    "cores": {
+      "pintura": [
+        0.647,
+        0.58,
+        0.349
+      ],
+      "secundaria": [
+        0.922,
+        0.859,
+        0.757
+      ],
+      "terciaria": [
+        0.973,
+        0.961,
+        0.922
+      ],
+      "pinca": [
+        0.839,
+        0.129,
+        0.098
+      ],
+      "aro": [
+        0.831,
+        0.835,
+        0.835
+      ]
+    },
+    "pintura": "meio",
+    "parachoque": "cromo",
+    "rodaLargura": 0.18,
+    "raios": 0,
+    "extras": [
+      "estepe_traseiro",
+      "escape"
+    ],
+    "estampo": "longa",
+    "relevo": 1,
+    "canto": 1,
+    "desenho": "jipe",
+    "capo": "liso"
+  }
+}

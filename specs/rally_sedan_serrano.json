@@ -1,0 +1,149 @@
+{
+  "id": "rally_sedan_serrano",
+  "nome": "Serrano",
+  "classe": "C4",
+  "ano": 1985,
+  "carroceria": "sedan",
+  "arquetipo": "Sedã 4x4 turbo",
+  "motor": "2.0 turbo",
+  "tracao": "AWD",
+  "numero": 101,
+  "modelo": "models/rally_sedan_serrano.glb",
+  "fisica": {
+    "massa": 1240,
+    "dimensoes": [
+      4.45,
+      1.76,
+      1.46
+    ],
+    "centroMassa": [
+      0,
+      0.37,
+      0.08
+    ],
+    "eixoDianteiro": 1.31,
+    "eixoTraseiro": -1.31,
+    "bitolaDianteira": 1.54,
+    "bitolaTraseira": 1.52,
+    "raioRoda": 0.31,
+    "potencia": 146000,
+    "tracaoDianteira": 0.45,
+    "diferencial": 4.2,
+    "rpmCorte": 7200,
+    "cascas": [
+      [
+        0.86,
+        0.27,
+        2.22,
+        0,
+        0.53,
+        0.05
+      ],
+      [
+        0.69,
+        0.24,
+        0.88,
+        0,
+        1.16,
+        -0.31
+      ]
+    ]
+  },
+  "forma": {
+    "tipo": "sedan",
+    "yFrente": -2.28,
+    "yTras": 2.17,
+    "larg": 0.83,
+    "alarg": 0.049,
+    "zBaixo": 0.22,
+    "perfil": [
+      [
+        -2.28,
+        0.716
+      ],
+      [
+        -2.01,
+        0.796
+      ],
+      [
+        -0.83,
+        0.876
+      ],
+      [
+        0.31,
+        0.906
+      ],
+      [
+        1.45,
+        0.926
+      ],
+      [
+        2.17,
+        0.926
+      ]
+    ],
+    "cabine": {
+      "pe": -0.83,
+      "topoD": -0.37,
+      "topoT": 1.075,
+      "peT": 1.45,
+      "teto": 1.46,
+      "largBase": 0.78,
+      "largTopo": 0.722
+    },
+    "farol": {
+      "tipo": "ret",
+      "z": 0.686,
+      "x": 0.585,
+      "w": 0.28,
+      "h": 0.145
+    },
+    "lanterna": {
+      "x": 0.691,
+      "z": 0.678,
+      "w": 0.106,
+      "h": 0.332
+    },
+    "cores": {
+      "pintura": [
+        0.714,
+        0.118,
+        0.129
+      ],
+      "secundaria": [
+        0.973,
+        0.91,
+        0.776
+      ],
+      "terciaria": [
+        0.965,
+        0.941,
+        0.875
+      ],
+      "aro": [
+        0.94,
+        0.94,
+        0.92
+      ],
+      "pinca": [
+        0.973,
+        0.91,
+        0.776
+      ]
+    },
+    "pintura": "faixa",
+    "parachoque": "escuro",
+    "rodaLargura": 0.21,
+    "raios": 8,
+    "extras": [
+      "aerofolio_alto",
+      "tomada_capo",
+      "para_barro",
+      "farol_aux4",
+      "escape"
+    ],
+    "estampo": "longa",
+    "relevo": 0.96,
+    "canto": 1.04
+  }
+}

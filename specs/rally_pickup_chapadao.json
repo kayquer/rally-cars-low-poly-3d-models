@@ -1,0 +1,161 @@
+{
+  "id": "rally_pickup_chapadao",
+  "nome": "Chapadão",
+  "classe": "C7",
+  "ano": 1995,
+  "carroceria": "picape",
+  "arquetipo": "Picape cabine dupla de rali cross-country",
+  "motor": "3.0 turbodiesel",
+  "tracao": "AWD",
+  "numero": 111,
+  "modelo": "models/rally_pickup_chapadao.glb",
+  "fisica": {
+    "massa": 2030,
+    "dimensoes": [
+      5.15,
+      1.98,
+      1.9
+    ],
+    "centroMassa": [
+      0,
+      0.69,
+      0.1
+    ],
+    "eixoDianteiro": 1.53,
+    "eixoTraseiro": -1.53,
+    "bitolaDianteira": 1.69,
+    "bitolaTraseira": 1.67,
+    "raioRoda": 0.4,
+    "curso": 0.42,
+    "potencia": 214000,
+    "tracaoDianteira": 0.55,
+    "arrasto": 1.35,
+    "marchas": [
+      3.8,
+      2.4,
+      1.6,
+      1.2,
+      0.95
+    ],
+    "diferencial": 4.7,
+    "rpmCorte": 6400,
+    "cascas": [
+      [
+        0.97,
+        0.32,
+        2.57,
+        0,
+        0.78,
+        0.06
+      ],
+      [
+        0.77,
+        0.24,
+        0.68,
+        0,
+        1.6,
+        -0.12
+      ]
+    ]
+  },
+  "forma": {
+    "tipo": "picape",
+    "yFrente": -2.638,
+    "yTras": 2.512,
+    "larg": 0.91,
+    "alarg": 0.078,
+    "zBaixo": 0.42,
+    "perfil": [
+      [
+        -2.638,
+        0.977
+      ],
+      [
+        -2.338,
+        1.077
+      ],
+      [
+        -0.78,
+        1.197
+      ],
+      [
+        0.82,
+        1.237
+      ],
+      [
+        2.512,
+        1.237
+      ]
+    ],
+    "cabine": {
+      "pe": -0.78,
+      "topoD": 0.007,
+      "topoT": 1.048,
+      "peT": 1.02,
+      "teto": 1.9,
+      "largBase": 0.86,
+      "largTopo": 0.774
+    },
+    "cacamba": {
+      "y0": 1.1,
+      "fundo": 0.787,
+      "pilar": 0.26
+    },
+    "farol": {
+      "tipo": "ret",
+      "z": 0.927,
+      "x": 0.665,
+      "w": 0.28,
+      "h": 0.145
+    },
+    "lanterna": {
+      "x": 0.739,
+      "z": 1.014,
+      "w": 0.138,
+      "h": 0.283
+    },
+    "cores": {
+      "pintura": [
+        0.957,
+        0.898,
+        0.792
+      ],
+      "secundaria": [
+        0.082,
+        0.408,
+        0.678
+      ],
+      "terciaria": [
+        0.965,
+        0.941,
+        0.875
+      ],
+      "aro": [
+        0.25,
+        0.25,
+        0.27
+      ],
+      "pinca": [
+        0.082,
+        0.408,
+        0.678
+      ]
+    },
+    "pintura": "diagonal",
+    "parachoque": "cor",
+    "rodaLargura": 0.28,
+    "raios": 0,
+    "extras": [
+      "quebra_mato",
+      "snorkel",
+      "santo_antonio",
+      "estepe_cacamba",
+      "farol_aux_teto",
+      "para_barro",
+      "escape"
+    ],
+    "estampo": "raid",
+    "relevo": 1.16,
+    "canto": 0.95
+  }
+}

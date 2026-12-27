@@ -1,0 +1,167 @@
+{
+  "id": "rally_sedan_ciclone",
+  "nome": "Ciclone",
+  "classe": "C6",
+  "ano": 1998,
+  "carroceria": "sedan",
+  "arquetipo": "Monstro sem restrição sobre base de sedã",
+  "motor": "2.3 turbo",
+  "tracao": "AWD",
+  "numero": 108,
+  "modelo": "models/rally_sedan_ciclone.glb",
+  "fisica": {
+    "massa": 1180,
+    "dimensoes": [
+      4.38,
+      1.86,
+      1.3
+    ],
+    "centroMassa": [
+      0,
+      0.39,
+      0
+    ],
+    "eixoDianteiro": 1.25,
+    "eixoTraseiro": -1.25,
+    "bitolaDianteira": 1.62,
+    "bitolaTraseira": 1.6,
+    "raioRoda": 0.31,
+    "potencia": 230000,
+    "tracaoDianteira": 0.4,
+    "arrasto": 0.98,
+    "diferencial": 4.4,
+    "rpmCorte": 8200,
+    "cascas": [
+      [
+        0.91,
+        0.27,
+        2.18,
+        0,
+        0.49,
+        -0.11
+      ],
+      [
+        0.64,
+        0.22,
+        0.81,
+        0,
+        1.09,
+        -0.35
+      ]
+    ]
+  },
+  "forma": {
+    "tipo": "sedan",
+    "carroceria": "sedan",
+    "yFrente": -2.077,
+    "yTras": 2.303,
+    "larg": 0.8,
+    "alarg": 0.139,
+    "zBaixo": 0.18,
+    "perfil": [
+      [
+        -2.077,
+        0.6
+      ],
+      [
+        -1.807,
+        0.68
+      ],
+      [
+        -0.77,
+        0.83
+      ],
+      [
+        0.35,
+        0.878
+      ],
+      [
+        1.469,
+        0.91
+      ],
+      [
+        2.303,
+        0.91
+      ]
+    ],
+    "cabine": {
+      "pe": -0.77,
+      "topoD": 0.043,
+      "topoT": 1.001,
+      "peT": 1.469,
+      "teto": 1.3,
+      "largBase": 0.75,
+      "largTopo": 0.572,
+      "vidros": [
+        [
+          -0.94,
+          -0.439
+        ],
+        [
+          -0.349,
+          0.88
+        ]
+      ]
+    },
+    "frestas": [
+      -0.71,
+      0.09,
+      0.8
+    ],
+    "portas": 4,
+    "farol": {
+      "tipo": "oval",
+      "z": 0.55,
+      "x": 0.56,
+      "w": 0.3,
+      "h": 0.14
+    },
+    "lanterna": {
+      "x": 0.514,
+      "z": 0.773,
+      "w": 0.402,
+      "h": 0.11
+    },
+    "cores": {
+      "pintura": [
+        0.09,
+        0.239,
+        0.722
+      ],
+      "secundaria": [
+        0.965,
+        0.808,
+        0.153
+      ],
+      "terciaria": [
+        0.965,
+        0.941,
+        0.875
+      ],
+      "aro": [
+        0.94,
+        0.94,
+        0.92
+      ],
+      "pinca": [
+        0.965,
+        0.808,
+        0.153
+      ]
+    },
+    "pintura": "onda",
+    "parachoque": "escuro",
+    "rodaLargura": 0.23,
+    "raios": 5,
+    "extras": [
+      "aerofolio_alto",
+      "entrada_teto",
+      "para_barro",
+      "farol_aux4",
+      "escape"
+    ],
+    "estampo": "turismo",
+    "relevo": 0.84,
+    "canto": 1.01
+  }
+}

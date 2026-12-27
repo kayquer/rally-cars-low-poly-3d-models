@@ -91,7 +91,7 @@
     "cabine": {
       "pe": -0.7,
       "topoD": -0.02,
-      "topoT": 0.65,
+      "topoT": 0.624,
       "peT": 0.7,
       "teto": 1.56,
       "largBase": 0.73,
@@ -114,17 +114,17 @@
       "pilar": 0.26
     },
     "farol": {
-      "tipo": "oval",
+      "tipo": "ret",
       "z": 0.679,
-      "x": 0.54,
-      "w": 0.3,
-      "h": 0.14
+      "x": 0.535,
+      "w": 0.28,
+      "h": 0.145
     },
     "lanterna": {
-      "z": 0.809,
-      "x": 0.69,
-      "w": 0.12,
-      "h": 0.26
+      "x": 0.635,
+      "z": 0.751,
+      "w": 0.118,
+      "h": 0.332
     },
     "cores": {
       "pintura": [
@@ -161,6 +161,9 @@
       "santo_antonio",
       "para_barro",
       "escape"
-    ]
+    ],
+    "estampo": "longa",
+    "relevo": 0.8,
+    "canto": 1.04
   }
 }

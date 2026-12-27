@@ -1,0 +1,165 @@
+{
+  "id": "rally_van_fretado",
+  "nome": "Fretado",
+  "classe": "C4",
+  "ano": 1997,
+  "carroceria": "furgao",
+  "arquetipo": "Furgão 4x4 turbo",
+  "motor": "2.5 turbo",
+  "tracao": "AWD",
+  "numero": 162,
+  "modelo": "models/rally_van_fretado.glb",
+  "fisica": {
+    "massa": 1470,
+    "dimensoes": [
+      4.96,
+      1.76,
+      1.96
+    ],
+    "centroMassa": [
+      0,
+      0.62,
+      0.08
+    ],
+    "eixoDianteiro": 1.35,
+    "eixoTraseiro": -1.35,
+    "bitolaDianteira": 1.54,
+    "bitolaTraseira": 1.52,
+    "raioRoda": 0.32,
+    "potencia": 162000,
+    "tracaoDianteira": 0.45,
+    "arrasto": 1.25,
+    "diferencial": 4.4,
+    "rpmCorte": 7200,
+    "cascas": [
+      [
+        0.86,
+        0.37,
+        2.47,
+        0,
+        0.68,
+        0
+      ],
+      [
+        0.75,
+        0.4,
+        1.62,
+        0,
+        1.56,
+        -0.65
+      ]
+    ]
+  },
+  "forma": {
+    "tipo": "suv",
+    "carroceria": "furgao",
+    "yFrente": -2.48,
+    "yTras": 2.48,
+    "larg": 0.83,
+    "alarg": 0.056,
+    "zBaixo": 0.27,
+    "perfil": [
+      [
+        -2.48,
+        0.723
+      ],
+      [
+        -2.21,
+        0.83
+      ],
+      [
+        -1.344,
+        1.016
+      ],
+      [
+        0.509,
+        1.072
+      ],
+      [
+        2.362,
+        1.128
+      ],
+      [
+        2.48,
+        1.081
+      ]
+    ],
+    "cabine": {
+      "pe": -1.344,
+      "topoD": -0.586,
+      "topoT": 1.74,
+      "peT": 2.362,
+      "teto": 1.99,
+      "largBase": 0.804,
+      "largTopo": 0.729,
+      "vidros": [
+        [
+          -0.907,
+          -0.165
+        ]
+      ],
+      "arco": [
+        0.058,
+        0.046
+      ]
+    },
+    "frestas": [
+      -1.289,
+      -0.089
+    ],
+    "portas": 2,
+    "corredica": true,
+    "farol": {
+      "tipo": "oval",
+      "z": 0.618,
+      "x": 0.61,
+      "w": 0.325,
+      "h": 0.142
+    },
+    "lanterna": {
+      "x": 0.691,
+      "z": 0.892,
+      "w": 0.143,
+      "h": 0.288
+    },
+    "cores": {
+      "pintura": [
+        0.965,
+        0.945,
+        0.886
+      ],
+      "secundaria": [
+        0.224,
+        0.396,
+        0.584
+      ],
+      "terciaria": [
+        0.973,
+        0.961,
+        0.922
+      ],
+      "pinca": [
+        0.839,
+        0.129,
+        0.098
+      ],
+      "aro": [
+        0.882,
+        0.851,
+        0.757
+      ]
+    },
+    "pintura": "diagonal",
+    "parachoque": "cor",
+    "rodaLargura": 0.21,
+    "raios": 6,
+    "extras": [
+      "escape"
+    ],
+    "estampo": "longa",
+    "relevo": 1,
+    "canto": 1,
+    "desenho": "expresso",
+    "capo": "liso"
+  }
+}

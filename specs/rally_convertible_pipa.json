@@ -1,0 +1,177 @@
+{
+  "id": "rally_convertible_pipa",
+  "nome": "Pipa",
+  "classe": "C1",
+  "ano": 1971,
+  "carroceria": "conversivel",
+  "arquetipo": "Conversível compacto",
+  "motor": "1.6 aspirado",
+  "tracao": "FWD",
+  "numero": 136,
+  "modelo": "models/rally_convertible_pipa.glb",
+  "fisica": {
+    "massa": 1000,
+    "dimensoes": [
+      3.51,
+      1.6,
+      1.22
+    ],
+    "centroMassa": [
+      0,
+      0.35,
+      0.1
+    ],
+    "eixoDianteiro": 1.12,
+    "eixoTraseiro": -1.12,
+    "bitolaDianteira": 1.41,
+    "bitolaTraseira": 1.39,
+    "raioRoda": 0.29,
+    "potencia": 70500,
+    "tracaoDianteira": 1,
+    "arrasto": 0.98,
+    "marchas": [
+      3.45,
+      2.1,
+      1.45,
+      1.1,
+      0.89
+    ],
+    "diferencial": 4.05,
+    "rpmCorte": 6600,
+    "cascas": [
+      [
+        0.78,
+        0.27,
+        1.75,
+        0,
+        0.52,
+        0
+      ],
+      [
+        0.62,
+        0.16,
+        0.45,
+        0,
+        1.06,
+        -0.03
+      ]
+    ],
+    "forcaMax": 3310
+  },
+  "forma": {
+    "tipo": "sedan",
+    "carroceria": "conversivel",
+    "yFrente": -1.755,
+    "yTras": 1.755,
+    "larg": 0.78,
+    "alarg": 0.021,
+    "zBaixo": 0.21,
+    "perfil": [
+      [
+        -1.755,
+        0.634
+      ],
+      [
+        -1.485,
+        0.741
+      ],
+      [
+        -0.58,
+        0.786
+      ],
+      [
+        0.045,
+        0.8
+      ],
+      [
+        0.67,
+        0.814
+      ],
+      [
+        1.755,
+        0.808
+      ]
+    ],
+    "cabine": {
+      "pe": -0.58,
+      "topoD": -0.012,
+      "topoT": 0.61,
+      "peT": 0.67,
+      "teto": 1.176,
+      "largBase": 0.739,
+      "largTopo": 0.654,
+      "vidros": [
+        [
+          -0.927,
+          0.054
+        ],
+        [
+          0.142,
+          0.796
+        ]
+      ]
+    },
+    "frestas": [
+      -0.525,
+      0.625
+    ],
+    "portas": 2,
+    "cockpit": {
+      "y0": -0.53,
+      "y1": 0.67,
+      "fundo": 0.514
+    },
+    "farol": {
+      "tipo": "redondo",
+      "z": 0.529,
+      "x": 0.545,
+      "w": 0.325,
+      "h": 0.193
+    },
+    "lanterna": {
+      "x": 0.568,
+      "z": 0.69,
+      "w": 0.316,
+      "h": 0.117
+    },
+    "cores": {
+      "pintura": [
+        0.941,
+        0.898,
+        0.671
+      ],
+      "secundaria": [
+        0.176,
+        0.333,
+        0.247
+      ],
+      "terciaria": [
+        0.973,
+        0.961,
+        0.922
+      ],
+      "pinca": [
+        0.839,
+        0.129,
+        0.098
+      ],
+      "aro": [
+        0.831,
+        0.835,
+        0.835
+      ]
+    },
+    "pintura": "filete",
+    "parachoque": "cromo",
+    "rodaLargura": 0.18,
+    "raios": 8,
+    "extras": [
+      "escape"
+    ],
+    "estampo": "turismo",
+    "relevo": 1,
+    "canto": 1,
+    "desenho": "barqueta",
+    "capo": "liso"
+  }
+}

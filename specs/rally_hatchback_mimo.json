@@ -1,0 +1,172 @@
+{
+  "id": "rally_hatchback_mimo",
+  "nome": "Mimo",
+  "classe": "C1",
+  "ano": 1973,
+  "carroceria": "hatch",
+  "arquetipo": "Hatch compacto popular",
+  "motor": "1.4 aspirado",
+  "tracao": "FWD",
+  "numero": 116,
+  "modelo": "models/rally_hatchback_mimo.glb",
+  "fisica": {
+    "massa": 1020,
+    "dimensoes": [
+      3.62,
+      1.6,
+      1.48
+    ],
+    "centroMassa": [
+      0,
+      0.44,
+      0.1
+    ],
+    "eixoDianteiro": 1.18,
+    "eixoTraseiro": -1.18,
+    "bitolaDianteira": 1.41,
+    "bitolaTraseira": 1.39,
+    "raioRoda": 0.29,
+    "potencia": 70500,
+    "tracaoDianteira": 1,
+    "arrasto": 0.95,
+    "marchas": [
+      3.45,
+      2.1,
+      1.45,
+      1.1,
+      0.89
+    ],
+    "diferencial": 4,
+    "rpmCorte": 6600,
+    "cascas": [
+      [
+        0.78,
+        0.27,
+        1.8,
+        0,
+        0.53,
+        0.04
+      ],
+      [
+        0.62,
+        0.24,
+        0.93,
+        0,
+        1.18,
+        -0.48
+      ]
+    ],
+    "forcaMax": 3370
+  },
+  "forma": {
+    "tipo": "hatch",
+    "yFrente": -1.848,
+    "yTras": 1.772,
+    "larg": 0.78,
+    "alarg": 0.02,
+    "zBaixo": 0.22,
+    "perfil": [
+      [
+        -1.848,
+        0.756
+      ],
+      [
+        -1.578,
+        0.815
+      ],
+      [
+        -0.72,
+        0.837
+      ],
+      [
+        0.471,
+        0.857
+      ],
+      [
+        1.662,
+        0.878
+      ],
+      [
+        1.772,
+        0.872
+      ]
+    ],
+    "cabine": {
+      "pe": -0.72,
+      "topoD": -0.194,
+      "topoT": 1.037,
+      "peT": 1.662,
+      "teto": 1.4,
+      "largBase": 0.739,
+      "largTopo": 0.66,
+      "vidros": [
+        [
+          -0.927,
+          0.054
+        ],
+        [
+          0.142,
+          0.796
+        ]
+      ]
+    },
+    "farol": {
+      "tipo": "redondo",
+      "z": 0.651,
+      "x": 0.545,
+      "w": 0.325,
+      "h": 0.193
+    },
+    "lanterna": {
+      "x": 0.568,
+      "z": 0.754,
+      "w": 0.316,
+      "h": 0.117
+    },
+    "cores": {
+      "pintura": [
+        0.404,
+        0.714,
+        0.616
+      ],
+      "secundaria": [
+        1,
+        0.949,
+        0.835
+      ],
+      "terciaria": [
+        0.973,
+        0.961,
+        0.922
+      ],
+      "pinca": [
+        0.839,
+        0.129,
+        0.098
+      ],
+      "aro": [
+        0.831,
+        0.835,
+        0.835
+      ]
+    },
+    "pintura": "meio",
+    "parachoque": "cromo",
+    "rodaLargura": 0.18,
+    "raios": 0,
+    "extras": [
+      "escape"
+    ],
+    "estampo": "turismo",
+    "relevo": 1,
+    "canto": 1,
+    "desenho": "curto",
+    "carroceria": "hatch",
+    "portas": 2,
+    "frestas": [
+      -0.665,
+      0.595
+    ],
+    "capo": "liso"
+  }
+}

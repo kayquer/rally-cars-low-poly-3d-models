@@ -1,0 +1,168 @@
+{
+  "id": "rally_suv_furacao",
+  "nome": "Furacão",
+  "classe": "C6",
+  "ano": 2006,
+  "carroceria": "suv",
+  "arquetipo": "Monstro sem restrição sobre base de utilitário esportivo",
+  "motor": "2.5 turbo",
+  "tracao": "AWD",
+  "numero": 109,
+  "modelo": "models/rally_suv_furacao.glb",
+  "fisica": {
+    "massa": 1210,
+    "dimensoes": [
+      4.19,
+      1.86,
+      1.55
+    ],
+    "centroMassa": [
+      0,
+      0.55,
+      0
+    ],
+    "eixoDianteiro": 1.24,
+    "eixoTraseiro": -1.24,
+    "bitolaDianteira": 1.62,
+    "bitolaTraseira": 1.6,
+    "raioRoda": 0.335,
+    "potencia": 247000,
+    "tracaoDianteira": 0.35,
+    "arrasto": 1.18,
+    "diferencial": 4.4,
+    "rpmCorte": 8000,
+    "cascas": [
+      [
+        0.91,
+        0.34,
+        2.09,
+        0,
+        0.64,
+        0
+      ],
+      [
+        0.67,
+        0.22,
+        1.16,
+        0,
+        1.33,
+        -0.64
+      ]
+    ]
+  },
+  "forma": {
+    "tipo": "suv",
+    "carroceria": "suv",
+    "yFrente": -2.095,
+    "yTras": 2.095,
+    "larg": 0.8,
+    "alarg": 0.146,
+    "zBaixo": 0.26,
+    "perfil": [
+      [
+        -2.095,
+        0.846
+      ],
+      [
+        -1.825,
+        0.926
+      ],
+      [
+        -0.74,
+        1.046
+      ],
+      [
+        0.878,
+        1.125
+      ],
+      [
+        2.095,
+        1.166
+      ]
+    ],
+    "cabine": {
+      "pe": -0.74,
+      "topoD": 0.086,
+      "topoT": 1.941,
+      "peT": 2.015,
+      "teto": 1.55,
+      "largBase": 0.75,
+      "largTopo": 0.646,
+      "vidros": [
+        [
+          -0.94,
+          -0.644
+        ],
+        [
+          -0.554,
+          -0.066
+        ],
+        [
+          0.024,
+          0.92
+        ]
+      ]
+    },
+    "frestas": [
+      -0.68,
+      0.086,
+      0.765
+    ],
+    "portas": 4,
+    "farol": {
+      "tipo": "ret",
+      "z": 0.796,
+      "x": 0.555,
+      "w": 0.28,
+      "h": 0.145
+    },
+    "lanterna": {
+      "x": 0.611,
+      "z": 0.936,
+      "w": 0.174,
+      "h": 0.295
+    },
+    "cores": {
+      "pintura": [
+        0.114,
+        0.525,
+        0.463
+      ],
+      "secundaria": [
+        0.137,
+        0.169,
+        0.204
+      ],
+      "terciaria": [
+        0.965,
+        0.941,
+        0.875
+      ],
+      "aro": [
+        0.1,
+        0.1,
+        0.12
+      ],
+      "pinca": [
+        0.137,
+        0.169,
+        0.204
+      ]
+    },
+    "pintura": "pontas",
+    "parachoque": "cor",
+    "rodaLargura": 0.23,
+    "raios": 8,
+    "extras": [
+      "protetores",
+      "aerofolio_teto",
+      "tomada_capo",
+      "para_barro",
+      "farol_aux4",
+      "escape"
+    ],
+    "estampo": "raid",
+    "relevo": 1.12,
+    "canto": 1.1
+  }
+}

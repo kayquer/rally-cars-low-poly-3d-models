@@ -1,0 +1,174 @@
+{
+  "id": "rally_coupe_risco",
+  "nome": "Risco",
+  "classe": "C2",
+  "ano": 1978,
+  "carroceria": "cupe",
+  "arquetipo": "Cupê esportivo preparado (kit car)",
+  "motor": "1.8 aspirado",
+  "tracao": "FWD",
+  "numero": 95,
+  "modelo": "models/rally_coupe_risco.glb",
+  "fisica": {
+    "massa": 980,
+    "dimensoes": [
+      4.1,
+      1.78,
+      1.29
+    ],
+    "centroMassa": [
+      0,
+      0.37,
+      0.1
+    ],
+    "eixoDianteiro": 1.21,
+    "eixoTraseiro": -1.21,
+    "bitolaDianteira": 1.56,
+    "bitolaTraseira": 1.54,
+    "raioRoda": 0.3,
+    "potencia": 84000,
+    "tracaoDianteira": 1,
+    "arrasto": 0.96,
+    "marchas": [
+      3.1,
+      2.2,
+      1.7,
+      1.38,
+      1.15,
+      0.98
+    ],
+    "diferencial": 4.45,
+    "rpmCorte": 8000,
+    "cascas": [
+      [
+        0.87,
+        0.25,
+        2.04,
+        0,
+        0.45,
+        -0.03
+      ],
+      [
+        0.65,
+        0.25,
+        0.73,
+        0,
+        1.04,
+        -0.43
+      ]
+    ],
+    "forcaMax": 3510
+  },
+  "forma": {
+    "tipo": "sedan",
+    "carroceria": "cupe",
+    "yFrente": -2.016,
+    "yTras": 2.084,
+    "larg": 0.8,
+    "alarg": 0.083,
+    "zBaixo": 0.16,
+    "perfil": [
+      [
+        -2.016,
+        0.614
+      ],
+      [
+        -1.746,
+        0.694
+      ],
+      [
+        -0.61,
+        0.774
+      ],
+      [
+        0.435,
+        0.804
+      ],
+      [
+        1.479,
+        0.824
+      ],
+      [
+        2.084,
+        0.824
+      ]
+    ],
+    "cabine": {
+      "pe": -0.61,
+      "topoD": -0.05,
+      "topoT": 0.984,
+      "peT": 1.479,
+      "teto": 1.29,
+      "largBase": 0.75,
+      "largTopo": 0.672,
+      "vidros": [
+        [
+          -0.94,
+          0.21
+        ],
+        [
+          0.3,
+          0.84
+        ]
+      ]
+    },
+    "frestas": [
+      -0.55,
+      0.65
+    ],
+    "portas": 2,
+    "farol": {
+      "tipo": "duplo",
+      "z": 0.584,
+      "x": 0.56,
+      "w": 0.32,
+      "h": 0.14
+    },
+    "lanterna": {
+      "x": 0.554,
+      "z": 0.665,
+      "w": 0.316,
+      "h": 0.154
+    },
+    "cores": {
+      "pintura": [
+        0.902,
+        0.635,
+        0.137
+      ],
+      "secundaria": [
+        0.102,
+        0.129,
+        0.22
+      ],
+      "terciaria": [
+        0.965,
+        0.941,
+        0.875
+      ],
+      "aro": [
+        0.85,
+        0.68,
+        0.2
+      ],
+      "pinca": [
+        0.102,
+        0.129,
+        0.22
+      ]
+    },
+    "pintura": "listras",
+    "parachoque": "cromo",
+    "rodaLargura": 0.21,
+    "raios": 0,
+    "extras": [
+      "aerofolio_teto",
+      "para_barro",
+      "farol_aux2",
+      "escape"
+    ],
+    "estampo": "cunha",
+    "relevo": 0.84,
+    "canto": 1.16
+  }
+}

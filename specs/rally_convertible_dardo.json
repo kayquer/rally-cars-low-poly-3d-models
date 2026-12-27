@@ -1,0 +1,176 @@
+{
+  "id": "rally_convertible_dardo",
+  "nome": "Dardo",
+  "classe": "C3",
+  "ano": 1993,
+  "carroceria": "conversivel",
+  "arquetipo": "Conversível de tração traseira",
+  "motor": "2.8 aspirado",
+  "tracao": "RWD",
+  "numero": 138,
+  "modelo": "models/rally_convertible_dardo.glb",
+  "fisica": {
+    "massa": 1030,
+    "dimensoes": [
+      4.07,
+      1.7,
+      1.07
+    ],
+    "centroMassa": [
+      0,
+      0.32,
+      0
+    ],
+    "eixoDianteiro": 1.16,
+    "eixoTraseiro": -1.16,
+    "bitolaDianteira": 1.42,
+    "bitolaTraseira": 1.4,
+    "raioRoda": 0.3,
+    "potencia": 126500,
+    "tracaoDianteira": 0,
+    "arrasto": 1.03,
+    "marchas": [
+      3.3,
+      2.1,
+      1.5,
+      1.15,
+      0.92
+    ],
+    "diferencial": 4.15,
+    "rpmCorte": 7600,
+    "cascas": [
+      [
+        0.83,
+        0.25,
+        2.03,
+        0,
+        0.48,
+        0
+      ],
+      [
+        0.65,
+        0.16,
+        0.52,
+        0,
+        1.01,
+        -0.02
+      ]
+    ]
+  },
+  "forma": {
+    "tipo": "sedan",
+    "carroceria": "conversivel",
+    "yFrente": -2.035,
+    "yTras": 2.035,
+    "larg": 0.81,
+    "alarg": 0.043,
+    "zBaixo": 0.19,
+    "perfil": [
+      [
+        -2.035,
+        0.655
+      ],
+      [
+        -1.765,
+        0.762
+      ],
+      [
+        -0.58,
+        0.803
+      ],
+      [
+        0.06,
+        0.82
+      ],
+      [
+        0.7,
+        0.836
+      ],
+      [
+        2.035,
+        0.83
+      ]
+    ],
+    "cabine": {
+      "pe": -0.58,
+      "topoD": 0.064,
+      "topoT": 0.527,
+      "peT": 0.7,
+      "teto": 1.211,
+      "largBase": 0.778,
+      "largTopo": 0.679,
+      "vidros": [
+        [
+          -0.927,
+          0.054
+        ],
+        [
+          0.142,
+          0.796
+        ]
+      ]
+    },
+    "frestas": [
+      -0.525,
+      0.655
+    ],
+    "portas": 2,
+    "cockpit": {
+      "y0": -0.53,
+      "y1": 0.7,
+      "fundo": 0.47
+    },
+    "farol": {
+      "tipo": "ret",
+      "z": 0.55,
+      "x": 0.584,
+      "w": 0.325,
+      "h": 0.142
+    },
+    "lanterna": {
+      "x": 0.619,
+      "z": 0.692,
+      "w": 0.291,
+      "h": 0.157
+    },
+    "cores": {
+      "pintura": [
+        0.824,
+        0.118,
+        0.22
+      ],
+      "secundaria": [
+        0.933,
+        0.91,
+        0.831
+      ],
+      "terciaria": [
+        0.973,
+        0.961,
+        0.922
+      ],
+      "pinca": [
+        0.839,
+        0.129,
+        0.098
+      ],
+      "aro": [
+        0.882,
+        0.851,
+        0.757
+      ]
+    },
+    "pintura": "listras",
+    "parachoque": "cor",
+    "rodaLargura": 0.2,
+    "raios": 5,
+    "extras": [
+      "escape"
+    ],
+    "estampo": "turismo",
+    "relevo": 1,
+    "canto": 1,
+    "desenho": "barqueta",
+    "capo": "liso"
+  }
+}

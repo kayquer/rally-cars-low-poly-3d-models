@@ -1,0 +1,177 @@
+{
+  "id": "rally_minivan_girassol",
+  "nome": "Girassol",
+  "classe": "C1",
+  "ano": 1982,
+  "carroceria": "minivan",
+  "arquetipo": "Monovolume compacto popular",
+  "motor": "1.4 aspirado",
+  "tracao": "FWD",
+  "numero": 159,
+  "modelo": "models/rally_minivan_girassol.glb",
+  "fisica": {
+    "massa": 1070,
+    "dimensoes": [
+      3.73,
+      1.6,
+      1.49
+    ],
+    "centroMassa": [
+      0,
+      0.44,
+      0.1
+    ],
+    "eixoDianteiro": 1.22,
+    "eixoTraseiro": -1.22,
+    "bitolaDianteira": 1.41,
+    "bitolaTraseira": 1.39,
+    "raioRoda": 0.29,
+    "potencia": 71500,
+    "tracaoDianteira": 1,
+    "arrasto": 0.95,
+    "marchas": [
+      3.45,
+      2.1,
+      1.45,
+      1.1,
+      0.89
+    ],
+    "diferencial": 3.9,
+    "rpmCorte": 6600,
+    "cascas": [
+      [
+        0.78,
+        0.28,
+        1.86,
+        0,
+        0.54,
+        0.04
+      ],
+      [
+        0.62,
+        0.24,
+        1.03,
+        0,
+        1.19,
+        -0.35
+      ]
+    ],
+    "forcaMax": 3540
+  },
+  "forma": {
+    "tipo": "hatch",
+    "yFrente": -1.904,
+    "yTras": 1.826,
+    "larg": 0.78,
+    "alarg": 0.018,
+    "zBaixo": 0.22,
+    "perfil": [
+      [
+        -1.904,
+        0.786
+      ],
+      [
+        -1.634,
+        0.882
+      ],
+      [
+        -1.348,
+        0.904
+      ],
+      [
+        0.189,
+        0.94
+      ],
+      [
+        1.725,
+        0.976
+      ],
+      [
+        1.826,
+        0.97
+      ]
+    ],
+    "cabine": {
+      "pe": -1.348,
+      "topoD": -0.947,
+      "topoT": 1.57,
+      "peT": 1.725,
+      "teto": 1.718,
+      "largBase": 0.738,
+      "largTopo": 0.696,
+      "vidros": [
+        [
+          -0.932,
+          -0.134
+        ],
+        [
+          -0.042,
+          0.556
+        ],
+        [
+          0.637,
+          0.88
+        ]
+      ]
+    },
+    "farol": {
+      "tipo": "duplo",
+      "z": 0.681,
+      "x": 0.544,
+      "w": 0.325,
+      "h": 0.142
+    },
+    "lanterna": {
+      "x": 0.567,
+      "z": 0.851,
+      "w": 0.316,
+      "h": 0.117
+    },
+    "cores": {
+      "pintura": [
+        0.91,
+        0.749,
+        0.259
+      ],
+      "secundaria": [
+        1,
+        0.949,
+        0.796
+      ],
+      "terciaria": [
+        0.973,
+        0.961,
+        0.922
+      ],
+      "pinca": [
+        0.839,
+        0.129,
+        0.098
+      ],
+      "aro": [
+        0.831,
+        0.835,
+        0.835
+      ]
+    },
+    "pintura": "meio",
+    "parachoque": "escuro",
+    "rodaLargura": 0.18,
+    "raios": 0,
+    "extras": [
+      "escape"
+    ],
+    "estampo": "turismo",
+    "relevo": 1,
+    "canto": 1,
+    "desenho": "micro",
+    "carroceria": "minivan",
+    "portas": 4,
+    "frestas": [
+      -1.293,
+      -0.287,
+      0.583
+    ],
+    "capo": "liso"
+  }
+}

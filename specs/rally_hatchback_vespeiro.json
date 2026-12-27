@@ -1,0 +1,165 @@
+{
+  "id": "rally_hatchback_vespeiro",
+  "nome": "Vespeiro",
+  "classe": "C6",
+  "ano": 1985,
+  "carroceria": "hatch",
+  "arquetipo": "Monstro sem restrição sobre base de hatch",
+  "motor": "2.1 turbo",
+  "tracao": "AWD",
+  "numero": 123,
+  "modelo": "models/rally_hatchback_vespeiro.glb",
+  "fisica": {
+    "massa": 1030,
+    "dimensoes": [
+      3.95,
+      1.86,
+      1.33
+    ],
+    "centroMassa": [
+      0,
+      0.4,
+      0
+    ],
+    "eixoDianteiro": 1.2,
+    "eixoTraseiro": -1.2,
+    "bitolaDianteira": 1.62,
+    "bitolaTraseira": 1.6,
+    "raioRoda": 0.31,
+    "potencia": 221000,
+    "tracaoDianteira": 0.3,
+    "diferencial": 4.3,
+    "rpmCorte": 7800,
+    "cascas": [
+      [
+        0.91,
+        0.25,
+        1.97,
+        0,
+        0.47,
+        0.05
+      ],
+      [
+        0.66,
+        0.24,
+        0.96,
+        0,
+        1.03,
+        -0.4
+      ]
+    ]
+  },
+  "forma": {
+    "tipo": "hatch",
+    "yFrente": -2.021,
+    "yTras": 1.929,
+    "larg": 0.8,
+    "alarg": 0.12,
+    "zBaixo": 0.18,
+    "perfil": [
+      [
+        -2.021,
+        0.751
+      ],
+      [
+        -1.751,
+        0.855
+      ],
+      [
+        -0.79,
+        0.877
+      ],
+      [
+        0.489,
+        0.905
+      ],
+      [
+        1.769,
+        0.932
+      ],
+      [
+        1.929,
+        0.926
+      ]
+    ],
+    "cabine": {
+      "pe": -0.79,
+      "topoD": -0.184,
+      "topoT": 1.247,
+      "peT": 1.769,
+      "teto": 1.385,
+      "largBase": 0.802,
+      "largTopo": 0.703,
+      "vidros": [
+        [
+          -0.927,
+          0.054
+        ],
+        [
+          0.142,
+          0.796
+        ]
+      ]
+    },
+    "farol": {
+      "tipo": "duplo",
+      "z": 0.646,
+      "x": 0.608,
+      "w": 0.325,
+      "h": 0.142
+    },
+    "lanterna": {
+      "x": 0.631,
+      "z": 0.808,
+      "w": 0.316,
+      "h": 0.117
+    },
+    "cores": {
+      "pintura": [
+        0.98,
+        0.957,
+        0.875
+      ],
+      "secundaria": [
+        0.09,
+        0.271,
+        0.592
+      ],
+      "terciaria": [
+        0.973,
+        0.961,
+        0.922
+      ],
+      "pinca": [
+        0.839,
+        0.129,
+        0.098
+      ],
+      "aro": [
+        0.831,
+        0.835,
+        0.835
+      ]
+    },
+    "pintura": "faixa",
+    "parachoque": "escuro",
+    "rodaLargura": 0.23,
+    "raios": 0,
+    "extras": [
+      "asa",
+      "entrada_teto",
+      "escape"
+    ],
+    "estampo": "turismo",
+    "relevo": 1,
+    "canto": 1,
+    "desenho": "caixote",
+    "carroceria": "hatch",
+    "portas": 2,
+    "frestas": [
+      -0.735,
+      0.525
+    ],
+    "capo": "liso"
+  }
+}

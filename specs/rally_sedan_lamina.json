@@ -1,0 +1,170 @@
+{
+  "id": "rally_sedan_lamina",
+  "nome": "Lâmina",
+  "classe": "C4",
+  "ano": 1994,
+  "carroceria": "sedan",
+  "arquetipo": "Sedã 4x4 turbo",
+  "motor": "2.0 turbo",
+  "tracao": "AWD",
+  "numero": 128,
+  "modelo": "models/rally_sedan_lamina.glb",
+  "fisica": {
+    "massa": 1240,
+    "dimensoes": [
+      4.45,
+      1.76,
+      1.46
+    ],
+    "centroMassa": [
+      0,
+      0.37,
+      0.08
+    ],
+    "eixoDianteiro": 1.31,
+    "eixoTraseiro": -1.31,
+    "bitolaDianteira": 1.54,
+    "bitolaTraseira": 1.52,
+    "raioRoda": 0.31,
+    "potencia": 140000,
+    "tracaoDianteira": 0.45,
+    "diferencial": 4.2,
+    "rpmCorte": 7200,
+    "cascas": [
+      [
+        0.86,
+        0.27,
+        2.22,
+        0,
+        0.53,
+        0.05
+      ],
+      [
+        0.69,
+        0.24,
+        0.88,
+        0,
+        1.16,
+        -0.31
+      ]
+    ]
+  },
+  "forma": {
+    "tipo": "sedan",
+    "yFrente": -2.28,
+    "yTras": 2.17,
+    "larg": 0.83,
+    "alarg": 0.046,
+    "zBaixo": 0.22,
+    "perfil": [
+      [
+        -2.28,
+        0.729
+      ],
+      [
+        -2.01,
+        0.836
+      ],
+      [
+        -0.74,
+        0.861
+      ],
+      [
+        0.36,
+        0.922
+      ],
+      [
+        1.46,
+        0.982
+      ],
+      [
+        2.17,
+        0.976
+      ]
+    ],
+    "cabine": {
+      "pe": -0.74,
+      "topoD": -0.029,
+      "topoT": 0.667,
+      "peT": 1.46,
+      "teto": 1.405,
+      "largBase": 0.8,
+      "largTopo": 0.666,
+      "vidros": [
+        [
+          -0.932,
+          -0.134
+        ],
+        [
+          -0.042,
+          0.556
+        ],
+        [
+          0.637,
+          0.88
+        ]
+      ]
+    },
+    "farol": {
+      "tipo": "ret",
+      "z": 0.624,
+      "x": 0.606,
+      "w": 0.325,
+      "h": 0.142
+    },
+    "lanterna": {
+      "x": 0.642,
+      "z": 0.837,
+      "w": 0.291,
+      "h": 0.157
+    },
+    "cores": {
+      "pintura": [
+        0.976,
+        0.969,
+        0.937
+      ],
+      "secundaria": [
+        0.796,
+        0.125,
+        0.106
+      ],
+      "terciaria": [
+        0.973,
+        0.961,
+        0.922
+      ],
+      "pinca": [
+        0.839,
+        0.129,
+        0.098
+      ],
+      "aro": [
+        0.831,
+        0.835,
+        0.835
+      ]
+    },
+    "pintura": "diagonal",
+    "parachoque": "cor",
+    "rodaLargura": 0.21,
+    "raios": 5,
+    "extras": [
+      "farol_aux4",
+      "asa",
+      "escape"
+    ],
+    "estampo": "turismo",
+    "relevo": 1,
+    "canto": 1,
+    "desenho": "reta",
+    "carroceria": "sedan",
+    "portas": 4,
+    "frestas": [
+      -0.685,
+      0.321,
+      1.191
+    ],
+    "capo": "liso"
+  }
+}

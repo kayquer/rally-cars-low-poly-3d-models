@@ -1,0 +1,161 @@
+{
+  "id": "rally_exotic_ferrao",
+  "nome": "Ferrão",
+  "classe": "C6",
+  "ano": 1988,
+  "carroceria": "exotico",
+  "arquetipo": "Protótipo esportivo de dois lugares",
+  "motor": "2.2 turbo",
+  "tracao": "AWD",
+  "numero": 155,
+  "modelo": "models/rally_exotic_ferrao.glb",
+  "fisica": {
+    "massa": 1080,
+    "dimensoes": [
+      4.23,
+      1.86,
+      1.141
+    ],
+    "centroMassa": [
+      0,
+      0.36,
+      0
+    ],
+    "eixoDianteiro": 1.2,
+    "eixoTraseiro": -1.2,
+    "bitolaDianteira": 1.62,
+    "bitolaTraseira": 1.6,
+    "raioRoda": 0.31,
+    "potencia": 243000,
+    "tracaoDianteira": 0.35,
+    "arrasto": 0.96,
+    "diferencial": 4.35,
+    "rpmCorte": 8000,
+    "cascas": [
+      [
+        0.91,
+        0.24,
+        2.11,
+        0,
+        0.45,
+        -0.04
+      ],
+      [
+        0.622,
+        0.174,
+        1.139,
+        0,
+        0.967,
+        -0.149
+      ]
+    ]
+  },
+  "forma": {
+    "tipo": "sedan",
+    "carroceria": "exotico",
+    "yFrente": -2.078,
+    "yTras": 2.152,
+    "larg": 0.8,
+    "alarg": 0.126,
+    "zBaixo": 0.17,
+    "perfil": [
+      [
+        -2.078,
+        0.482
+      ],
+      [
+        -1.808,
+        0.589
+      ],
+      [
+        -0.99,
+        0.793
+      ],
+      [
+        0.149,
+        0.864
+      ],
+      [
+        1.288,
+        0.934
+      ],
+      [
+        2.152,
+        0.928
+      ]
+    ],
+    "cabine": {
+      "pe": -0.99,
+      "topoD": -0.17,
+      "topoT": 0.49,
+      "peT": 1.288,
+      "teto": 1.141,
+      "largBase": 0.804,
+      "largTopo": 0.622,
+      "vidros": [
+        [
+          -0.907,
+          0.747
+        ]
+      ]
+    },
+    "frestas": [
+      -0.935,
+      0.265
+    ],
+    "portas": 2,
+    "farol": {
+      "tipo": "duplo",
+      "z": 0.377,
+      "x": 0.61,
+      "w": 0.256,
+      "h": 0.095
+    },
+    "lanterna": {
+      "x": 0.619,
+      "z": 0.804,
+      "w": 0.344,
+      "h": 0.128
+    },
+    "cores": {
+      "pintura": [
+        0.961,
+        0.2,
+        0.11
+      ],
+      "secundaria": [
+        0.075,
+        0.086,
+        0.125
+      ],
+      "terciaria": [
+        0.973,
+        0.961,
+        0.922
+      ],
+      "pinca": [
+        0.839,
+        0.129,
+        0.098
+      ],
+      "aro": [
+        0.831,
+        0.835,
+        0.835
+      ]
+    },
+    "pintura": "nenhum",
+    "parachoque": "escuro",
+    "rodaLargura": 0.23,
+    "raios": 5,
+    "extras": [
+      "asa",
+      "escape"
+    ],
+    "estampo": "cunha",
+    "relevo": 1,
+    "canto": 1,
+    "desenho": "motorcentral",
+    "capo": "liso"
+  }
+}

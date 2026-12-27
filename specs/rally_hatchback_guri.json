@@ -90,11 +90,11 @@
     "cabine": {
       "pe": -0.76,
       "topoD": 0.16,
-      "topoT": 1.412,
+      "topoT": 1.464,
       "peT": 1.712,
       "teto": 1.48,
       "largBase": 0.73,
-      "largTopo": 0.59
+      "largTopo": 0.562
     },
     "farol": {
       "tipo": "gota",
@@ -104,10 +104,10 @@
       "h": 0.15
     },
     "lanterna": {
-      "z": 0.788,
-      "x": 0.64,
-      "w": 0.14,
-      "h": 0.24
+      "x": 0.515,
+      "z": 0.8,
+      "w": 0.27,
+      "h": 0.193
     },
     "cores": {
       "pintura": [
@@ -143,6 +143,9 @@
     "extras": [
       "para_barro",
       "escape"
-    ]
+    ],
+    "estampo": "arco",
+    "relevo": 1,
+    "canto": 0.95
   }
 }

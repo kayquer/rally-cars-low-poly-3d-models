@@ -1,0 +1,167 @@
+{
+  "id": "rally_exotic_arpao",
+  "nome": "Arpão",
+  "classe": "C3",
+  "ano": 1976,
+  "carroceria": "exotico",
+  "arquetipo": "Protótipo esportivo de dois lugares",
+  "motor": "3.2 aspirado",
+  "tracao": "RWD",
+  "numero": 157,
+  "modelo": "models/rally_exotic_arpao.glb",
+  "fisica": {
+    "massa": 1150,
+    "dimensoes": [
+      4.15,
+      1.7,
+      1.176
+    ],
+    "centroMassa": [
+      0,
+      0.4,
+      0
+    ],
+    "eixoDianteiro": 1.21,
+    "eixoTraseiro": -1.21,
+    "bitolaDianteira": 1.42,
+    "bitolaTraseira": 1.4,
+    "raioRoda": 0.3,
+    "potencia": 138000,
+    "tracaoDianteira": 0,
+    "marchas": [
+      3.3,
+      2.1,
+      1.5,
+      1.15,
+      0.92
+    ],
+    "diferencial": 4.1,
+    "rpmCorte": 7800,
+    "cascas": [
+      [
+        0.83,
+        0.24,
+        2.07,
+        0,
+        0.48,
+        0.05
+      ],
+      [
+        0.582,
+        0.183,
+        1.075,
+        0,
+        0.993,
+        -0.085
+      ]
+    ]
+  },
+  "forma": {
+    "tipo": "sedan",
+    "yFrente": -2.127,
+    "yTras": 2.023,
+    "larg": 0.81,
+    "alarg": 0.041,
+    "zBaixo": 0.2,
+    "perfil": [
+      [
+        -2.127,
+        0.503
+      ],
+      [
+        -1.857,
+        0.61
+      ],
+      [
+        -0.99,
+        0.81
+      ],
+      [
+        0.085,
+        0.883
+      ],
+      [
+        1.159,
+        0.956
+      ],
+      [
+        2.023,
+        0.95
+      ]
+    ],
+    "cabine": {
+      "pe": -0.99,
+      "topoD": -0.094,
+      "topoT": 0.367,
+      "peT": 1.159,
+      "teto": 1.176,
+      "largBase": 0.778,
+      "largTopo": 0.582,
+      "vidros": [
+        [
+          -0.907,
+          0.747
+        ]
+      ]
+    },
+    "farol": {
+      "tipo": "redondo",
+      "z": 0.398,
+      "x": 0.584,
+      "w": 0.256,
+      "h": 0.193
+    },
+    "lanterna": {
+      "x": 0.593,
+      "z": 0.826,
+      "w": 0.344,
+      "h": 0.128
+    },
+    "cores": {
+      "pintura": [
+        0.898,
+        0.902,
+        0.863
+      ],
+      "secundaria": [
+        0.153,
+        0.482,
+        0.318
+      ],
+      "terciaria": [
+        0.973,
+        0.961,
+        0.922
+      ],
+      "pinca": [
+        0.839,
+        0.129,
+        0.098
+      ],
+      "aro": [
+        0.831,
+        0.835,
+        0.835
+      ]
+    },
+    "pintura": "faixa",
+    "parachoque": "cromo",
+    "rodaLargura": 0.2,
+    "raios": 6,
+    "extras": [
+      "farol_aux4",
+      "escape"
+    ],
+    "estampo": "cunha",
+    "relevo": 1,
+    "canto": 1,
+    "desenho": "motorcentral",
+    "carroceria": "exotico",
+    "portas": 2,
+    "frestas": [
+      -0.935,
+      0.325
+    ],
+    "capo": "liso"
+  }
+}

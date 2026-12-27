@@ -1,0 +1,180 @@
+{
+  "id": "rally_pickup_mucuri",
+  "nome": "Mucuri",
+  "classe": "C5",
+  "ano": 2002,
+  "carroceria": "picape",
+  "arquetipo": "Protótipo de rali sobre base de picape",
+  "motor": "1.6 turbo",
+  "tracao": "AWD",
+  "numero": 151,
+  "modelo": "models/rally_pickup_mucuri.glb",
+  "fisica": {
+    "massa": 1200,
+    "dimensoes": [
+      4.47,
+      1.72,
+      1.5
+    ],
+    "centroMassa": [
+      0,
+      0.52,
+      0.05
+    ],
+    "eixoDianteiro": 1.37,
+    "eixoTraseiro": -1.37,
+    "bitolaDianteira": 1.49,
+    "bitolaTraseira": 1.47,
+    "raioRoda": 0.325,
+    "potencia": 176000,
+    "tracaoDianteira": 0.4,
+    "arrasto": 1.12,
+    "diferencial": 4.15,
+    "rpmCorte": 7800,
+    "cascas": [
+      [
+        0.84,
+        0.28,
+        2.23,
+        0,
+        0.56,
+        -0.1
+      ],
+      [
+        0.63,
+        0.27,
+        0.55,
+        0,
+        1.23,
+        -0.02
+      ]
+    ]
+  },
+  "forma": {
+    "tipo": "picape",
+    "carroceria": "picape",
+    "yFrente": -2.131,
+    "yTras": 2.339,
+    "larg": 0.76,
+    "alarg": 0.107,
+    "zBaixo": 0.24,
+    "perfil": [
+      [
+        -2.131,
+        0.811
+      ],
+      [
+        -1.861,
+        0.918
+      ],
+      [
+        -0.993,
+        0.974
+      ],
+      [
+        0.027,
+        1.002
+      ],
+      [
+        1.046,
+        1.03
+      ],
+      [
+        2.339,
+        0.983
+      ]
+    ],
+    "cabine": {
+      "pe": -0.993,
+      "topoD": -0.198,
+      "topoT": 0.787,
+      "peT": 1.046,
+      "teto": 1.628,
+      "largBase": 0.756,
+      "largTopo": 0.655,
+      "vidros": [
+        [
+          -0.932,
+          -0.134
+        ],
+        [
+          -0.042,
+          0.556
+        ],
+        [
+          0.637,
+          0.88
+        ]
+      ],
+      "arco": [
+        0.058,
+        0.046
+      ]
+    },
+    "frestas": [
+      -0.938,
+      0.068,
+      0.938
+    ],
+    "portas": 4,
+    "cacamba": {
+      "y0": 1.106,
+      "fundo": 0.535,
+      "pilar": 0.26
+    },
+    "farol": {
+      "tipo": "oval",
+      "z": 0.706,
+      "x": 0.562,
+      "w": 0.325,
+      "h": 0.142
+    },
+    "lanterna": {
+      "x": 0.643,
+      "z": 0.794,
+      "w": 0.143,
+      "h": 0.288
+    },
+    "cores": {
+      "pintura": [
+        0.098,
+        0.243,
+        0.522
+      ],
+      "secundaria": [
+        0.98,
+        0.957,
+        0.894
+      ],
+      "terciaria": [
+        0.973,
+        0.961,
+        0.922
+      ],
+      "pinca": [
+        0.839,
+        0.129,
+        0.098
+      ],
+      "aro": [
+        0.831,
+        0.835,
+        0.835
+      ]
+    },
+    "pintura": "escamas",
+    "parachoque": "cor",
+    "rodaLargura": 0.22,
+    "raios": 8,
+    "extras": [
+      "santo_antonio",
+      "farol_aux_teto",
+      "escape"
+    ],
+    "estampo": "longa",
+    "relevo": 1,
+    "canto": 1,
+    "desenho": "cabdupla",
+    "capo": "liso"
+  }
+}

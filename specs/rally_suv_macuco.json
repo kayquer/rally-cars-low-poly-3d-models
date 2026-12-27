@@ -1,0 +1,173 @@
+{
+  "id": "rally_suv_macuco",
+  "nome": "Macuco",
+  "classe": "C3",
+  "ano": 1984,
+  "carroceria": "suv",
+  "arquetipo": "Utilitário esportivo de tração traseira",
+  "motor": "3.2 aspirado",
+  "tracao": "RWD",
+  "numero": 145,
+  "modelo": "models/rally_suv_macuco.glb",
+  "fisica": {
+    "massa": 1120,
+    "dimensoes": [
+      4.4,
+      1.7,
+      1.51
+    ],
+    "centroMassa": [
+      0,
+      0.54,
+      0
+    ],
+    "eixoDianteiro": 1.25,
+    "eixoTraseiro": -1.25,
+    "bitolaDianteira": 1.42,
+    "bitolaTraseira": 1.4,
+    "raioRoda": 0.325,
+    "potencia": 135500,
+    "tracaoDianteira": 0,
+    "arrasto": 1.18,
+    "marchas": [
+      3.3,
+      2.1,
+      1.5,
+      1.15,
+      0.92
+    ],
+    "diferencial": 4.05,
+    "rpmCorte": 7400,
+    "cascas": [
+      [
+        0.83,
+        0.31,
+        2.19,
+        0,
+        0.63,
+        0
+      ],
+      [
+        0.68,
+        0.22,
+        1.22,
+        0,
+        1.29,
+        -0.68
+      ]
+    ]
+  },
+  "forma": {
+    "tipo": "suv",
+    "carroceria": "suv",
+    "yFrente": -2.2,
+    "yTras": 2.2,
+    "larg": 0.81,
+    "alarg": 0.039,
+    "zBaixo": 0.28,
+    "perfil": [
+      [
+        -2.2,
+        0.969
+      ],
+      [
+        -1.93,
+        1.04
+      ],
+      [
+        -0.68,
+        1.062
+      ],
+      [
+        0.7,
+        1.057
+      ],
+      [
+        2.08,
+        1.051
+      ],
+      [
+        2.2,
+        1.045
+      ]
+    ],
+    "cabine": {
+      "pe": -0.68,
+      "topoD": -0.294,
+      "topoT": 1.437,
+      "peT": 2.08,
+      "teto": 1.803,
+      "largBase": 0.777,
+      "largTopo": 0.724,
+      "vidros": [
+        [
+          -0.927,
+          0.054
+        ],
+        [
+          0.142,
+          0.796
+        ]
+      ]
+    },
+    "frestas": [
+      -0.625,
+      0.635
+    ],
+    "portas": 2,
+    "farol": {
+      "tipo": "duplo",
+      "z": 0.864,
+      "x": 0.583,
+      "w": 0.325,
+      "h": 0.142
+    },
+    "lanterna": {
+      "x": 0.692,
+      "z": 0.841,
+      "w": 0.143,
+      "h": 0.288
+    },
+    "cores": {
+      "pintura": [
+        0.678,
+        0.275,
+        0.157
+      ],
+      "secundaria": [
+        0.929,
+        0.761,
+        0.349
+      ],
+      "terciaria": [
+        0.973,
+        0.961,
+        0.922
+      ],
+      "pinca": [
+        0.839,
+        0.129,
+        0.098
+      ],
+      "aro": [
+        0.831,
+        0.835,
+        0.835
+      ]
+    },
+    "pintura": "faixa",
+    "parachoque": "escuro",
+    "rodaLargura": 0.2,
+    "raios": 5,
+    "extras": [
+      "quebra_mato",
+      "bagageiro",
+      "escape"
+    ],
+    "estampo": "longa",
+    "relevo": 1,
+    "canto": 1,
+    "desenho": "jipe",
+    "capo": "liso"
+  }
+}

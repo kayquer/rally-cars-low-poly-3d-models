@@ -1,0 +1,176 @@
+{
+  "id": "rally_hatchback_biju",
+  "nome": "Biju",
+  "classe": "C1",
+  "ano": 1996,
+  "carroceria": "hatch",
+  "arquetipo": "Hatch compacto aventureiro",
+  "motor": "1.6 aspirado",
+  "tracao": "FWD",
+  "numero": 117,
+  "modelo": "models/rally_hatchback_biju.glb",
+  "fisica": {
+    "massa": 1080,
+    "dimensoes": [
+      3.62,
+      1.6,
+      1.46
+    ],
+    "centroMassa": [
+      0,
+      0.47,
+      0.1
+    ],
+    "eixoDianteiro": 1.18,
+    "eixoTraseiro": -1.18,
+    "bitolaDianteira": 1.41,
+    "bitolaTraseira": 1.39,
+    "raioRoda": 0.3,
+    "potencia": 75000,
+    "tracaoDianteira": 1,
+    "arrasto": 0.95,
+    "marchas": [
+      3.45,
+      2.1,
+      1.45,
+      1.1,
+      0.89
+    ],
+    "diferencial": 4,
+    "rpmCorte": 7000,
+    "cascas": [
+      [
+        0.78,
+        0.28,
+        1.8,
+        0,
+        0.58,
+        0.04
+      ],
+      [
+        0.62,
+        0.24,
+        0.94,
+        0,
+        1.16,
+        -0.48
+      ]
+    ],
+    "forcaMax": 3570
+  },
+  "forma": {
+    "tipo": "hatch",
+    "yFrente": -1.848,
+    "yTras": 1.772,
+    "larg": 0.78,
+    "alarg": 0.02,
+    "zBaixo": 0.26,
+    "perfil": [
+      [
+        -1.848,
+        0.671
+      ],
+      [
+        -1.578,
+        0.778
+      ],
+      [
+        -0.96,
+        0.857
+      ],
+      [
+        0.311,
+        0.932
+      ],
+      [
+        1.582,
+        1.007
+      ],
+      [
+        1.772,
+        0.96
+      ]
+    ],
+    "cabine": {
+      "pe": -0.96,
+      "topoD": -0.134,
+      "topoT": 1.137,
+      "peT": 1.582,
+      "teto": 1.447,
+      "largBase": 0.739,
+      "largTopo": 0.61,
+      "vidros": [
+        [
+          -0.927,
+          0.054
+        ],
+        [
+          0.142,
+          0.728
+        ]
+      ],
+      "arco": [
+        0.058,
+        0.046
+      ]
+    },
+    "farol": {
+      "tipo": "oval",
+      "z": 0.566,
+      "x": 0.545,
+      "w": 0.325,
+      "h": 0.142
+    },
+    "lanterna": {
+      "x": 0.592,
+      "z": 0.819,
+      "w": 0.211,
+      "h": 0.192
+    },
+    "cores": {
+      "pintura": [
+        0.851,
+        0.91,
+        0.173
+      ],
+      "secundaria": [
+        0.196,
+        0.169,
+        0.439
+      ],
+      "terciaria": [
+        0.973,
+        0.961,
+        0.922
+      ],
+      "pinca": [
+        0.839,
+        0.129,
+        0.098
+      ],
+      "aro": [
+        0.831,
+        0.835,
+        0.835
+      ]
+    },
+    "pintura": "onda",
+    "parachoque": "cor",
+    "rodaLargura": 0.18,
+    "raios": 5,
+    "extras": [
+      "escape"
+    ],
+    "estampo": "turismo",
+    "relevo": 1,
+    "canto": 1,
+    "desenho": "bolha",
+    "carroceria": "hatch",
+    "portas": 2,
+    "frestas": [
+      -0.905,
+      0.355
+    ],
+    "capo": "liso"
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "id": "rally_minivan_veleiro",
+  "nome": "Veleiro",
+  "classe": "C4",
+  "ano": 1998,
+  "carroceria": "minivan",
+  "arquetipo": "Minivan 4x4 turbo",
+  "motor": "2.0 turbo",
+  "tracao": "AWD",
+  "numero": 160,
+  "modelo": "models/rally_minivan_veleiro.glb",
+  "fisica": {
+    "massa": 1440,
+    "dimensoes": [
+      4.9,
+      1.76,
+      1.78
+    ],
+    "centroMassa": [
+      0,
+      0.55,
+      0.08
+    ],
+    "eixoDianteiro": 1.39,
+    "eixoTraseiro": -1.39,
+    "bitolaDianteira": 1.54,
+    "bitolaTraseira": 1.52,
+    "raioRoda": 0.32,
+    "potencia": 159000,
+    "tracaoDianteira": 0.4,
+    "arrasto": 1.16,
+    "diferencial": 4.35,
+    "rpmCorte": 7000,
+    "cascas": [
+      [
+        0.86,
+        0.31,
+        2.44,
+        0,
+        0.6,
+        0.17
+      ],
+      [
+        0.71,
+        0.36,
+        1.43,
+        0,
+        1.42,
+        -0.47
+      ]
+    ]
+  },
+  "forma": {
+    "tipo": "suv",
+    "carroceria": "minivan",
+    "yFrente": -2.62,
+    "yTras": 2.28,
+    "larg": 0.83,
+    "alarg": 0.054,
+    "zBaixo": 0.25,
+    "perfil": [
+      [
+        -2.62,
+        0.689
+      ],
+      [
+        -2.35,
+        0.796
+      ],
+      [
+        -1.409,
+        0.978
+      ],
+      [
+        0.346,
+        1.065
+      ],
+      [
+        2.1,
+        1.151
+      ],
+      [
+        2.28,
+        1.104
+      ]
+    ],
+    "cabine": {
+      "pe": -1.409,
+      "topoD": -0.231,
+      "topoT": 1.53,
+      "peT": 2.1,
+      "teto": 1.803,
+      "largBase": 0.803,
+      "largTopo": 0.693,
+      "vidros": [
+        [
+          -0.932,
+          -0.134
+        ],
+        [
+          -0.042,
+          0.556
+        ],
+        [
+          0.637,
+          0.88
+        ]
+      ],
+      "arco": [
+        0.058,
+        0.046
+      ]
+    },
+    "frestas": [
+      -1.354,
+      -0.348,
+      0.522
+    ],
+    "portas": 4,
+    "corredica": true,
+    "farol": {
+      "tipo": "oval",
+      "z": 0.584,
+      "x": 0.609,
+      "w": 0.325,
+      "h": 0.142
+    },
+    "lanterna": {
+      "x": 0.616,
+      "z": 0.981,
+      "w": 0.291,
+      "h": 0.157
+    },
+    "cores": {
+      "pintura": [
+        0.843,
+        0.875,
+        0.871
+      ],
+      "secundaria": [
+        0.22,
+        0.333,
+        0.522
+      ],
+      "terciaria": [
+        0.973,
+        0.961,
+        0.922
+      ],
+      "pinca": [
+        0.839,
+        0.129,
+        0.098
+      ],
+      "aro": [
+        0.831,
+        0.835,
+        0.835
+      ]
+    },
+    "pintura": "onda",
+    "parachoque": "cor",
+    "rodaLargura": 0.21,
+    "raios": 5,
+    "extras": [
+      "escape"
+    ],
+    "estampo": "turismo",
+    "relevo": 1,
+    "canto": 1,
+    "desenho": "mono",
+    "capo": "liso"
+  }
+}

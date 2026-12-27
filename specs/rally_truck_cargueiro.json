@@ -1,0 +1,176 @@
+{
+  "id": "rally_truck_cargueiro",
+  "nome": "Cargueiro",
+  "classe": "C7",
+  "ano": 1984,
+  "carroceria": "caminhao",
+  "arquetipo": "Caminhão de competição",
+  "motor": "3.0 turbodiesel",
+  "tracao": "AWD",
+  "numero": 152,
+  "modelo": "models/rally_truck_cargueiro.glb",
+  "fisica": {
+    "massa": 2030,
+    "dimensoes": [
+      5.15,
+      1.98,
+      2.38
+    ],
+    "centroMassa": [
+      0,
+      0.69,
+      0.1
+    ],
+    "eixoDianteiro": 1.53,
+    "eixoTraseiro": -1.53,
+    "bitolaDianteira": 1.69,
+    "bitolaTraseira": 1.67,
+    "raioRoda": 0.4,
+    "curso": 0.42,
+    "potencia": 220000,
+    "tracaoDianteira": 0.55,
+    "arrasto": 1.35,
+    "marchas": [
+      3.8,
+      2.4,
+      1.6,
+      1.2,
+      0.95
+    ],
+    "diferencial": 4.7,
+    "rpmCorte": 6400,
+    "cascas": [
+      [
+        0.97,
+        0.32,
+        2.57,
+        0,
+        0.78,
+        0.06
+      ],
+      [
+        0.838,
+        0.485,
+        0.886,
+        0,
+        1.895,
+        1.265
+      ],
+      [
+        0.939,
+        0.639,
+        1.372,
+        0,
+        1.741,
+        -1.14
+      ]
+    ]
+  },
+  "forma": {
+    "tipo": "picape",
+    "yFrente": -2.638,
+    "yTras": 2.512,
+    "larg": 0.91,
+    "alarg": 0.09,
+    "zBaixo": 0.42,
+    "perfil": [
+      [
+        -2.638,
+        1.335
+      ],
+      [
+        -2.368,
+        1.388
+      ],
+      [
+        -2.15,
+        1.41
+      ],
+      [
+        -1.264,
+        1.41
+      ],
+      [
+        -0.379,
+        1.103
+      ],
+      [
+        2.512,
+        1.097
+      ]
+    ],
+    "cabine": {
+      "pe": -2.15,
+      "topoD": -1.93,
+      "topoT": -0.496,
+      "peT": -0.379,
+      "teto": 2.38,
+      "largBase": 0.899,
+      "largTopo": 0.838,
+      "vidros": [
+        [
+          -0.907,
+          0.812
+        ]
+      ]
+    },
+    "farol": {
+      "tipo": "ret",
+      "z": 0.738,
+      "x": 0.705,
+      "w": 0.325,
+      "h": 0.142
+    },
+    "lanterna": {
+      "x": 0.771,
+      "z": 0.979,
+      "w": 0.23,
+      "h": 0.116
+    },
+    "cores": {
+      "pintura": [
+        0.843,
+        0.286,
+        0.133
+      ],
+      "secundaria": [
+        0.949,
+        0.871,
+        0.682
+      ],
+      "terciaria": [
+        0.973,
+        0.961,
+        0.922
+      ],
+      "pinca": [
+        0.839,
+        0.129,
+        0.098
+      ],
+      "aro": [
+        0.831,
+        0.835,
+        0.835
+      ]
+    },
+    "pintura": "faixa",
+    "parachoque": "escuro",
+    "rodaLargura": 0.28,
+    "raios": 0,
+    "extras": [
+      "escape"
+    ],
+    "estampo": "turismo",
+    "relevo": 1,
+    "canto": 1,
+    "desenho": "bau",
+    "carroceria": "caminhao",
+    "portas": 2,
+    "frestas": [
+      -2.095,
+      -0.895
+    ],
+    "capo": "liso"
+  }
+}

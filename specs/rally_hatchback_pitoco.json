@@ -1,0 +1,177 @@
+{
+  "id": "rally_hatchback_pitoco",
+  "nome": "Pitoco",
+  "classe": "C2",
+  "ano": 2003,
+  "carroceria": "hatch",
+  "arquetipo": "Hatch esportivo preparado (kit car)",
+  "motor": "2.0 aspirado",
+  "tracao": "FWD",
+  "numero": 124,
+  "modelo": "models/rally_hatchback_pitoco.glb",
+  "fisica": {
+    "massa": 1050,
+    "dimensoes": [
+      4.02,
+      1.78,
+      1.4
+    ],
+    "centroMassa": [
+      0,
+      0.41,
+      0.1
+    ],
+    "eixoDianteiro": 1.27,
+    "eixoTraseiro": -1.27,
+    "bitolaDianteira": 1.56,
+    "bitolaTraseira": 1.54,
+    "raioRoda": 0.3,
+    "potencia": 93000,
+    "tracaoDianteira": 1,
+    "marchas": [
+      3.1,
+      2.2,
+      1.7,
+      1.38,
+      1.15,
+      0.98
+    ],
+    "diferencial": 4.45,
+    "rpmCorte": 8400,
+    "cascas": [
+      [
+        0.87,
+        0.27,
+        2,
+        0,
+        0.48,
+        0.04
+      ],
+      [
+        0.64,
+        0.24,
+        1.07,
+        0,
+        1.1,
+        -0.53
+      ]
+    ],
+    "forcaMax": 3760
+  },
+  "forma": {
+    "tipo": "hatch",
+    "yFrente": -2.054,
+    "yTras": 1.966,
+    "larg": 0.8,
+    "alarg": 0.096,
+    "zBaixo": 0.17,
+    "perfil": [
+      [
+        -2.054,
+        0.648
+      ],
+      [
+        -1.784,
+        0.755
+      ],
+      [
+        -1.08,
+        0.879
+      ],
+      [
+        0.313,
+        0.982
+      ],
+      [
+        1.706,
+        1.084
+      ],
+      [
+        1.966,
+        1.037
+      ]
+    ],
+    "cabine": {
+      "pe": -1.08,
+      "topoD": -0.078,
+      "topoT": 0.834,
+      "peT": 1.706,
+      "teto": 1.485,
+      "largBase": 0.791,
+      "largTopo": 0.623,
+      "vidros": [
+        [
+          -0.927,
+          0.054
+        ],
+        [
+          0.142,
+          0.796
+        ]
+      ],
+      "arco": [
+        0.058,
+        0.046
+      ]
+    },
+    "farol": {
+      "tipo": "oval",
+      "z": 0.543,
+      "x": 0.597,
+      "w": 0.325,
+      "h": 0.142
+    },
+    "lanterna": {
+      "x": 0.604,
+      "z": 0.914,
+      "w": 0.291,
+      "h": 0.157
+    },
+    "cores": {
+      "pintura": [
+        0.965,
+        0.416,
+        0.078
+      ],
+      "secundaria": [
+        0.145,
+        0.157,
+        0.22
+      ],
+      "terciaria": [
+        0.973,
+        0.961,
+        0.922
+      ],
+      "pinca": [
+        0.839,
+        0.129,
+        0.098
+      ],
+      "aro": [
+        0.831,
+        0.835,
+        0.835
+      ]
+    },
+    "pintura": "listras",
+    "parachoque": "cor",
+    "rodaLargura": 0.21,
+    "raios": 3,
+    "extras": [
+      "viseira",
+      "escape"
+    ],
+    "estampo": "arco",
+    "relevo": 1,
+    "canto": 1,
+    "desenho": "gota",
+    "carroceria": "hatch",
+    "portas": 2,
+    "frestas": [
+      -1.025,
+      0.295
+    ],
+    "capo": "liso"
+  }
+}

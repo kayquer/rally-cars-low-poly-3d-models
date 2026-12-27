@@ -1,0 +1,171 @@
+{
+  "id": "rally_coupe_samambaia",
+  "nome": "Samambaia",
+  "classe": "C3",
+  "ano": 1986,
+  "carroceria": "cupe",
+  "arquetipo": "Cupê de tração traseira",
+  "motor": "3.5 aspirado",
+  "tracao": "RWD",
+  "numero": 133,
+  "modelo": "models/rally_coupe_samambaia.glb",
+  "fisica": {
+    "massa": 1130,
+    "dimensoes": [
+      4.27,
+      1.7,
+      1.3
+    ],
+    "centroMassa": [
+      0,
+      0.4,
+      0
+    ],
+    "eixoDianteiro": 1.25,
+    "eixoTraseiro": -1.25,
+    "bitolaDianteira": 1.42,
+    "bitolaTraseira": 1.4,
+    "raioRoda": 0.3,
+    "potencia": 136000,
+    "tracaoDianteira": 0,
+    "marchas": [
+      3.3,
+      2.1,
+      1.5,
+      1.15,
+      0.92
+    ],
+    "diferencial": 4,
+    "rpmCorte": 7800,
+    "cascas": [
+      [
+        0.83,
+        0.27,
+        2.13,
+        0,
+        0.51,
+        0.05
+      ],
+      [
+        0.64,
+        0.24,
+        0.66,
+        0,
+        1,
+        -0.41
+      ]
+    ]
+  },
+  "forma": {
+    "tipo": "sedan",
+    "yFrente": -2.188,
+    "yTras": 2.082,
+    "larg": 0.81,
+    "alarg": 0.037,
+    "zBaixo": 0.2,
+    "perfil": [
+      [
+        -2.188,
+        0.557
+      ],
+      [
+        -1.918,
+        0.664
+      ],
+      [
+        -0.62,
+        0.796
+      ],
+      [
+        0.541,
+        0.863
+      ],
+      [
+        1.702,
+        0.93
+      ],
+      [
+        2.082,
+        0.924
+      ]
+    ],
+    "cabine": {
+      "pe": -0.62,
+      "topoD": 0.21,
+      "topoT": 0.82,
+      "peT": 1.702,
+      "teto": 1.23,
+      "largBase": 0.776,
+      "largTopo": 0.661,
+      "vidros": [
+        [
+          -0.927,
+          0.054
+        ],
+        [
+          0.142,
+          0.796
+        ]
+      ]
+    },
+    "farol": {
+      "tipo": "duplo",
+      "z": 0.452,
+      "x": 0.582,
+      "w": 0.325,
+      "h": 0.142
+    },
+    "lanterna": {
+      "x": 0.605,
+      "z": 0.806,
+      "w": 0.316,
+      "h": 0.117
+    },
+    "cores": {
+      "pintura": [
+        0.922,
+        0.906,
+        0.8
+      ],
+      "secundaria": [
+        0.604,
+        0.106,
+        0.129
+      ],
+      "terciaria": [
+        0.973,
+        0.961,
+        0.922
+      ],
+      "pinca": [
+        0.839,
+        0.129,
+        0.098
+      ],
+      "aro": [
+        0.831,
+        0.835,
+        0.835
+      ]
+    },
+    "pintura": "diagonal",
+    "parachoque": "escuro",
+    "rodaLargura": 0.2,
+    "raios": 8,
+    "extras": [
+      "aerofolio_pato",
+      "escape"
+    ],
+    "estampo": "turismo",
+    "relevo": 1,
+    "canto": 1,
+    "desenho": "flecha",
+    "carroceria": "cupe",
+    "portas": 2,
+    "frestas": [
+      -0.565,
+      0.635
+    ],
+    "capo": "liso"
+  }
+}

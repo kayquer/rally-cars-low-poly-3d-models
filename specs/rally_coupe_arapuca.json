@@ -1,0 +1,170 @@
+{
+  "id": "rally_coupe_arapuca",
+  "nome": "Arapuca",
+  "classe": "C3",
+  "ano": 1977,
+  "carroceria": "cupe",
+  "arquetipo": "Cupê de tração traseira",
+  "motor": "2.5 aspirado",
+  "tracao": "RWD",
+  "numero": 132,
+  "modelo": "models/rally_coupe_arapuca.glb",
+  "fisica": {
+    "massa": 1020,
+    "dimensoes": [
+      4.15,
+      1.7,
+      1.26
+    ],
+    "centroMassa": [
+      0,
+      0.39,
+      0
+    ],
+    "eixoDianteiro": 1.21,
+    "eixoTraseiro": -1.21,
+    "bitolaDianteira": 1.42,
+    "bitolaTraseira": 1.4,
+    "raioRoda": 0.3,
+    "potencia": 119000,
+    "tracaoDianteira": 0,
+    "marchas": [
+      3.3,
+      2.1,
+      1.5,
+      1.15,
+      0.92
+    ],
+    "diferencial": 4.05,
+    "rpmCorte": 7800,
+    "cascas": [
+      [
+        0.83,
+        0.22,
+        2.07,
+        0,
+        0.46,
+        0.05
+      ],
+      [
+        0.66,
+        0.24,
+        0.7,
+        0,
+        0.96,
+        -0.4
+      ]
+    ]
+  },
+  "forma": {
+    "tipo": "sedan",
+    "yFrente": -2.127,
+    "yTras": 2.023,
+    "larg": 0.81,
+    "alarg": 0.039,
+    "zBaixo": 0.2,
+    "perfil": [
+      [
+        -2.127,
+        0.726
+      ],
+      [
+        -1.857,
+        0.789
+      ],
+      [
+        -0.43,
+        0.811
+      ],
+      [
+        0.502,
+        0.838
+      ],
+      [
+        1.433,
+        0.864
+      ],
+      [
+        2.023,
+        0.858
+      ]
+    ],
+    "cabine": {
+      "pe": -0.43,
+      "topoD": 0.173,
+      "topoT": 0.667,
+      "peT": 1.433,
+      "teto": 1.305,
+      "largBase": 0.777,
+      "largTopo": 0.673,
+      "vidros": [
+        [
+          -0.927,
+          0.054
+        ],
+        [
+          0.142,
+          0.796
+        ]
+      ]
+    },
+    "farol": {
+      "tipo": "redondo",
+      "z": 0.621,
+      "x": 0.583,
+      "w": 0.325,
+      "h": 0.193
+    },
+    "lanterna": {
+      "x": 0.606,
+      "z": 0.74,
+      "w": 0.316,
+      "h": 0.117
+    },
+    "cores": {
+      "pintura": [
+        0.145,
+        0.239,
+        0.2
+      ],
+      "secundaria": [
+        0.961,
+        0.867,
+        0.588
+      ],
+      "terciaria": [
+        0.973,
+        0.961,
+        0.922
+      ],
+      "pinca": [
+        0.839,
+        0.129,
+        0.098
+      ],
+      "aro": [
+        0.831,
+        0.835,
+        0.835
+      ]
+    },
+    "pintura": "faixa",
+    "parachoque": "cromo",
+    "rodaLargura": 0.2,
+    "raios": 6,
+    "extras": [
+      "escape"
+    ],
+    "estampo": "turismo",
+    "relevo": 1,
+    "canto": 1,
+    "desenho": "longarino",
+    "carroceria": "cupe",
+    "portas": 2,
+    "frestas": [
+      -0.375,
+      0.885
+    ],
+    "capo": "liso"
+  }
+}

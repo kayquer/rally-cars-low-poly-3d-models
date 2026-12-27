@@ -64,7 +64,7 @@
     "yFrente": -1.755,
     "yTras": 1.755,
     "larg": 0.78,
-    "alarg": 0.02,
+    "alarg": 0.021,
     "zBaixo": 0.21,
     "perfil": [
       [
@@ -112,17 +112,17 @@
       "fundo": 0.514
     },
     "farol": {
-      "tipo": "gota",
+      "tipo": "duplo",
       "z": 0.584,
       "x": 0.54,
-      "w": 0.3,
-      "h": 0.15
+      "w": 0.32,
+      "h": 0.14
     },
     "lanterna": {
-      "z": 0.754,
-      "x": 0.64,
-      "w": 0.14,
-      "h": 0.24
+      "x": 0.615,
+      "z": 0.753,
+      "w": 0.162,
+      "h": 0.218
     },
     "cores": {
       "pintura": [
@@ -152,12 +152,15 @@
       ]
     },
     "pintura": "faixa",
-    "parachoque": "cor",
+    "parachoque": "cromo",
     "rodaLargura": 0.18,
     "raios": 6,
     "extras": [
       "para_barro",
       "escape"
-    ]
+    ],
+    "estampo": "classico",
+    "relevo": 1.08,
+    "canto": 1.13
   }
 }

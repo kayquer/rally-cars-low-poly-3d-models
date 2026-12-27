@@ -1,0 +1,163 @@
+{
+  "id": "rally_exotic_vibora",
+  "nome": "Víbora",
+  "classe": "C5",
+  "ano": 1993,
+  "carroceria": "exotico",
+  "arquetipo": "Protótipo esportivo de dois lugares",
+  "motor": "1.6 turbo",
+  "tracao": "AWD",
+  "numero": 156,
+  "modelo": "models/rally_exotic_vibora.glb",
+  "fisica": {
+    "massa": 1120,
+    "dimensoes": [
+      3.8,
+      1.75,
+      1.163
+    ],
+    "centroMassa": [
+      0,
+      0.42,
+      0.05
+    ],
+    "eixoDianteiro": 1.23,
+    "eixoTraseiro": -1.23,
+    "bitolaDianteira": 1.52,
+    "bitolaTraseira": 1.5,
+    "raioRoda": 0.31,
+    "potencia": 171000,
+    "tracaoDianteira": 0.38,
+    "diferencial": 4.15,
+    "rpmCorte": 8000,
+    "cascas": [
+      [
+        0.86,
+        0.26,
+        1.89,
+        0,
+        0.48,
+        0.04
+      ],
+      [
+        0.585,
+        0.183,
+        1.208,
+        0,
+        0.98,
+        -0.018
+      ]
+    ]
+  },
+  "forma": {
+    "tipo": "sedan",
+    "yFrente": -1.94,
+    "yTras": 1.86,
+    "larg": 0.775,
+    "alarg": 0.107,
+    "zBaixo": 0.18,
+    "perfil": [
+      [
+        -1.94,
+        0.477
+      ],
+      [
+        -1.67,
+        0.584
+      ],
+      [
+        -1.19,
+        0.797
+      ],
+      [
+        0.018,
+        0.857
+      ],
+      [
+        1.225,
+        0.917
+      ],
+      [
+        1.86,
+        0.87
+      ]
+    ],
+    "cabine": {
+      "pe": -1.19,
+      "topoD": -0.21,
+      "topoT": 0.521,
+      "peT": 1.225,
+      "teto": 1.163,
+      "largBase": 0.771,
+      "largTopo": 0.585,
+      "vidros": [
+        [
+          -0.907,
+          0.747
+        ]
+      ],
+      "arco": [
+        0.058,
+        0.046
+      ]
+    },
+    "farol": {
+      "tipo": "oval",
+      "z": 0.372,
+      "x": 0.577,
+      "w": 0.256,
+      "h": 0.095
+    },
+    "lanterna": {
+      "x": 0.557,
+      "z": 0.761,
+      "w": 0.344,
+      "h": 0.128
+    },
+    "cores": {
+      "pintura": [
+        0.988,
+        0.796,
+        0.11
+      ],
+      "secundaria": [
+        0.133,
+        0.129,
+        0.149
+      ],
+      "terciaria": [
+        0.973,
+        0.961,
+        0.922
+      ],
+      "pinca": [
+        0.839,
+        0.129,
+        0.098
+      ],
+      "aro": [
+        0.831,
+        0.835,
+        0.835
+      ]
+    },
+    "pintura": "filete",
+    "parachoque": "cor",
+    "rodaLargura": 0.22,
+    "raios": 3,
+    "extras": [
+      "escape"
+    ],
+    "estampo": "cunha",
+    "relevo": 1,
+    "canto": 1,
+    "desenho": "canopia",
+    "carroceria": "exotico",
+    "portas": 2,
+    "frestas": [
+      -1.135,
+      0.065
+    ],
+    "capo": "liso"
+  }
+}

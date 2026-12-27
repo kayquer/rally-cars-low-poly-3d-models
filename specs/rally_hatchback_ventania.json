@@ -54,7 +54,7 @@
     "yFrente": -2.021,
     "yTras": 1.929,
     "larg": 0.8,
-    "alarg": 0.13,
+    "alarg": 0.12,
     "zBaixo": 0.18,
     "perfil": [
       [
@@ -80,12 +80,12 @@
     ],
     "cabine": {
       "pe": -0.78,
-      "topoD": -0.18,
-      "topoT": 1.309,
+      "topoD": -0.246,
+      "topoT": 1.335,
       "peT": 1.589,
       "teto": 1.33,
       "largBase": 0.75,
-      "largTopo": 0.65
+      "largTopo": 0.622
     },
     "farol": {
       "tipo": "ret",
@@ -95,10 +95,10 @@
       "h": 0.085
     },
     "lanterna": {
-      "z": 0.728,
-      "x": 0.58,
-      "w": 0.3,
-      "h": 0.1
+      "x": 0.554,
+      "z": 0.701,
+      "w": 0.316,
+      "h": 0.13
     },
     "cores": {
       "pintura": [
@@ -138,6 +138,9 @@
       "para_barro",
       "farol_aux4",
       "escape"
-    ]
+    ],
+    "estampo": "cunha",
+    "relevo": 0.92,
+    "canto": 0.98
   }
 }

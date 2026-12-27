@@ -1,0 +1,164 @@
+{
+  "id": "rally_exotic_navalha",
+  "nome": "Navalha",
+  "classe": "C6",
+  "ano": 1998,
+  "carroceria": "exotico",
+  "arquetipo": "Protótipo esportivo de dois lugares",
+  "motor": "2.6 turbo",
+  "tracao": "AWD",
+  "numero": 158,
+  "modelo": "models/rally_exotic_navalha.glb",
+  "fisica": {
+    "massa": 1100,
+    "dimensoes": [
+      3.95,
+      1.86,
+      1.198
+    ],
+    "centroMassa": [
+      0,
+      0.4,
+      0
+    ],
+    "eixoDianteiro": 1.2,
+    "eixoTraseiro": -1.2,
+    "bitolaDianteira": 1.62,
+    "bitolaTraseira": 1.6,
+    "raioRoda": 0.31,
+    "potencia": 227000,
+    "tracaoDianteira": 0.4,
+    "diferencial": 4.3,
+    "rpmCorte": 8200,
+    "cascas": [
+      [
+        0.91,
+        0.25,
+        1.97,
+        0,
+        0.47,
+        0.05
+      ],
+      [
+        0.602,
+        0.192,
+        1.242,
+        0,
+        1.006,
+        -0.052
+      ]
+    ]
+  },
+  "forma": {
+    "tipo": "sedan",
+    "yFrente": -2.021,
+    "yTras": 1.929,
+    "larg": 0.8,
+    "alarg": 0.12,
+    "zBaixo": 0.18,
+    "perfil": [
+      [
+        -2.021,
+        0.498
+      ],
+      [
+        -1.751,
+        0.605
+      ],
+      [
+        -1.19,
+        0.814
+      ],
+      [
+        0.052,
+        0.877
+      ],
+      [
+        1.294,
+        0.939
+      ],
+      [
+        1.929,
+        0.892
+      ]
+    ],
+    "cabine": {
+      "pe": -1.19,
+      "topoD": -0.134,
+      "topoT": 0.398,
+      "peT": 1.294,
+      "teto": 1.198,
+      "largBase": 0.802,
+      "largTopo": 0.602,
+      "vidros": [
+        [
+          -0.907,
+          0.747
+        ]
+      ],
+      "arco": [
+        0.058,
+        0.046
+      ]
+    },
+    "farol": {
+      "tipo": "oval",
+      "z": 0.393,
+      "x": 0.608,
+      "w": 0.256,
+      "h": 0.095
+    },
+    "lanterna": {
+      "x": 0.588,
+      "z": 0.783,
+      "w": 0.344,
+      "h": 0.128
+    },
+    "cores": {
+      "pintura": [
+        0.463,
+        0.231,
+        0.631
+      ],
+      "secundaria": [
+        0.929,
+        0.882,
+        0.675
+      ],
+      "terciaria": [
+        0.973,
+        0.961,
+        0.922
+      ],
+      "pinca": [
+        0.839,
+        0.129,
+        0.098
+      ],
+      "aro": [
+        0.882,
+        0.851,
+        0.757
+      ]
+    },
+    "pintura": "listras",
+    "parachoque": "cor",
+    "rodaLargura": 0.23,
+    "raios": 5,
+    "extras": [
+      "asa",
+      "escape"
+    ],
+    "estampo": "cunha",
+    "relevo": 1,
+    "canto": 1,
+    "desenho": "canopia",
+    "carroceria": "exotico",
+    "portas": 2,
+    "frestas": [
+      -1.135,
+      0.125
+    ],
+    "capo": "liso"
+  }
+}

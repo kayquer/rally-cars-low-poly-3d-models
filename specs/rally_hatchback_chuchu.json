@@ -94,7 +94,7 @@
       "peT": 1.712,
       "teto": 1.46,
       "largBase": 0.73,
-      "largTopo": 0.59
+      "largTopo": 0.576
     },
     "farol": {
       "tipo": "gota",
@@ -104,10 +104,10 @@
       "h": 0.16
     },
     "lanterna": {
-      "z": 0.892,
-      "x": 0.61,
-      "w": 0.2,
-      "h": 0.2
+      "x": 0.515,
+      "z": 0.872,
+      "w": 0.27,
+      "h": 0.217
     },
     "cores": {
       "pintura": [
@@ -146,6 +146,9 @@
       "para_barro",
       "farol_aux2",
       "escape"
-    ]
+    ],
+    "estampo": "arco",
+    "relevo": 0.84,
+    "canto": 1.07
   }
 }

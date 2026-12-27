@@ -1,0 +1,174 @@
+{
+  "id": "rally_suv_itatiaia",
+  "nome": "Itatiaia",
+  "classe": "C6",
+  "ano": 2001,
+  "carroceria": "suv",
+  "arquetipo": "Monstro sem restrição sobre base de utilitário esportivo",
+  "motor": "2.5 turbo",
+  "tracao": "AWD",
+  "numero": 147,
+  "modelo": "models/rally_suv_itatiaia.glb",
+  "fisica": {
+    "massa": 1210,
+    "dimensoes": [
+      4.19,
+      1.86,
+      1.55
+    ],
+    "centroMassa": [
+      0,
+      0.55,
+      0
+    ],
+    "eixoDianteiro": 1.24,
+    "eixoTraseiro": -1.24,
+    "bitolaDianteira": 1.62,
+    "bitolaTraseira": 1.6,
+    "raioRoda": 0.335,
+    "potencia": 248000,
+    "tracaoDianteira": 0.35,
+    "arrasto": 1.18,
+    "diferencial": 4.4,
+    "rpmCorte": 8000,
+    "cascas": [
+      [
+        0.91,
+        0.34,
+        2.09,
+        0,
+        0.64,
+        0
+      ],
+      [
+        0.67,
+        0.22,
+        1.16,
+        0,
+        1.33,
+        -0.64
+      ]
+    ]
+  },
+  "forma": {
+    "tipo": "suv",
+    "carroceria": "suv",
+    "yFrente": -2.095,
+    "yTras": 2.095,
+    "larg": 0.8,
+    "alarg": 0.133,
+    "zBaixo": 0.26,
+    "perfil": [
+      [
+        -2.095,
+        0.85
+      ],
+      [
+        -1.825,
+        0.957
+      ],
+      [
+        -0.91,
+        1.043
+      ],
+      [
+        0.515,
+        1.095
+      ],
+      [
+        1.94,
+        1.147
+      ],
+      [
+        2.095,
+        1.1
+      ]
+    ],
+    "cabine": {
+      "pe": -0.91,
+      "topoD": -0.184,
+      "topoT": 1.397,
+      "peT": 1.94,
+      "teto": 1.821,
+      "largBase": 0.807,
+      "largTopo": 0.709,
+      "vidros": [
+        [
+          -0.932,
+          -0.134
+        ],
+        [
+          -0.042,
+          0.556
+        ],
+        [
+          0.637,
+          0.88
+        ]
+      ],
+      "arco": [
+        0.058,
+        0.046
+      ]
+    },
+    "frestas": [
+      -0.855,
+      0.151,
+      1.021
+    ],
+    "portas": 4,
+    "farol": {
+      "tipo": "oval",
+      "z": 0.745,
+      "x": 0.613,
+      "w": 0.325,
+      "h": 0.142
+    },
+    "lanterna": {
+      "x": 0.694,
+      "z": 0.911,
+      "w": 0.143,
+      "h": 0.288
+    },
+    "cores": {
+      "pintura": [
+        0.847,
+        0.702,
+        0.157
+      ],
+      "secundaria": [
+        0.137,
+        0.149,
+        0.216
+      ],
+      "terciaria": [
+        0.973,
+        0.961,
+        0.922
+      ],
+      "pinca": [
+        0.839,
+        0.129,
+        0.098
+      ],
+      "aro": [
+        0.831,
+        0.835,
+        0.835
+      ]
+    },
+    "pintura": "pontas",
+    "parachoque": "cor",
+    "rodaLargura": 0.23,
+    "raios": 8,
+    "extras": [
+      "tomada_capo",
+      "escape"
+    ],
+    "estampo": "longa",
+    "relevo": 1,
+    "canto": 1,
+    "desenho": "trilha",
+    "capo": "liso"
+  }
+}

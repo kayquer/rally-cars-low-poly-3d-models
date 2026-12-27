@@ -1,7 +1,8 @@
 # Rally Cars Low Poly 3D Models
 
-> 89 free low poly rally cars in glTF/GLB with a retro 64-bit look, public domain (CC0 1.0), by Kayque Rotondo. 7 classes, model years 1974 to 2010, 12 stock street cars from made-up brands. Meters, Y up, front +Z; opening doors, hood and tailgate; wheels that spin and steer.
+> 160 free low poly rally cars in glTF/GLB with a retro 64-bit look, public domain (CC0 1.0), by Kayque Rotondo. 7 classes, model years 1971 to 2010, 12 stock street cars from made-up brands. Meters, Y up, front +Z; opening doors, hood and tailgate; wheels that spin and steer.
 
+- Interactive gallery: https://kayquer.github.io/rally-cars-low-poly-3d-models/
 - Download page: https://kkyqr.itch.io/rally-cars-low-poly-3d-models
 - Source: https://github.com/kayquer/rally-cars-low-poly-3d-models
 - Catalog (JSON): catalog.json
@@ -9,19 +10,31 @@
 
 ## C1 Rookie
 
+- [Pipa](models/rally_convertible_pipa.glb): 1971 convertible, Compact convertible; 1.6 naturally aspirated, FWD, 96 cv, 1,000 kg, ID 386
+- [Pitanga](models/rally_hatchback_pitanga.glb): 1972 hatchback, Budget compact hatchback; 1.0 naturally aspirated, FWD, 86 cv, 930 kg, ID 357
+- [Mimo](models/rally_hatchback_mimo.glb): 1973 hatchback, Budget compact hatchback; 1.4 naturally aspirated, FWD, 96 cv, 1,020 kg, ID 368
 - [Bombom 1.3](models/street_hatchback_bombom.glb): 1974 hatchback, Small 3-door hatchback (street, Nimbo); 1.3 naturally aspirated, FWD, 61 cv, 820 kg, ID 319
+- [Decano](models/rally_sedan_decano.glb): 1975 sedan, Budget compact sedan; 1.6 naturally aspirated, FWD, 101 cv, 1,090 kg, ID 372
+- [Riacho](models/rally_pickup_riacho.glb): 1976 pickup, Compact pickup; 1.4 naturally aspirated, FWD, 97 cv, 990 kg, ID 354
+- [Rubim S](models/rally_hatchback_rubims.glb): 1976 hatchback, Budget compact hatchback; 1.0 naturally aspirated, FWD, 87 cv, 930 kg, ID 361
 - [Dengo 1.6](models/street_coupe_dengo.glb): 1977 coupe, Mid-size 2-door coupe (street, Castrel); 1.6 naturally aspirated, FWD, 80 cv, 920 kg, ID 343
+- [Cateto](models/rally_suv_cateto.glb): 1978 SUV, Compact SUV; 1.6 naturally aspirated, FWD, 107 cv, 1,130 kg, ID 347
+- [Colônia](models/rally_wagon_colonia.glb): 1979 wagon, Budget compact wagon; 1.3 naturally aspirated, FWD, 98 cv, 1,070 kg, ID 357
+- [Manacá](models/rally_sedan_manaca.glb): 1981 sedan, Budget compact sedan; 1.6 naturally aspirated, FWD, 102 cv, 1,090 kg, ID 375
 - [Rapadura 1.6](models/street_wagon_rapadura.glb): 1982 wagon, Mid-size wagon (street, Castrel); 1.6 naturally aspirated, FWD, 75 cv, 960 kg, ID 318
+- [Girassol](models/rally_minivan_girassol.glb): 1982 minivan, Budget compact minivan; 1.4 naturally aspirated, FWD, 97 cv, 1,070 kg, ID 364
 - [Xodó 1.0](models/rally_hatchback_xodo.glb): 1991 hatchback, Budget compact hatchback; 1.0 naturally aspirated, FWD, 87 cv, 930 kg, ID 361
 - [Cocada 1.0](models/street_hatchback_cocada.glb): 1992 hatchback, Budget hatchback with straight lines (street, Nimbo); 1.0 naturally aspirated, FWD, 58 cv, 800 kg, ID 318
 - [Miúdo 1.4](models/rally_hatchback_miudo.glb): 1993 hatchback, Budget compact hatchback; 1.4 naturally aspirated, FWD, 95 cv, 1,000 kg, ID 373
 - [Pipoca 1.3](models/rally_wagon_pipoca.glb): 1994 wagon, Budget compact wagon; 1.3 naturally aspirated, FWD, 98 cv, 1,070 kg, ID 357
 - [Cuscuz 1.4](models/rally_pickup_cuscuz.glb): 1996 pickup, Compact pickup; 1.4 naturally aspirated, FWD, 97 cv, 990 kg, ID 354
 - [Pudim 1.6](models/street_minivan_pudim.glb): 1996 minivan, Compact double-floor minivan (street, Ardena); 1.6 naturally aspirated, FWD, 100 cv, 1,120 kg, ID 362
+- [Biju](models/rally_hatchback_biju.glb): 1996 hatchback, Compact adventure hatchback; 1.6 naturally aspirated, FWD, 102 cv, 1,080 kg, ID 368
 - [Pirulito 1.0](models/street_hatchback_pirulito.glb): 1997 hatchback, Budget compact hatchback (street, Castrel); 1.0 naturally aspirated, FWD, 60 cv, 880 kg, ID 312
 - [Cafuné 1.0](models/rally_van_cafune.glb): 1998 van, Compact delivery van; 1.0 naturally aspirated, FWD, 98 cv, 990 kg, ID 338
 - [Brigadeiro 1.8](models/street_hatchback_brigadeiro.glb): 1999 hatchback, Mid-size hatchback with angular lines (street, Castrel); 1.8 naturally aspirated, FWD, 106 cv, 1,180 kg, ID 371
 - [Quindim 1.6](models/rally_sedan_quindim.glb): 1999 sedan, Budget compact sedan; 1.6 naturally aspirated, FWD, 101 cv, 1,090 kg, ID 372
+- [Pingo](models/rally_hatchback_pingo.glb): 2000 hatchback, Budget compact hatchback; 1.4 naturally aspirated, FWD, 99 cv, 1,020 kg, ID 375
 - [Canjica 1.6](models/rally_convertible_canjica.glb): 2001 convertible, Compact convertible; 1.6 naturally aspirated, FWD, 96 cv, 1,000 kg, ID 386
 - [Jujuba 1.0](models/street_hatchback_jujuba.glb): 2002 hatchback, Subcompact with rounded lines (street, Castrel); 1.0 naturally aspirated, FWD, 65 cv, 900 kg, ID 327
 - [Paçoca 1.4](models/rally_minivan_pacoca.glb): 2002 minivan, Budget compact minivan; 1.4 naturally aspirated, FWD, 97 cv, 1,070 kg, ID 364
@@ -31,8 +44,15 @@
 
 ## C2 Kit Car
 
+- [Breque](models/rally_coupe_breque.glb): 1972 coupe, Tuned sports coupe (kit car); 1.8 naturally aspirated, FWD, 113 cv, 980 kg, ID 429
+- [Risco](models/rally_coupe_risco.glb): 1978 coupe, Tuned sports coupe (kit car); 1.8 naturally aspirated, FWD, 114 cv, 980 kg, ID 433
 - [Fósforo 16](models/street_hatchback_fosforo.glb): 1983 hatchback, Sporty 3-door hatchback (street, Castrel); 1.6 naturally aspirated, FWD, 100 cv, 950 kg, ID 398
+- [Luar](models/rally_sedan_luar.glb): 1983 sedan, Tuned sports sedan (kit car); 2.0 naturally aspirated, FWD, 118 cv, 1,000 kg, ID 436
 - [Rastilho 18](models/street_hatchback_rastilho.glb): 1984 hatchback, Sporty mid-size 3-door hatchback (street, Vortan); 1.8 naturally aspirated, FWD, 100 cv, 940 kg, ID 402
+- [Alecrim](models/rally_convertible_alecrim.glb): 1985 convertible, Tuned sports convertible (kit car); 1.8 naturally aspirated, FWD, 118 cv, 1,000 kg, ID 438
+- [Espoleta](models/rally_hatchback_espoleta.glb): 1986 hatchback, Tuned sports hatchback (kit car); 2.0 naturally aspirated, FWD, 114 cv, 950 kg, ID 440
+- [Rubim XR](models/rally_hatchback_rubimxr.glb): 1986 hatchback, Tuned sports hatchback (kit car); 2.0 naturally aspirated, FWD, 116 cv, 950 kg, ID 447
+- [Bandeira](models/rally_wagon_bandeira.glb): 1987 wagon, Tuned sports wagon (kit car); 1.8 naturally aspirated, FWD, 124 cv, 1,050 kg, ID 432
 - [Lampejo 20](models/street_hatchback_lampejo.glb): 1991 hatchback, Sporty mid-size hatchback (street, Vortan); 2.0 naturally aspirated, FWD, 124 cv, 1,150 kg, ID 419
 - [Fagulha 20](models/rally_hatchback_fagulha.glb): 1992 hatchback, Tuned sports hatchback (kit car); 2.0 naturally aspirated, FWD, 116 cv, 950 kg, ID 447
 - [Pirilampo 18](models/rally_convertible_pirilampo.glb): 1993 convertible, Tuned sports convertible (kit car); 1.8 naturally aspirated, FWD, 118 cv, 1,000 kg, ID 438
@@ -40,18 +60,34 @@
 - [Chispa 18](models/rally_coupe_chispa.glb): 1995 coupe, Tuned sports coupe (kit car); 1.8 naturally aspirated, FWD, 113 cv, 980 kg, ID 429
 - [Centelha 2.0](models/rally_hatchback_centelha.glb): 1997 hatchback, Tuned sports hatchback (kit car); 2.0 naturally aspirated, FWD, 122 cv, 1,030 kg, ID 444
 - [Pólvora 18](models/street_hatchback_polvora.glb): 1998 hatchback, Sporty mid-size turbo hatchback (street, Vortan); 1.8 turbo, FWD, 126 cv, 1,230 kg, ID 411
+- [Rubim GT](models/rally_hatchback_rubimgt.glb): 1998 hatchback, Tuned sports hatchback (kit car); 2.0 naturally aspirated, FWD, 122 cv, 1,030 kg, ID 444
 - [Isqueiro 18](models/rally_pickup_isqueiro.glb): 1999 pickup, Tuned compact sports pickup; 1.8 naturally aspirated, FWD, 126 cv, 1,050 kg, ID 418
+- [Vaga-lume](models/rally_hatchback_vagalume.glb): 1999 hatchback, Tuned sports hatchback (kit car); 2.0 naturally aspirated, FWD, 121 cv, 1,030 kg, ID 441
 - [Pavio 2.0](models/rally_sedan_pavio.glb): 2000 sedan, Tuned sports sedan (kit car); 2.0 naturally aspirated, FWD, 118 cv, 1,000 kg, ID 436
 - [Estopim 1.8](models/rally_wagon_estopim.glb): 2002 wagon, Tuned sports wagon (kit car); 1.8 naturally aspirated, FWD, 124 cv, 1,050 kg, ID 432
 - [Tocha 20](models/rally_minivan_tocha.glb): 2003 minivan, Tuned sports minivan; 2.0 naturally aspirated, FWD, 128 cv, 1,080 kg, ID 410
+- [Pitoco](models/rally_hatchback_pitoco.glb): 2003 hatchback, Tuned sports hatchback (kit car); 2.0 naturally aspirated, FWD, 126 cv, 1,050 kg, ID 449
 - [Labareda 2.0](models/rally_hatchback_labareda.glb): 2004 hatchback, Tuned sports hatchback (kit car); 2.0 naturally aspirated, FWD, 126 cv, 1,050 kg, ID 449
 - [Rojão 2.0](models/rally_hatchback_rojao.glb): 2009 hatchback, Tuned sports hatchback (kit car); 2.0 naturally aspirated, FWD, 129 cv, 1,060 kg, ID 452
 
 ## C3 Classic
 
+- [Facho](models/rally_coupe_facho.glb): 1974 coupe, Rear-wheel drive coupe; 2.5 naturally aspirated, RWD, 165 cv, 1,020 kg, ID 527
+- [Arpão](models/rally_exotic_arpao.glb): 1976 exotic, Two-seat sports prototype; 3.2 naturally aspirated, RWD, 188 cv, 1,150 kg, ID 541
+- [Arapuca](models/rally_coupe_arapuca.glb): 1977 coupe, Rear-wheel drive coupe; 2.5 naturally aspirated, RWD, 162 cv, 1,020 kg, ID 521
+- [Correio](models/rally_van_correio.glb): 1981 van, Tuned rear-wheel drive van; 3.0 naturally aspirated, RWD, 183 cv, 1,120 kg, ID 486
+- [Macuco](models/rally_suv_macuco.glb): 1984 SUV, Rear-wheel drive SUV; 3.2 naturally aspirated, RWD, 184 cv, 1,120 kg, ID 504
+- [Candeal](models/rally_hatchback_candeal.glb): 1984 hatchback, Rear-wheel drive hatchback; 2.8 naturally aspirated, RWD, 163 cv, 1,000 kg, ID 532
 - [Brasa 24](models/rally_coupe_brasa.glb): 1986 coupe, Rear-wheel drive coupe; 2.4 naturally aspirated, RWD, 170 cv, 1,050 kg, ID 529
+- [Samambaia](models/rally_coupe_samambaia.glb): 1986 coupe, Rear-wheel drive coupe; 3.5 naturally aspirated, RWD, 185 cv, 1,130 kg, ID 541
+- [Lenha](models/rally_pickup_lenha.glb): 1988 pickup, Rear-wheel drive sports pickup; 3.0 naturally aspirated, RWD, 187 cv, 1,180 kg, ID 499
+- [Gomo](models/rally_hatchback_gomo.glb): 1988 hatchback, Rear-wheel drive hatchback; 2.8 naturally aspirated, RWD, 167 cv, 1,000 kg, ID 542
+- [Espada](models/rally_sedan_espada.glb): 1989 sedan, Rear-wheel drive sedan; 3.0 naturally aspirated, RWD, 184 cv, 1,130 kg, ID 535
 - [Braseiro 25](models/rally_coupe_braseiro.glb): 1990 coupe, Rear-wheel drive coupe; 2.5 naturally aspirated, RWD, 162 cv, 1,020 kg, ID 521
+- [Fagulhão](models/rally_sedan_fagulhao.glb): 1992 sedan, Rear-wheel drive sedan; 3.0 naturally aspirated, RWD, 181 cv, 1,130 kg, ID 529
 - [Tição 30](models/rally_pickup_ticao.glb): 1993 pickup, Rear-wheel drive sports pickup; 3.0 naturally aspirated, RWD, 187 cv, 1,180 kg, ID 499
+- [Dardo](models/rally_convertible_dardo.glb): 1993 convertible, Rear-wheel drive convertible; 2.8 naturally aspirated, RWD, 172 cv, 1,030 kg, ID 547
+- [Litorânea](models/rally_wagon_litoranea.glb): 1995 wagon, Rear-wheel drive wagon; 2.6 naturally aspirated, RWD, 176 cv, 1,160 kg, ID 502
 - [Caldeira 28](models/rally_hatchback_caldeira.glb): 1995 hatchback, Rear-wheel drive hatchback; 2.8 naturally aspirated, RWD, 167 cv, 1,000 kg, ID 542
 - [Forja 26](models/rally_wagon_forja.glb): 1996 wagon, Rear-wheel drive wagon; 2.6 naturally aspirated, RWD, 176 cv, 1,160 kg, ID 502
 - [Fornalha 28](models/rally_convertible_fornalha.glb): 1998 convertible, Rear-wheel drive convertible; 2.8 naturally aspirated, RWD, 172 cv, 1,030 kg, ID 547
@@ -63,12 +99,23 @@
 
 ## C4 Production
 
+- [Serrano](models/rally_sedan_serrano.glb): 1985 sedan, Turbo 4x4 sedan; 2.0 turbo, AWD, 199 cv, 1,240 kg, ID 616
 - [Relâmpago 20](models/rally_sedan_relampago.glb): 1991 sedan, Turbo 4x4 sedan; 2.0 turbo, AWD, 190 cv, 1,240 kg, ID 599
 - [Trovão 4T](models/rally_sedan_trovao.glb): 1992 sedan, Stock turbo 4x4 sedan; 2.0 turbo, AWD, 204 cv, 1,300 kg, ID 605
 - [Trovoada 22](models/rally_wagon_trovoada.glb): 1993 wagon, Turbo 4x4 wagon; 2.2 turbo, AWD, 199 cv, 1,290 kg, ID 604
+- [Mistral](models/rally_coupe_mistral.glb): 1993 coupe, Turbo 4x4 coupe; 2.0 turbo, AWD, 203 cv, 1,270 kg, ID 613
+- [Caparaó](models/rally_suv_caparao.glb): 1994 SUV, Turbo 4x4 SUV; 2.0 turbo, AWD, 229 cv, 1,520 kg, ID 559
+- [Lâmina](models/rally_sedan_lamina.glb): 1994 sedan, Turbo 4x4 sedan; 2.0 turbo, AWD, 190 cv, 1,240 kg, ID 599
+- [Vórtice](models/rally_coupe_vortice.glb): 1994 coupe, Turbo 4x4 coupe; 2.0 turbo, AWD, 205 cv, 1,270 kg, ID 619
+- [Jangada](models/rally_pickup_jangada.glb): 1995 pickup, Turbo 4x4 double-cab pickup; 2.2 turbo, AWD, 220 cv, 1,440 kg, ID 581
+- [Fretado](models/rally_van_fretado.glb): 1997 van, Turbo 4x4 van; 2.5 turbo, AWD, 220 cv, 1,470 kg, ID 541
 - [Temporal 20](models/rally_coupe_temporal.glb): 1997 coupe, Turbo 4x4 coupe; 2.0 turbo, AWD, 203 cv, 1,270 kg, ID 613
+- [Veleiro](models/rally_minivan_veleiro.glb): 1998 minivan, Turbo 4x4 minivan; 2.0 turbo, AWD, 216 cv, 1,440 kg, ID 558
 - [Granizo 22](models/rally_pickup_granizo.glb): 1998 pickup, Turbo 4x4 double-cab pickup; 2.2 turbo, AWD, 220 cv, 1,440 kg, ID 581
+- [Pulsar](models/rally_hatchback_pulsar.glb): 1999 hatchback, Turbo 4x4 hatchback; 2.0 turbo, AWD, 203 cv, 1,270 kg, ID 605
+- [Maré](models/rally_convertible_mare.glb): 1999 convertible, Turbo 4x4 convertible; 2.0 turbo, AWD, 200 cv, 1,250 kg, ID 610
 - [Rajada 20](models/rally_convertible_rajada.glb): 1999 convertible, Turbo 4x4 convertible; 2.0 turbo, AWD, 200 cv, 1,250 kg, ID 610
+- [Boreal](models/rally_suv_boreal.glb): 2001 SUV, Turbo 4x4 SUV; 2.0 turbo, AWD, 231 cv, 1,520 kg, ID 561
 - [Tormenta 25](models/rally_wagon_tormenta.glb): 2002 wagon, Turbo 4x4 wagon; 2.5 turbo, AWD, 215 cv, 1,390 kg, ID 602
 - [Aguaceiro 20](models/rally_minivan_aguaceiro.glb): 2003 minivan, Turbo 4x4 minivan; 2.0 turbo, AWD, 216 cv, 1,440 kg, ID 558
 - [Borrasca 20](models/rally_suv_borrasca.glb): 2004 SUV, Turbo 4x4 SUV; 2.0 turbo, AWD, 229 cv, 1,520 kg, ID 559
@@ -77,12 +124,22 @@
 
 ## C5 Elite
 
+- [Topázio](models/rally_hatchback_topazio.glb): 1983 hatchback, Rally prototype on a hatchback base; 1.6 turbo, AWD, 220 cv, 1,090 kg, ID 708
+- [Faísca 84](models/rally_hatchback_faiscabrava.glb): 1984 hatchback, Rally prototype on a hatchback base; 1.6 turbo, AWD, 218 cv, 1,090 kg, ID 702
+- [Ônix](models/rally_coupe_onix.glb): 1991 coupe, Rally prototype on a coupe base; 1.6 turbo, AWD, 234 cv, 1,130 kg, ID 728
 - [Quartzo 16](models/rally_hatchback_quartzo.glb): 1992 hatchback, Rally prototype on a hatchback base; 1.6 turbo, AWD, 218 cv, 1,090 kg, ID 702
+- [Víbora](models/rally_exotic_vibora.glb): 1993 exotic, Two-seat sports prototype; 1.6 turbo, AWD, 233 cv, 1,120 kg, ID 726
 - [Basalto 16](models/rally_coupe_basalto.glb): 1995 coupe, Rally prototype on a coupe base; 1.6 turbo, AWD, 233 cv, 1,130 kg, ID 725
+- [Sideral](models/rally_coupe_sideral.glb): 1996 coupe, Rally prototype on a coupe base; 1.6 turbo, AWD, 233 cv, 1,130 kg, ID 725
 - [Granito 16](models/rally_sedan_granito.glb): 1997 sedan, Rally prototype on a sedan base; 1.6 turbo, AWD, 224 cv, 1,230 kg, ID 668
 - [Malaquita 16](models/rally_minivan_malaquita.glb): 1999 minivan, Rally prototype on a minivan base; 1.6 turbo, AWD, 238 cv, 1,270 kg, ID 650
+- [Trovador](models/rally_sedan_trovador.glb): 1999 sedan, Rally prototype on a sedan base; 1.6 turbo, AWD, 224 cv, 1,230 kg, ID 668
+- [Bonança](models/rally_wagon_bonanca.glb): 2000 wagon, Rally prototype on a wagon base; 1.6 turbo, AWD, 228 cv, 1,290 kg, ID 647
+- [Safira](models/rally_hatchback_safira.glb): 2000 hatchback, Rally prototype on a hatchback base; 1.6 turbo, AWD, 238 cv, 1,150 kg, ID 724
 - [Turmalina 16](models/rally_hatchback_turmalina.glb): 2000 hatchback, Rally prototype on a hatchback base; 1.6 turbo, AWD, 233 cv, 1,120 kg, ID 726
 - [Jaspe 16](models/rally_wagon_jaspe.glb): 2001 wagon, Rally prototype on a wagon base; 1.6 turbo, AWD, 228 cv, 1,290 kg, ID 647
+- [Ciranda](models/rally_hatchback_ciranda.glb): 2001 hatchback, Rally prototype on a hatchback base; 1.6 turbo, AWD, 239 cv, 1,150 kg, ID 727
+- [Mucuri](models/rally_pickup_mucuri.glb): 2002 pickup, Rally prototype on a pickup base; 1.6 turbo, AWD, 239 cv, 1,200 kg, ID 679
 - [Obsidiana 16](models/rally_pickup_obsidiana.glb): 2003 pickup, Rally prototype on a pickup base; 1.6 turbo, AWD, 239 cv, 1,200 kg, ID 679
 - [Ágata 16](models/rally_hatchback_agata.glb): 2004 hatchback, Rally prototype on a hatchback base; 1.6 turbo, AWD, 239 cv, 1,150 kg, ID 727
 - [Citrino 16](models/rally_suv_citrino.glb): 2006 SUV, Rally prototype on an SUV base; 1.6 turbo, AWD, 242 cv, 1,270 kg, ID 653
@@ -92,27 +149,42 @@
 ## C6 Open Group
 
 - [Vendaval B](models/rally_hatchback_vendaval.glb): 1985 hatchback, Unrestricted monster on a hatchback base; 2.1 turbo, AWD, 306 cv, 1,100 kg, ID 896
+- [Vespeiro](models/rally_hatchback_vespeiro.glb): 1985 hatchback, Unrestricted monster on a hatchback base; 2.1 turbo, AWD, 301 cv, 1,030 kg, ID 909
+- [Tufão](models/rally_hatchback_tufao.glb): 1986 hatchback, Unrestricted monster on a hatchback base; 2.1 turbo, AWD, 303 cv, 1,030 kg, ID 910
+- [Ferrão](models/rally_exotic_ferrao.glb): 1988 exotic, Two-seat sports prototype; 2.2 turbo, AWD, 330 cv, 1,080 kg, ID 917
 - [Ventania 21](models/rally_hatchback_ventania.glb): 1991 hatchback, Unrestricted monster on a hatchback base; 2.1 turbo, AWD, 301 cv, 1,030 kg, ID 909
 - [Lestada 22](models/rally_van_lestada.glb): 1993 van, Unrestricted monster on a van base; 2.2 turbo, AWD, 344 cv, 1,250 kg, ID 841
 - [Redemoinho 22](models/rally_coupe_redemoinho.glb): 1994 coupe, Unrestricted monster on a coupe base; 2.2 turbo, AWD, 330 cv, 1,080 kg, ID 917
 - [Minuano 23](models/rally_sedan_minuano.glb): 1996 sedan, Unrestricted monster on a sedan base; 2.3 turbo, AWD, 316 cv, 1,180 kg, ID 875
+- [Faísca RS](models/rally_hatchback_faiscars.glb): 1997 hatchback, Unrestricted monster on a hatchback base; 2.4 turbo, AWD, 318 cv, 1,060 kg, ID 914
+- [Ciclone](models/rally_sedan_ciclone.glb): 1998 sedan, Unrestricted monster on a sedan base; 2.3 turbo, AWD, 313 cv, 1,180 kg, ID 869
+- [Navalha](models/rally_exotic_navalha.glb): 1998 exotic, Two-seat sports prototype; 2.6 turbo, AWD, 309 cv, 1,100 kg, ID 902
 - [Lufada 24](models/rally_hatchback_lufada.glb): 1999 hatchback, Unrestricted monster on a hatchback base; 2.4 turbo, AWD, 318 cv, 1,060 kg, ID 914
+- [Itatiaia](models/rally_suv_itatiaia.glb): 2001 SUV, Unrestricted monster on an SUV base; 2.5 turbo, AWD, 337 cv, 1,210 kg, ID 862
 - [Rabanada 24](models/rally_minivan_rabanada.glb): 2001 minivan, Unrestricted monster on a minivan base; 2.4 turbo, AWD, 341 cv, 1,220 kg, ID 871
 - [Procela 25](models/rally_convertible_procela.glb): 2003 convertible, Unrestricted monster on a convertible base; 2.5 turbo, AWD, 337 cv, 1,200 kg, ID 907
+- [Estilhaço](models/rally_sedan_estilhaco.glb): 2004 sedan, Unrestricted monster on a sedan base; 2.3 turbo, AWD, 316 cv, 1,180 kg, ID 875
 - [Rebojo 26](models/rally_hatchback_rebojo.glb): 2005 hatchback, Unrestricted monster on a hatchback base; 2.6 turbo, AWD, 309 cv, 1,100 kg, ID 902
+- [Furacão](models/rally_suv_furacao.glb): 2006 SUV, Unrestricted monster on an SUV base; 2.5 turbo, AWD, 336 cv, 1,210 kg, ID 860
 - [Aracati 25](models/rally_suv_aracati.glb): 2008 SUV, Unrestricted monster on an SUV base; 2.5 turbo, AWD, 337 cv, 1,210 kg, ID 862
 - [Terral 27](models/rally_hatchback_terral.glb): 2010 hatchback, Unrestricted monster on a hatchback base; 2.7 turbo, AWD, 325 cv, 1,190 kg, ID 893
 
 ## C7 Off-road
 
+- [Sertão](models/rally_suv_sertao.glb): 1982 SUV, Cross-country rally SUV; 3.2 V6 turbo, AWD, 280 cv, 1,860 kg, ID 566
+- [Cargueiro](models/rally_truck_cargueiro.glb): 1984 truck, Rally raid truck; 3.0 turbo diesel, AWD, 299 cv, 2,030 kg, ID 565
 - [Lajedo 32](models/rally_van_lajedo.glb): 1990 van, Cross-country rally van; 3.0 turbo diesel, AWD, 275 cv, 2,000 kg, ID 522
 - [Atoleiro 31](models/rally_convertible_atoleiro.glb): 1992 convertible, Open cross-country rally utility vehicle; 2.8 turbo diesel, AWD, 238 cv, 1,630 kg, ID 553
+- [Brutamontes](models/rally_truck_brutamontes.glb): 1993 truck, Rally raid truck; 3.2 turbo diesel, AWD, 299 cv, 2,050 kg, ID 562
+- [Chapadão](models/rally_pickup_chapadao.glb): 1995 pickup, Double-cab cross-country rally pickup; 3.0 turbo diesel, AWD, 291 cv, 2,030 kg, ID 555
 - [Jararaca 30](models/rally_pickup_jararaca.glb): 1995 pickup, Cross-country rally pickup; 3.0 V6 turbo, AWD, 283 cv, 1,900 kg, ID 565
 - [Baixio 28](models/rally_hatchback_baixio.glb): 1996 hatchback, Raised 4x4 cross-country rally hatchback; 2.8 turbo diesel, AWD, 246 cv, 1,680 kg, ID 556
 - [Boqueirão 34](models/rally_suv_boqueirao.glb): 1997 SUV, Cross-country rally SUV; 3.2 V6 turbo, AWD, 279 cv, 1,860 kg, ID 564
 - [Chapada 33](models/rally_wagon_chapada.glb): 1998 wagon, 4x4 cross-country rally wagon; 3.0 V6 turbo, AWD, 296 cv, 2,030 kg, ID 565
+- [Tropeiro](models/rally_truck_tropeiro.glb): 1999 truck, Rally raid truck; 3.0 turbo diesel, AWD, 303 cv, 2,000 kg, ID 560
 - [Grota 35](models/rally_pickup_grota.glb): 2001 pickup, Double-cab cross-country rally pickup; 3.0 turbo diesel, AWD, 280 cv, 2,030 kg, ID 540
 - [Vereda 30](models/rally_minivan_vereda.glb): 2004 minivan, 4x4 cross-country rally minivan; 3.0 turbo diesel, AWD, 259 cv, 1,810 kg, ID 552
+- [Ravina](models/rally_pickup_ravina.glb): 2004 pickup, Double-cab cross-country rally pickup; 3.2 turbo diesel, AWD, 292 cv, 2,050 kg, ID 553
 - [Caatinga 36](models/rally_suv_caatinga.glb): 2005 SUV, Cross-country rally SUV; 3.0 turbo diesel, AWD, 265 cv, 1,900 kg, ID 539
 - [Tabuleiro 37](models/rally_pickup_tabuleiro.glb): 2008 pickup, Double-cab cross-country rally pickup; 3.2 turbo diesel, AWD, 286 cv, 2,050 kg, ID 545
 - [Serrote 32](models/rally_coupe_serrote.glb): 2009 coupe, Raised 4x4 cross-country rally coupe; 3.2 V6 turbo, AWD, 267 cv, 1,750 kg, ID 590
